@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T18:43:58.081508+00:00",
+  "generated_at": "2026-11-30T23:25:19.548344+00:00",
   "thesis": "What if the AI boom isn\u2019t a bubble\u2014but the construction of a financial system that could make the next collapse everyone\u2019s problem?",
   "thesis_explanation": "ASRO is an open-source experiment built to test a hypothesis: that unprecedented AI spending, circular investment, debt, guarantees, infrastructure commitments and increasingly concentrated valuations could create a deeply interconnected financial system\u2014and that, as these companies enter public markets and major indexes, some of that risk could gradually migrate into funds, pensions and ordinary retirement savings. ASRO does not assume this collapse will happen. It continuously collects evidence to determine whether the conditions that could produce it are actually forming\u2014or whether the hypothesis is wrong.",
   "signal": {
@@ -15,7 +15,7 @@
     "benchmark_calibration_label": "HISTORICALLY CALIBRATED",
     "calibration_label": "NOT YET CALIBRATED",
     "basis": "reviewed_evidence_heuristic",
-    "reading_as_of": "2026-11-29T18:42:48.020398+00:00",
+    "reading_as_of": "2026-11-30T23:24:21.155072+00:00",
     "support_totals": {
       "risk": 16.0528,
       "safety": 3.4800000000000004
@@ -580,6 +580,20 @@
     }
   ],
   "history": [
+    {
+      "captured_at": "2026-11-30T23:24:21.155072+00:00",
+      "score": 75.6,
+      "label": "FRAGILE",
+      "dimensions": "{\"capital\": 82.8, \"monetization\": 41.1, \"circularity\": 71.3, \"fragility\": 59.3, \"stress\": 59.6, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 33.8}",
+      "indicator_version": "reviewed-evidence-v3"
+    },
+    {
+      "captured_at": "2026-11-30T23:23:54+00:00",
+      "score": 75.6,
+      "label": "FRAGILE",
+      "dimensions": "{\"capital\": 82.8, \"monetization\": 41.1, \"circularity\": 71.3, \"fragility\": 59.3, \"stress\": 59.6, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 33.8}",
+      "indicator_version": "reviewed-evidence-v3"
+    },
     {
       "captured_at": "2026-11-29T18:42:48.020398+00:00",
       "score": 75.6,
@@ -3054,6 +3068,20 @@
   ],
   "comparable_history": [
     {
+      "captured_at": "2026-11-30T23:24:21.155072+00:00",
+      "score": 75.6,
+      "label": "FRAGILE",
+      "dimensions": "{\"capital\": 82.8, \"monetization\": 41.1, \"circularity\": 71.3, \"fragility\": 59.3, \"stress\": 59.6, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 33.8}",
+      "indicator_version": "reviewed-evidence-v3"
+    },
+    {
+      "captured_at": "2026-11-30T23:23:54+00:00",
+      "score": 75.6,
+      "label": "FRAGILE",
+      "dimensions": "{\"capital\": 82.8, \"monetization\": 41.1, \"circularity\": 71.3, \"fragility\": 59.3, \"stress\": 59.6, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 33.8}",
+      "indicator_version": "reviewed-evidence-v3"
+    },
+    {
       "captured_at": "2026-11-29T18:42:48.020398+00:00",
       "score": 75.6,
       "label": "FRAGILE",
@@ -3651,11 +3679,11 @@
   "news_alerts": {
     "rule_version": "news-alerts-v1",
     "window_days": 90,
-    "as_of": "2026-11-29T18:43:58.083017+00:00",
+    "as_of": "2026-11-30T23:25:19.549734+00:00",
     "counts": {
       "pressure": 38,
-      "public_exposure": 5,
-      "context": 8
+      "public_exposure": 3,
+      "context": 7
     },
     "items": [
       {
@@ -4616,70 +4644,6 @@
         ],
         "underlying_fact_ids": [
           "f5be9073f59066b9fd938f7b81763e6d2b678edf475f880c7e860b660640754f"
-        ]
-      },
-      {
-        "fact_id": "ipo-filing:sb energy",
-        "event_id": "b562f249e843a9885d491e2323e9d667518cd0401e254de91b92bcc766126827",
-        "kind": "public_exposure",
-        "causal_role": "TRANSMISSION",
-        "rationale": "A filing opens a potential route to public investors; trading has not been established.",
-        "rule_version": "news-alerts-v1",
-        "event_type": "FILES_FOR_IPO",
-        "title": "Softbank's SB Energy files for IPO, says it's 'substantially dependent' on OpenAI - CNBC",
-        "evidence": "Softbank's SB Energy files for IPO, says it's 'substantially dependent' on OpenAI - CNBC Softbank's SB Energy files for IPO, says it's 'substantially dependent' on OpenAI CNBC Google News",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE02WjktbGRkY3BXT2x4TmhXWGRvcnVyZHcyaFl0X2pTOEp5ZjFoa1F5cGNGSEJUME13bDBPT3ZBdWhxR2dQNTJsTjdoNUFIa3dua241V2RIXzh6OWhET0ZOUGRMVWF4cDVvRThOZTNudVhKWHRkSFYxR2g2Sll0bzDSAYQBQVVfeXFMTmtTeUdFWGpBZWpZWnVYYWVTZkZfdnJreTBqQW1TQVc0ZlZkdDhtU20wWWU5VzFTbFZJNDhsMFMwcEhuemYyUm9JRmxGNnZiRVF1ekZLTEtTWExjQ3c2RTY1QVBNSG9iZXdFSnFrVEo4dTlKbzl6VXpTYVJwWVExdS1sNE9U?oc=5",
-        "date": "2026-09-01T15:32:36+00:00",
-        "reviewed_at": "2026-09-01T19:55:28.117705+00:00",
-        "sources": [
-          "https://news.google.com/rss/articles/CBMif0FVX3lxTE02WjktbGRkY3BXT2x4TmhXWGRvcnVyZHcyaFl0X2pTOEp5ZjFoa1F5cGNGSEJUME13bDBPT3ZBdWhxR2dQNTJsTjdoNUFIa3dua241V2RIXzh6OWhET0ZOUGRMVWF4cDVvRThOZTNudVhKWHRkSFYxR2g2Sll0bzDSAYQBQVVfeXFMTmtTeUdFWGpBZWpZWnVYYWVTZkZfdnJreTBqQW1TQVc0ZlZkdDhtU20wWWU5VzFTbFZJNDhsMFMwcEhuemYyUm9JRmxGNnZiRVF1ekZLTEtTWExjQ3c2RTY1QVBNSG9iZXdFSnFrVEo4dTlKbzl6VXpTYVJwWVExdS1sNE9U?oc=5",
-          "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTWxJS01CY1A4VlhIWXgyNFNwQ296MDQtM3VkYTFpWEhacWtVRmhvUDE2RlFPX09HNXJCXzJIbVdzaU9OMmNQOGxNQ0pWLThIUkJoMlFPekVFZm1fLWxyLVlYMlRHQzB1SFJkYTBPTEJVd3o3clBQaEtiMjJBN0M0TzlyVHNyU20wU3VSeVZJbjF5YjR3?oc=5",
-          "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUW1wTS1rSGJZOGM0cDJGLWtmTWNPd2R5N28wdzZqWTh1WC00MVYxUlNmZ1FNaklDYVoxb1dGVXJJNlo3RTgtbzZjeFlUbTdjYk1HQVBfYzZZMWc0RkNBbFdHcEJmTklHdFczb0lGdTRvRTRXME1DZ0hKVGs1QVIzd2d1UnRTYS1KZF9UQWFNOWRmSVN0Qms5Y2QySWt3SUN1NDBSSHdHM1BIcEsyeDFiN1Vwc3B0UQ?oc=5"
-        ],
-        "underlying_fact_ids": [
-          "58b175a9cabe72319260a8b065ac35a75541459e93f6b7703bff935973db8075",
-          "c5c361da17516b70ad8c3fc68c19cc89045165b8bef723b88a56f98f7b6b6973",
-          "e726d31d549884c56986a8e7ba75397399453d3e6bd83068bac09f4bba170b4c"
-        ]
-      },
-      {
-        "fact_id": "ipo-filing:ai data center firm sb energy, which is backed by softbank, nvidia and openai,",
-        "event_id": "7a74613a0ed1a30b31874de0a9566dd57e58cdaa203ea57f31d39c621402c236",
-        "kind": "public_exposure",
-        "causal_role": "TRANSMISSION",
-        "rationale": "A filing opens a potential route to public investors; trading has not been established.",
-        "rule_version": "news-alerts-v1",
-        "event_type": "FILES_FOR_IPO",
-        "title": "AI data center firm SB Energy, which is backed by Softbank, Nvidia and OpenAI, files for IPO - CNBC",
-        "evidence": "AI data center firm SB Energy, which is backed by Softbank, Nvidia and OpenAI, files for IPO - CNBC AI data center firm SB Energy, which is backed by Softbank, Nvidia and OpenAI, files for IPO CNBC Google News",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOa1N5R0VYakFlalladVhhZVNmRl92cmt5MGpBbVNBVzRmVmR0OG1TbTBZZTlXMVNsVkk0OGwwUzBwSG56ZjJSb0lGbEY2dmJFUXV6RktMS1NYTGNDdzZFNjVBUE1Ib2Jld0VKcWtUSjh1OUpvOXpVelNhUnBZUTF1LWw0T1TSAYQBQVVfeXFMTmtTeUdFWGpBZWpZWnVYYWVTZkZfdnJreTBqQW1TQVc0ZlZkdDhtU20wWWU5VzFTbFZJNDhsMFMwcEhuemYyUm9JRmxGNnZiRVF1ekZLTEtTWExjQ3c2RTY1QVBNSG9iZXdFSnFrVEo4dTlKbzl6VXpTYVJwWVExdS1sNE9U?oc=5",
-        "date": "2026-09-01T15:32:36+00:00",
-        "reviewed_at": "2026-09-03T14:52:07.308748+00:00",
-        "sources": [
-          "https://news.google.com/rss/articles/CBMihAFBVV95cUxOa1N5R0VYakFlalladVhhZVNmRl92cmt5MGpBbVNBVzRmVmR0OG1TbTBZZTlXMVNsVkk0OGwwUzBwSG56ZjJSb0lGbEY2dmJFUXV6RktMS1NYTGNDdzZFNjVBUE1Ib2Jld0VKcWtUSjh1OUpvOXpVelNhUnBZUTF1LWw0T1TSAYQBQVVfeXFMTmtTeUdFWGpBZWpZWnVYYWVTZkZfdnJreTBqQW1TQVc0ZlZkdDhtU20wWWU5VzFTbFZJNDhsMFMwcEhuemYyUm9JRmxGNnZiRVF1ekZLTEtTWExjQ3c2RTY1QVBNSG9iZXdFSnFrVEo4dTlKbzl6VXpTYVJwWVExdS1sNE9U?oc=5"
-        ],
-        "underlying_fact_ids": [
-          "cbefde116d71da3ba1bbc6b790f4db4a307497c09d9754dbefb89dafcb189b3a"
-        ]
-      },
-      {
-        "fact_id": "a10f3e8dc38a2642a4389e1e5aef812114e651746cc72efa76b383a35e5bb681",
-        "event_id": "bbbf2c54438abc6f0ce8763af509fac73220636e66a8b55cb9b05b5273e1c8a5",
-        "kind": "context",
-        "causal_role": "VALIDATION",
-        "rationale": "Revenue provides demand evidence; a report alone establishes neither growth nor profit.",
-        "rule_version": "news-alerts-v1",
-        "event_type": "REVENUE_REPORT",
-        "title": "China's Zhipu AI revenue quintuples in first half, loss narrows - ET Enterprise AI",
-        "evidence": "China's Zhipu AI revenue quintuples in first half, loss narrows - ET Enterprise AI China's Zhipu AI revenue quintuples in first half, loss narrows ET Enterprise AI Google News",
-        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNOWM5aG0yUjkxU2EzSnNfS3VENV9FcVprM2NKZ25adEppNGhjeWw1U1o1d21tcUhwTUZLdGtyMmgzMlE3c2JSdUZTWWlJdWVkUDYxcVVpdldtWXlCaUlxSmZjdEdUSGVRVTlvOG1CelBrX3pxWTRRaFdLMmtZcE16SG9OWXROYjhoaE5mN2ZOS1RzLTUwRzZrRUdtaFpHRXp2VkZNSkN0NGZqLVJuN0ZXcFZiSDdnYmZ1VTl5b2lpTFBCc0JpZUp0dHV3T3JFTEd3aGdRT1NB0gHWAUFVX3lxTE05YzlobTJSOTFTYTNKc19LdUQ1X0VxWmszY0pnblp0Smk0aGN5bDVTWjV3bW1xSHBNRkt0a3IyaDMyUTdzYlJ1RlNZaUl1ZWRQNjFxVWl2V21ZeUJpSXFKZmN0R1RIZVFVOW84bUJ6UGtfenFZNFFoV0sya1lwTXpIb05ZdE5iOGhoTmY3Zk5LVHMtNTBHNmtFR21oWkdFenZWRk1KQ3Q0ZmotUm43RldwVmJIN2diZnVVOXlvaWlMUEJzQmllSnR0dXdPckVMR3doZ1FPU0E?oc=5",
-        "date": "2026-09-01T10:17:03+00:00",
-        "reviewed_at": "2026-09-01T14:52:55.549171+00:00",
-        "sources": [
-          "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNOWM5aG0yUjkxU2EzSnNfS3VENV9FcVprM2NKZ25adEppNGhjeWw1U1o1d21tcUhwTUZLdGtyMmgzMlE3c2JSdUZTWWlJdWVkUDYxcVVpdldtWXlCaUlxSmZjdEdUSGVRVTlvOG1CelBrX3pxWTRRaFdLMmtZcE16SG9OWXROYjhoaE5mN2ZOS1RzLTUwRzZrRUdtaFpHRXp2VkZNSkN0NGZqLVJuN0ZXcFZiSDdnYmZ1VTl5b2lpTFBCc0JpZUp0dHV3T3JFTEd3aGdRT1NB0gHWAUFVX3lxTE05YzlobTJSOTFTYTNKc19LdUQ1X0VxWmszY0pnblp0Smk0aGN5bDVTWjV3bW1xSHBNRkt0a3IyaDMyUTdzYlJ1RlNZaUl1ZWRQNjFxVWl2V21ZeUJpSXFKZmN0R1RIZVFVOW84bUJ6UGtfenFZNFFoV0sya1lwTXpIb05ZdE5iOGhoTmY3Zk5LVHMtNTBHNmtFR21oWkdFenZWRk1KQ3Q0ZmotUm43RldwVmJIN2diZnVVOXlvaWlMUEJzQmllSnR0dXdPckVMR3doZ1FPU0E?oc=5"
-        ],
-        "underlying_fact_ids": [
-          "a10f3e8dc38a2642a4389e1e5aef812114e651746cc72efa76b383a35e5bb681"
         ]
       }
     ]
@@ -9076,6 +9040,18 @@
         "date": "Wed, 05 Nov 2025 08:00:00 GMT",
         "summary": "Nvidia Deals: Round Tripping Or Vendor Financing? - RIA Real Investment Advice",
         "score": 6,
+        "weight": 1
+      },
+      {
+        "id": "evidence:d8ec5c5adc8c9d1f1bf9f86495f74e74f28913decfa5294366ff1fa9e9e8e73f",
+        "label": "OpenAI files confidentially for IPO, following Anthropic - TechCrunch",
+        "kind": "evidence",
+        "category": "IPO / public markets",
+        "source": "TechCrunch",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVzF3NWZodWRLaDFmR0s2Vm9XOXFERVVxaFVxTmJEUGZ4ZkJfRjRMSDRuUzROMmdSTWk4OXlENnRvVG1URzlUM0UwZHFVR3R2ekw1SW5mOEpUWlJCYVpya095b1BOTWV2dUl3OU5iRGhYVE5zSGtoN2RuUFlRYnJMVVRVWjJvN2FnTFhnbUtqZndMblVj?oc=5",
+        "date": "Mon, 08 Jun 2026 07:00:00 GMT",
+        "summary": "OpenAI files confidentially for IPO, following Anthropic TechCrunch",
+        "score": 5,
         "weight": 1
       },
       {
@@ -14441,18 +14417,6 @@
         "summary": "OpenAI Names Its IPO \"Another Fundraise\" \u2014 and Plans to Go Public After Anthropic FourWeekMBA",
         "score": 5,
         "weight": 1
-      },
-      {
-        "id": "evidence:94ec15af636f97c4c91c5c0a3d4de599d1c8e10c98d45d81d7d497a6e38c3833",
-        "label": "IPO Fever Heats Up for OpenAI and Anthropic - The Motley Fool",
-        "kind": "evidence",
-        "category": "IPO / public markets",
-        "source": "The Motley Fool",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUmFobjRZR2hxMGRKcEhsa3J0LS0xODg0c1BxUHpKTlh2VS1oZmJmVlZlWG5famo3OHl3QkFUeURTMUotX2ZjTmEtY2lodjFWUklNSW5jNERvZ1RpQ2FxQUlrTndtb2oxNXBDZzBIX3lqR1I2YktPODNWOFY3UjcxZkdzZ0h6a193SnAtejBiSQ?oc=5",
-        "date": "Sun, 23 Aug 2026 01:33:34 GMT",
-        "summary": "IPO Fever Heats Up for OpenAI and Anthropic The Motley Fool",
-        "score": 5,
-        "weight": 1
       }
     ],
     "edges": [
@@ -18540,6 +18504,20 @@
       {
         "source": "Nvidia",
         "target": "evidence:b51bb2cfaf218284903bded9ab0c27b690904ffe4a8d18b0e57bef59b94882e8",
+        "type": "EVIDENCE",
+        "weight": 1,
+        "mentions": 1
+      },
+      {
+        "source": "Anthropic",
+        "target": "evidence:d8ec5c5adc8c9d1f1bf9f86495f74e74f28913decfa5294366ff1fa9e9e8e73f",
+        "type": "EVIDENCE",
+        "weight": 1,
+        "mentions": 1
+      },
+      {
+        "source": "OpenAI",
+        "target": "evidence:d8ec5c5adc8c9d1f1bf9f86495f74e74f28913decfa5294366ff1fa9e9e8e73f",
         "type": "EVIDENCE",
         "weight": 1,
         "mentions": 1
@@ -24490,20 +24468,6 @@
       {
         "source": "OpenAI",
         "target": "evidence:35e87c7d68f1916aa0f95733ddd3bb684a209bffc122e76508dd444ecfd79191",
-        "type": "EVIDENCE",
-        "weight": 1,
-        "mentions": 1
-      },
-      {
-        "source": "Anthropic",
-        "target": "evidence:94ec15af636f97c4c91c5c0a3d4de599d1c8e10c98d45d81d7d497a6e38c3833",
-        "type": "EVIDENCE",
-        "weight": 1,
-        "mentions": 1
-      },
-      {
-        "source": "OpenAI",
-        "target": "evidence:94ec15af636f97c4c91c5c0a3d4de599d1c8e10c98d45d81d7d497a6e38c3833",
         "type": "EVIDENCE",
         "weight": 1,
         "mentions": 1
@@ -40382,6 +40346,21 @@
       "source": "Reuters"
     },
     {
+      "date": "Mon, 30 Nov 2026 17:00:00 GMT",
+      "event_type": "BENCHMARK_GAIN",
+      "source_entity": null,
+      "target_entity": null,
+      "amount": null,
+      "currency": null,
+      "confidence": 0.62,
+      "mentions": 1,
+      "review_status": "provisional",
+      "evidence_text": "Top-MC Benchmark Released, Exposes Frontier Model Limitations in Management Consulting - PR Newswire Top-MC Benchmark Released, Exposes Frontier Model Limitations in Management Consulting PR Newswire Google News",
+      "title": "Top-MC Benchmark Released, Exposes Frontier Model Limitations in Management Consulting - PR Newswire",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNTngyalJBOUtwSy1IbEFxbFdvMjRUZUFuNjYxaXlaUjlmYmh2NnpKaGxlNnpKVlU4WWJZTjN6dTJ0N2xPMW5iejNFVkRuS1VlVEJtdXE1SlVDeHNkZUJlQlRsT2UzcW5MaXk4Z3VfcWpxSC1MLWRCb2t6c2g5ajl4T0xySjJEZEc3bnZmMkpvQm54Z3N3RElQWWh4YUp2VEpxSDVkRFdWZElia3pRS0l5OE42OVB4UE85NWhydEdKTXBDUmpPU0tqN1JGbWU2NUxCc3Q0aEFsejk?oc=5",
+      "source": "PR Newswire"
+    },
+    {
       "date": "Mon, 31 Aug 2026 00:13:30 GMT",
       "event_type": "BENCHMARK_GAIN",
       "source_entity": "Anthropic",
@@ -42709,36 +42688,36 @@
   ],
   "collector_runs": [
     {
-      "id": 1047,
+      "id": 1051,
       "collector": "company-economic-news",
-      "started_at": "2026-11-29T18:42:00+00:00",
-      "completed_at": "2026-11-29T18:42:16+00:00",
+      "started_at": "2026-11-30T23:23:28+00:00",
+      "completed_at": "2026-11-30T23:23:49+00:00",
       "status": "ok",
       "items_seen": 36,
-      "items_new": 26,
+      "items_new": 29,
       "error": null,
       "repair_execution_id": null,
       "target_window_start": null,
       "target_window_end": null,
       "acquisition_start": null,
       "acquisition_end": null,
-      "collection_execution_id": "0e47872a-3d46-4356-99fb-cc04312fdc88"
+      "collection_execution_id": "c198ae41-4924-4958-9025-08670d982dc0"
     },
     {
-      "id": 1048,
+      "id": 1052,
       "collector": "external-competitive-pressure",
-      "started_at": "2026-11-29T18:42:16+00:00",
-      "completed_at": "2026-11-29T18:42:17+00:00",
+      "started_at": "2026-11-30T23:23:49+00:00",
+      "completed_at": "2026-11-30T23:23:51+00:00",
       "status": "ok",
       "items_seen": 40,
-      "items_new": 1,
+      "items_new": 3,
       "error": null,
       "repair_execution_id": null,
       "target_window_start": null,
       "target_window_end": null,
       "acquisition_start": null,
       "acquisition_end": null,
-      "collection_execution_id": "0e47872a-3d46-4356-99fb-cc04312fdc88"
+      "collection_execution_id": "c198ae41-4924-4958-9025-08670d982dc0"
     },
     {
       "id": 56,
@@ -42757,26 +42736,26 @@
       "collection_execution_id": null
     },
     {
-      "id": 1046,
+      "id": 1050,
       "collector": "google-news-rss",
-      "started_at": "2026-11-29T18:41:59+00:00",
-      "completed_at": "2026-11-29T18:42:00+00:00",
+      "started_at": "2026-11-30T23:23:25+00:00",
+      "completed_at": "2026-11-30T23:23:27+00:00",
       "status": "ok",
       "items_seen": 62,
-      "items_new": 4,
+      "items_new": 6,
       "error": null,
       "repair_execution_id": null,
       "target_window_start": null,
       "target_window_end": null,
       "acquisition_start": null,
       "acquisition_end": null,
-      "collection_execution_id": "0e47872a-3d46-4356-99fb-cc04312fdc88"
+      "collection_execution_id": "c198ae41-4924-4958-9025-08670d982dc0"
     },
     {
-      "id": 1049,
+      "id": 1053,
       "collector": "sec-edgar",
-      "started_at": "2026-11-29T18:42:18+00:00",
-      "completed_at": "2026-11-29T18:42:21+00:00",
+      "started_at": "2026-11-30T23:23:51+00:00",
+      "completed_at": "2026-11-30T23:23:54+00:00",
       "status": "ok",
       "items_seen": 21,
       "items_new": 0,
@@ -42786,7 +42765,7 @@
       "target_window_end": null,
       "acquisition_start": null,
       "acquisition_end": null,
-      "collection_execution_id": "0e47872a-3d46-4356-99fb-cc04312fdc88"
+      "collection_execution_id": "c198ae41-4924-4958-9025-08670d982dc0"
     },
     {
       "id": 57,
@@ -42806,10 +42785,10 @@
     }
   ],
   "document_count": 1500,
-  "event_count": 1213,
-  "mention_count": 8782,
+  "event_count": 1214,
+  "mention_count": 8783,
   "review_counts": {
-    "provisional": 48,
+    "provisional": 49,
     "confirmed": 347,
     "flagged": 818,
     "flagged_retry_pending": 8
@@ -45573,8 +45552,8 @@
     "modeling_allowed": false
   },
   "acceptance_queue": {
-    "run_id": "a6a07959c2fc000a76e1cd9f0dfe3c9a974436953a9a67cbbd5afbde7db6102e",
-    "created_at": "2026-11-29T18:42:30+00:00",
+    "run_id": "e86155ab459dc8baa76628710b9ea2f14350b26985b2e3da98fddcb72a510091",
+    "created_at": "2026-11-30T23:24:02+00:00",
     "item_count": 1,
     "pending_review": 0,
     "duplicate_fact": 1,
@@ -45644,6 +45623,6 @@
     "claimed_tier": "heuristic",
     "statement": "Historical benchmark evidence readiness passed; the revised reading has not been historically validated."
   },
-  "database_state_version": "v1-d5e7284fbadfdf61",
-  "database_sha256": "d5e7284fbadfdf61698c61e6f819fa089a4b06578336184fdeddc2a4104b08e1"
+  "database_state_version": "v1-c6a1f5b7da8614d8",
+  "database_sha256": "c6a1f5b7da8614d82ef174996782863d4b32bd540fe5804711b66fb29ca07c33"
 }
