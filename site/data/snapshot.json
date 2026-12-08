@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T23:51:56.903627+00:00",
+  "generated_at": "2026-12-08T22:00:00.141404+00:00",
   "thesis": "What if the AI boom isn\u2019t a bubble\u2014but the construction of a financial system that could make the next collapse everyone\u2019s problem?",
   "thesis_explanation": "ASRO is an open-source experiment built to test a hypothesis: that unprecedented AI spending, circular investment, debt, guarantees, infrastructure commitments and increasingly concentrated valuations could create a deeply interconnected financial system\u2014and that, as these companies enter public markets and major indexes, some of that risk could gradually migrate into funds, pensions and ordinary retirement savings. ASRO does not assume this collapse will happen. It continuously collects evidence to determine whether the conditions that could produce it are actually forming\u2014or whether the hypothesis is wrong.",
   "signal": {
@@ -15,7 +15,7 @@
     "benchmark_calibration_label": "HISTORICALLY CALIBRATED",
     "calibration_label": "NOT YET CALIBRATED",
     "basis": "reviewed_evidence_heuristic",
-    "reading_as_of": "2026-12-07T23:50:34.024040+00:00",
+    "reading_as_of": "2026-12-08T21:58:21.836152+00:00",
     "support_totals": {
       "risk": 15.454400000000001,
       "safety": 3.4800000000000004
@@ -564,6 +564,20 @@
     }
   ],
   "history": [
+    {
+      "captured_at": "2026-12-08T21:58:21.836152+00:00",
+      "score": 75.0,
+      "label": "FRAGILE",
+      "dimensions": "{\"capital\": 82.8, \"monetization\": 41.1, \"circularity\": 71.3, \"fragility\": 59.3, \"stress\": 55.2, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 33.8}",
+      "indicator_version": "reviewed-evidence-v3"
+    },
+    {
+      "captured_at": "2026-12-08T21:57:43+00:00",
+      "score": 75.0,
+      "label": "FRAGILE",
+      "dimensions": "{\"capital\": 82.8, \"monetization\": 41.1, \"circularity\": 71.3, \"fragility\": 59.3, \"stress\": 55.2, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 33.8}",
+      "indicator_version": "reviewed-evidence-v3"
+    },
     {
       "captured_at": "2026-12-07T23:50:34.024040+00:00",
       "score": 75.0,
@@ -3108,6 +3122,20 @@
   ],
   "comparable_history": [
     {
+      "captured_at": "2026-12-08T21:58:21.836152+00:00",
+      "score": 75.0,
+      "label": "FRAGILE",
+      "dimensions": "{\"capital\": 82.8, \"monetization\": 41.1, \"circularity\": 71.3, \"fragility\": 59.3, \"stress\": 55.2, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 33.8}",
+      "indicator_version": "reviewed-evidence-v3"
+    },
+    {
+      "captured_at": "2026-12-08T21:57:43+00:00",
+      "score": 75.0,
+      "label": "FRAGILE",
+      "dimensions": "{\"capital\": 82.8, \"monetization\": 41.1, \"circularity\": 71.3, \"fragility\": 59.3, \"stress\": 55.2, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 33.8}",
+      "indicator_version": "reviewed-evidence-v3"
+    },
+    {
       "captured_at": "2026-12-07T23:50:34.024040+00:00",
       "score": 75.0,
       "label": "FRAGILE",
@@ -3775,7 +3803,7 @@
   "news_alerts": {
     "rule_version": "news-alerts-v1",
     "window_days": 90,
-    "as_of": "2026-12-07T23:51:56.905536+00:00",
+    "as_of": "2026-12-08T22:00:00.144000+00:00",
     "counts": {
       "pressure": 34,
       "public_exposure": 1,
@@ -4900,6 +4928,18 @@
         "date": "2022-10-27",
         "summary": "Twitter reported that the merger was completed on October 27, 2022 and Twitter became a wholly owned subsidiary of X Holdings. The transaction valued Twitter at approximately $44 billion.",
         "score": 20,
+        "weight": 1
+      },
+      {
+        "id": "evidence:3fa5c1dfb0c4cebfc3c3ad7be83a6ba452d41030737f007f5fcbed65aca25464",
+        "label": "Meta SEC filing: 8-K (2026-12-08)",
+        "kind": "evidence",
+        "category": "Credit / infrastructure",
+        "source": "SEC EDGAR",
+        "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026077948/meta-20261203.htm",
+        "date": "2026-12-08",
+        "summary": "SEC filing 8-K for Meta. Review for debt, guarantees, capital expenditure, customer concentration, refinancing, AI infrastructure commitments, or IPO information.",
+        "score": 13,
         "weight": 1
       },
       {
@@ -9040,6 +9080,18 @@
         "date": "Wed, 05 Nov 2025 08:00:00 GMT",
         "summary": "Nvidia Deals: Round Tripping Or Vendor Financing? - RIA Real Investment Advice",
         "score": 6,
+        "weight": 1
+      },
+      {
+        "id": "evidence:8f081348643310164d25642e6a07ac3fc9ea4badb962431be24e49920409f0a1",
+        "label": "Why Anthropic\u2019s IPO Hasn\u2019t Lifted Amazon Stock - Trefis",
+        "kind": "evidence",
+        "category": "IPO / public markets",
+        "source": "Trefis",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaURqeVRBR1ViMUNpenk5Z0JqeVU4VGFuRjZ4MzBWTVJYb2pSYTlzdGNab1J3anJPYWNveEMzQ3k4YnNoT2xrUGlzQzhfdUxnNk9WREZiSmNzVmtUam5QcERmQU5xOWQ0M3M3b3pCSmlzY2s5MmxVU1BBZ1dRa3BTaWQwOTc4V0pwRURDN3hqWUw5T2s5QmRfZ0E2dExHcEUxSEw0bWdkXzdFeHM?oc=5",
+        "date": "Tue, 08 Dec 2026 13:19:09 GMT",
+        "summary": "Why Anthropic\u2019s IPO Hasn\u2019t Lifted Amazon Stock Trefis",
+        "score": 5,
         "weight": 1
       },
       {
@@ -14369,30 +14421,6 @@
         "summary": "SpaceX Raised $86 Billion and OpenAI Is Next. This ETF Owns the IPO Class of 2026 24/7 Wall St.",
         "score": 5,
         "weight": 1
-      },
-      {
-        "id": "evidence:744f4550c6cd7d712175e7a425a72ce5ca8771e876afd3f5814aa909080b8655",
-        "label": "SpaceX Raised $86 Billion and OpenAI Is Next. This ETF Owns the IPO Class of 2026 - Yahoo Finance",
-        "kind": "evidence",
-        "category": "IPO / public markets",
-        "source": "Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVFlEenFJbV9WUWxoZEdXRFdwS3lRcDA5ZV8xNGdta1R4Rk9hUnk5eVpTeWdRNmpwemJDbTdnMVlEcnBfSk5MQ1d6OTFJbTd4UGp1ZTh2NWYzNHhqTEdoWjJ0aURLa1U2YUxnbUo0THFNUWVyRk9JX2hwUzFiNWdiYVR2MktQOXlwOGVPaGJRMGwzSmNBaDhZNjJOM1U?oc=5",
-        "date": "Tue, 25 Aug 2026 01:02:00 GMT",
-        "summary": "SpaceX Raised $86 Billion and OpenAI Is Next. This ETF Owns the IPO Class of 2026 Yahoo Finance",
-        "score": 5,
-        "weight": 1
-      },
-      {
-        "id": "evidence:4274ca6474dde05c5174fa90c008e3ee4d137604b9e40f051bf0e4536246e965",
-        "label": "Anthropic Wants to Beat SpaceX\u2019s IPO, and It Could Reprice Every AI Stock You Own - Yahoo Finance",
-        "kind": "evidence",
-        "category": "IPO / public markets",
-        "source": "Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeXg5al9ya0lBS2dXbWhHYVp4MDhuX0ZKdU5ueWE1VE9rX3FQRHdhQjlwSHNqV3c0MkUwZ2VRSHVLckJNT3d4VlRYTlM0dDJlQXphSFdhWHQtYkhtYTIwNk9pQmw1UDJLc3VJb0tLRlVRZm03ZEZWZDJta1Q5TE1fVk1LUnZadElqZjUxeDBLY1dJQzNRSkJKOURLcw?oc=5",
-        "date": "Mon, 24 Aug 2026 16:20:23 GMT",
-        "summary": "Anthropic Wants to Beat SpaceX\u2019s IPO, and It Could Reprice Every AI Stock You Own Yahoo Finance",
-        "score": 5,
-        "weight": 1
       }
     ],
     "edges": [
@@ -14924,6 +14952,13 @@
       {
         "source": "X (Twitter)",
         "target": "evidence:6a27a4cc2e6f4dea1a06476b1361bdf37345d2fbf54a866b0395f0fa80b167f7",
+        "type": "EVIDENCE",
+        "weight": 1,
+        "mentions": 1
+      },
+      {
+        "source": "Meta",
+        "target": "evidence:3fa5c1dfb0c4cebfc3c3ad7be83a6ba452d41030737f007f5fcbed65aca25464",
         "type": "EVIDENCE",
         "weight": 1,
         "mentions": 1
@@ -18515,6 +18550,20 @@
       {
         "source": "Nvidia",
         "target": "evidence:b51bb2cfaf218284903bded9ab0c27b690904ffe4a8d18b0e57bef59b94882e8",
+        "type": "EVIDENCE",
+        "weight": 1,
+        "mentions": 1
+      },
+      {
+        "source": "Amazon",
+        "target": "evidence:8f081348643310164d25642e6a07ac3fc9ea4badb962431be24e49920409f0a1",
+        "type": "EVIDENCE",
+        "weight": 1,
+        "mentions": 1
+      },
+      {
+        "source": "Anthropic",
+        "target": "evidence:8f081348643310164d25642e6a07ac3fc9ea4badb962431be24e49920409f0a1",
         "type": "EVIDENCE",
         "weight": 1,
         "mentions": 1
@@ -24423,34 +24472,6 @@
       {
         "source": "SpaceX",
         "target": "evidence:dd1823efa68312692fe9f387839e8721444d6e86492c9fa736722ad2fa3d82b8",
-        "type": "EVIDENCE",
-        "weight": 1,
-        "mentions": 1
-      },
-      {
-        "source": "OpenAI",
-        "target": "evidence:744f4550c6cd7d712175e7a425a72ce5ca8771e876afd3f5814aa909080b8655",
-        "type": "EVIDENCE",
-        "weight": 1,
-        "mentions": 1
-      },
-      {
-        "source": "SpaceX",
-        "target": "evidence:744f4550c6cd7d712175e7a425a72ce5ca8771e876afd3f5814aa909080b8655",
-        "type": "EVIDENCE",
-        "weight": 1,
-        "mentions": 1
-      },
-      {
-        "source": "Anthropic",
-        "target": "evidence:4274ca6474dde05c5174fa90c008e3ee4d137604b9e40f051bf0e4536246e965",
-        "type": "EVIDENCE",
-        "weight": 1,
-        "mentions": 1
-      },
-      {
-        "source": "SpaceX",
-        "target": "evidence:4274ca6474dde05c5174fa90c008e3ee4d137604b9e40f051bf0e4536246e965",
         "type": "EVIDENCE",
         "weight": 1,
         "mentions": 1
@@ -39256,7 +39277,7 @@
       "amount": null,
       "currency": null,
       "confidence": 0.88,
-      "mentions": 1,
+      "mentions": 2,
       "review_status": "flagged",
       "evidence_text": "Review for debt, guarantees, capital expenditure, customer concentration, refinancing, AI infrastructure commitments, or IPO information.",
       "title": "Amazon SEC filing: 8-K (2026-12-04)",
@@ -39271,7 +39292,7 @@
       "amount": null,
       "currency": null,
       "confidence": 0.82,
-      "mentions": 1,
+      "mentions": 2,
       "review_status": "flagged",
       "evidence_text": "Review for debt, guarantees, capital expenditure, customer concentration, refinancing, AI infrastructure commitments, or IPO information.",
       "title": "Amazon SEC filing: 8-K (2026-12-04)",
@@ -39286,7 +39307,7 @@
       "amount": null,
       "currency": null,
       "confidence": 0.76,
-      "mentions": 1,
+      "mentions": 2,
       "review_status": "flagged",
       "evidence_text": "Review for debt, guarantees, capital expenditure, customer concentration, refinancing, AI infrastructure commitments, or IPO information.",
       "title": "Amazon SEC filing: 8-K (2026-12-04)",
@@ -42881,26 +42902,26 @@
   ],
   "collector_runs": [
     {
-      "id": 1067,
+      "id": 1071,
       "collector": "company-economic-news",
-      "started_at": "2026-12-07T23:49:36+00:00",
-      "completed_at": "2026-12-07T23:49:56+00:00",
+      "started_at": "2026-12-08T21:57:19+00:00",
+      "completed_at": "2026-12-08T21:57:40+00:00",
       "status": "ok",
       "items_seen": 36,
-      "items_new": 29,
+      "items_new": 30,
       "error": null,
       "repair_execution_id": null,
       "target_window_start": null,
       "target_window_end": null,
       "acquisition_start": null,
       "acquisition_end": null,
-      "collection_execution_id": "c4d78a4b-47b9-4f48-ba1a-4621703f27d3"
+      "collection_execution_id": "4d9bb7b3-8c67-48bc-b401-7808376694cd"
     },
     {
-      "id": 1068,
+      "id": 1072,
       "collector": "external-competitive-pressure",
-      "started_at": "2026-12-07T23:49:56+00:00",
-      "completed_at": "2026-12-07T23:49:57+00:00",
+      "started_at": "2026-12-08T21:57:40+00:00",
+      "completed_at": "2026-12-08T21:57:41+00:00",
       "status": "ok",
       "items_seen": 40,
       "items_new": 1,
@@ -42910,7 +42931,7 @@
       "target_window_end": null,
       "acquisition_start": null,
       "acquisition_end": null,
-      "collection_execution_id": "c4d78a4b-47b9-4f48-ba1a-4621703f27d3"
+      "collection_execution_id": "4d9bb7b3-8c67-48bc-b401-7808376694cd"
     },
     {
       "id": 56,
@@ -42929,36 +42950,36 @@
       "collection_execution_id": null
     },
     {
-      "id": 1066,
+      "id": 1070,
       "collector": "google-news-rss",
-      "started_at": "2026-12-07T23:49:32+00:00",
-      "completed_at": "2026-12-07T23:49:36+00:00",
+      "started_at": "2026-12-08T21:57:17+00:00",
+      "completed_at": "2026-12-08T21:57:18+00:00",
       "status": "ok",
       "items_seen": 62,
-      "items_new": 15,
+      "items_new": 3,
       "error": null,
       "repair_execution_id": null,
       "target_window_start": null,
       "target_window_end": null,
       "acquisition_start": null,
       "acquisition_end": null,
-      "collection_execution_id": "c4d78a4b-47b9-4f48-ba1a-4621703f27d3"
+      "collection_execution_id": "4d9bb7b3-8c67-48bc-b401-7808376694cd"
     },
     {
-      "id": 1069,
+      "id": 1073,
       "collector": "sec-edgar",
-      "started_at": "2026-12-07T23:49:57+00:00",
-      "completed_at": "2026-12-07T23:49:59+00:00",
+      "started_at": "2026-12-08T21:57:41+00:00",
+      "completed_at": "2026-12-08T21:57:43+00:00",
       "status": "ok",
       "items_seen": 21,
-      "items_new": 0,
+      "items_new": 1,
       "error": null,
       "repair_execution_id": null,
       "target_window_start": null,
       "target_window_end": null,
       "acquisition_start": null,
       "acquisition_end": null,
-      "collection_execution_id": "c4d78a4b-47b9-4f48-ba1a-4621703f27d3"
+      "collection_execution_id": "4d9bb7b3-8c67-48bc-b401-7808376694cd"
     },
     {
       "id": 57,
@@ -42979,7 +43000,7 @@
   ],
   "document_count": 1500,
   "event_count": 1228,
-  "mention_count": 8803,
+  "mention_count": 8806,
   "review_counts": {
     "provisional": 60,
     "confirmed": 347,
@@ -45745,8 +45766,8 @@
     "modeling_allowed": false
   },
   "acceptance_queue": {
-    "run_id": "c96d87c4cc7f8d7a2e9660df9a31096bdb7349b8079412b18a3b9b8c0b604d0a",
-    "created_at": "2026-12-07T23:50:07+00:00",
+    "run_id": "9dcdad04a4be37528aa1f1a80802099e052d1d80292811f89c26d54cb6e2ea15",
+    "created_at": "2026-12-08T21:57:52+00:00",
     "item_count": 1,
     "pending_review": 0,
     "duplicate_fact": 1,
@@ -45816,6 +45837,6 @@
     "claimed_tier": "heuristic",
     "statement": "Historical benchmark evidence readiness passed; the revised reading has not been historically validated."
   },
-  "database_state_version": "v1-e05ea0c8be7e2570",
-  "database_sha256": "e05ea0c8be7e2570e5071e2c0be3d809b383d86c2f3f745ee9b5f5d53bf1bd63"
+  "database_state_version": "v1-0cafbef8227163d5",
+  "database_sha256": "0cafbef8227163d5bd2f66f07115da00763271743a12d0ab4664c96935b91bbb"
 }
