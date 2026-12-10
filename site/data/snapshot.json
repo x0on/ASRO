@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-08T22:00:00.141404+00:00",
+  "generated_at": "2026-12-10T00:56:15.456832+00:00",
   "thesis": "What if the AI boom isn\u2019t a bubble\u2014but the construction of a financial system that could make the next collapse everyone\u2019s problem?",
   "thesis_explanation": "ASRO is an open-source experiment built to test a hypothesis: that unprecedented AI spending, circular investment, debt, guarantees, infrastructure commitments and increasingly concentrated valuations could create a deeply interconnected financial system\u2014and that, as these companies enter public markets and major indexes, some of that risk could gradually migrate into funds, pensions and ordinary retirement savings. ASRO does not assume this collapse will happen. It continuously collects evidence to determine whether the conditions that could produce it are actually forming\u2014or whether the hypothesis is wrong.",
   "signal": {
-    "score": 75.0,
+    "score": 78.0,
     "label": "FRAGILE",
     "direction": "unknown",
     "known_dimensions": 6,
@@ -15,14 +15,14 @@
     "benchmark_calibration_label": "HISTORICALLY CALIBRATED",
     "calibration_label": "NOT YET CALIBRATED",
     "basis": "reviewed_evidence_heuristic",
-    "reading_as_of": "2026-12-08T21:58:21.836152+00:00",
+    "reading_as_of": "2026-12-10T00:54:36.084503+00:00",
     "support_totals": {
-      "risk": 15.454400000000001,
-      "safety": 3.4800000000000004
+      "risk": 14.4664,
+      "safety": 2.2800000000000002
     }
   },
   "dimensions": {
-    "capital": 82.8,
+    "capital": 81.6,
     "monetization": 41.1,
     "circularity": 71.3,
     "fragility": 59.3,
@@ -30,14 +30,14 @@
     "transmission": null,
     "cannibalization": null,
     "external_pressure": 54.4,
-    "counter_evidence": 33.8
+    "counter_evidence": 40.3
   },
   "dimension_evidence": {
-    "capital": 9,
+    "capital": 8,
     "monetization": 1,
     "fragility": 1,
     "external_pressure": 3,
-    "counter_evidence": 2,
+    "counter_evidence": 1,
     "stress": 1,
     "circularity": 3
   },
@@ -53,7 +53,7 @@
   "dimension_direction": {
     "capital": {
       "direction": "higher_pressure",
-      "evidence_count": 9
+      "evidence_count": 8
     },
     "monetization": {
       "direction": "lower_pressure",
@@ -77,7 +77,7 @@
     },
     "counter_evidence": {
       "direction": "lower_pressure",
-      "evidence_count": 2
+      "evidence_count": 1
     }
   },
   "dimension_evidence_items": {
@@ -209,22 +209,6 @@
         "source": "SEC EDGAR",
         "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/goog-20260930.htm",
         "evidence": "Also, included in this amount is $ 10.0 billion of potential future data center and energy infrastructure backstops in support of our investment in the Crux AI joint venture."
-      },
-      {
-        "variable": "AI capital commitments",
-        "entity": "Oracle",
-        "value": 8500000000.0,
-        "unit": "USD",
-        "role": "measured value",
-        "effect": "raises the warning",
-        "confidence": 0.76,
-        "support": 0.9880000000000001,
-        "date": "2026-09-11",
-        "event_type": "CAPEX_COMMITMENT",
-        "title": "Oracle SEC filing: 10-Q (2026-09-11)",
-        "source": "SEC EDGAR",
-        "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526389274/orcl-20260831.htm",
-        "evidence": "Capital Expenditures : Cash used for capital expenditures increased from $8.5 billion in the first quarter of fiscal 2026 to $28.5 billion in the first quarter of fiscal 2027 primarily due to the expansion of our data centers."
       }
     ],
     "monetization": [
@@ -329,22 +313,6 @@
         "source": "CNBC",
         "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE05d010MmVjcktGQS1WWE95VkxiNXJEQkN3czR3Rk1jejlmNHRPaHFUZTVQZ1BoUDRublhBWHlaNUlfZlJKMkFoTFRadXJYYUpNbGNhRTNEWVVEaTFUSzhPTGI1R0R5SHRvVXdBTGRLdVhkYXlrUU4wMmo0Qk3SAYIBQVVfeXFMTU1ac2pLUU1YMy1aNHNUUFdCU3Q3WEVacW9kcEc4RjRuanZfRDdVZlFwNzBXTUwyZi1fSFBSbVBSQVNUZVhyYnNRdWNQODd1NV95SDVyQ3ZEUUl1QmRDbkF2OVlfblF6dTVsX3o1cU5VOHBDRHFQMDgtNE5PWEhaUmpCQQ?oc=5",
         "evidence": "Amazon posts negative free cash flow of $42.4 billion, holds 2026 capex unchanged - CNBC Amazon posts negative free cash flow of $42.4 billion, holds 2026 capex unchanged CNBC Google News"
-      },
-      {
-        "variable": "Free cash flow strength",
-        "entity": "Oracle",
-        "value": 23.0,
-        "unit": "USD",
-        "role": "measured value",
-        "effect": "lowers the warning",
-        "confidence": 0.8,
-        "support": 1.2000000000000002,
-        "date": "2026-09-11",
-        "event_type": "FREE_CASH_FLOW",
-        "title": "Oracle SEC filing: 10-Q (2026-09-11)",
-        "source": "SEC EDGAR",
-        "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526389274/orcl-20260831.htm",
-        "evidence": "We calculate free cash flow as follows: Three Months Ended August 31, (Dollars in millions) 2026 Change 2025 Net cash provided by operating activities $ 23,103 184% $ 8,140 Capital expenditures (28,499 ) 235% (8,502 ) Free cash flow $ (5,396 ) * $ (362 ) Net income $ 4,760 $ 2,927 Net cash provided by operating activities as a percent of net income 485% 278% * Not meaningful Recent Financing Activities : Common Stock : On February 2, 2026, we entered into an equity distribution agreement with certain sales agents party thereto, as amended on June 23, 2026, pursuant to which we may sell shares of our common stock having aggregate sales proceeds of up to $20 billion from time to time through an \u201cat-the-market\u201d offering program (the 34 Table of Contents ATM Program)."
       }
     ],
     "stress": [
@@ -564,6 +532,20 @@
     }
   ],
   "history": [
+    {
+      "captured_at": "2026-12-10T00:54:36.084503+00:00",
+      "score": 78.0,
+      "label": "FRAGILE",
+      "dimensions": "{\"capital\": 81.6, \"monetization\": 41.1, \"circularity\": 71.3, \"fragility\": 59.3, \"stress\": 55.2, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 40.3}",
+      "indicator_version": "reviewed-evidence-v3"
+    },
+    {
+      "captured_at": "2026-12-10T00:53:58+00:00",
+      "score": 78.0,
+      "label": "FRAGILE",
+      "dimensions": "{\"capital\": 81.6, \"monetization\": 41.1, \"circularity\": 71.3, \"fragility\": 59.3, \"stress\": 55.2, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 40.3}",
+      "indicator_version": "reviewed-evidence-v3"
+    },
     {
       "captured_at": "2026-12-08T21:58:21.836152+00:00",
       "score": 75.0,
@@ -3104,23 +3086,23 @@
       "label": "FORMING",
       "dimensions": "{\"counter_evidence\": 100.0, \"circularity\": 0.38646195307052716, \"monetization\": 100.0, \"cannibalization\": null, \"transmission\": 1.2000000992884452e-08, \"capital\": 93.4405547944364, \"external_pressure\": 16.12, \"fragility\": 12.300000000000006, \"stress\": 58.48}",
       "indicator_version": "legacy-v1"
-    },
-    {
-      "captured_at": "2026-08-21T17:49:46.756969+00:00",
-      "score": 40.1,
-      "label": "FORMING",
-      "dimensions": "{\"monetization\": 100.0, \"cannibalization\": null, \"external_pressure\": 16.12, \"counter_evidence\": 100.0, \"stress\": 58.48, \"fragility\": 12.300000000000006, \"transmission\": 1.2000000992884452e-08, \"capital\": 93.4405547944364, \"circularity\": 0.38646195307052716}",
-      "indicator_version": "legacy-v1"
-    },
-    {
-      "captured_at": "2026-08-21T17:45:33.213028+00:00",
-      "score": 40.1,
-      "label": "FORMING",
-      "dimensions": "{\"capital\": 93.4405547944364, \"transmission\": 1.2000000992884452e-08, \"external_pressure\": 16.12, \"fragility\": 12.300000000000006, \"cannibalization\": null, \"circularity\": 0.38646195307052716, \"monetization\": 100.0, \"stress\": 58.48, \"counter_evidence\": 100.0}",
-      "indicator_version": "legacy-v1"
     }
   ],
   "comparable_history": [
+    {
+      "captured_at": "2026-12-10T00:54:36.084503+00:00",
+      "score": 78.0,
+      "label": "FRAGILE",
+      "dimensions": "{\"capital\": 81.6, \"monetization\": 41.1, \"circularity\": 71.3, \"fragility\": 59.3, \"stress\": 55.2, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 40.3}",
+      "indicator_version": "reviewed-evidence-v3"
+    },
+    {
+      "captured_at": "2026-12-10T00:53:58+00:00",
+      "score": 78.0,
+      "label": "FRAGILE",
+      "dimensions": "{\"capital\": 81.6, \"monetization\": 41.1, \"circularity\": 71.3, \"fragility\": 59.3, \"stress\": 55.2, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 40.3}",
+      "indicator_version": "reviewed-evidence-v3"
+    },
     {
       "captured_at": "2026-12-08T21:58:21.836152+00:00",
       "score": 75.0,
@@ -3803,11 +3785,11 @@
   "news_alerts": {
     "rule_version": "news-alerts-v1",
     "window_days": 90,
-    "as_of": "2026-12-08T22:00:00.144000+00:00",
+    "as_of": "2026-12-10T00:56:15.459182+00:00",
     "counts": {
-      "pressure": 34,
+      "pressure": 32,
       "public_exposure": 1,
-      "context": 7
+      "context": 6
     },
     "items": [
       {
@@ -4589,66 +4571,6 @@
         "underlying_fact_ids": [
           "d4413e69fd66f2d2fa0b890e5eb538cb4b6da5c321dcc4b65f94ae79054fbbb6"
         ]
-      },
-      {
-        "fact_id": "d57925237e94dcc736b9cd11bcf72a707974bde27ad211f62958b99f691be996",
-        "event_id": "8ef3f7c2e94f5bbf1860a6ea0b778beb7988b3b97094e357f51b64b586de2172",
-        "kind": "pressure",
-        "causal_role": "BOOM",
-        "rationale": "Spending commitments increase capital dependent on future demand, not proof of distress.",
-        "rule_version": "news-alerts-v1",
-        "event_type": "CAPEX_COMMITMENT",
-        "title": "Oracle SEC filing: 10-Q (2026-09-11)",
-        "evidence": "Capital Expenditures : Cash used for capital expenditures increased from $8.5 billion in the first quarter of fiscal 2026 to $28.5 billion in the first quarter of fiscal 2027 primarily due to the expansion of our data centers.",
-        "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526389274/orcl-20260831.htm",
-        "date": "2026-09-11T00:00:00+00:00",
-        "reviewed_at": "2026-09-12T13:37:25.484851+00:00",
-        "sources": [
-          "https://www.sec.gov/Archives/edgar/data/1341439/000119312526389274/orcl-20260831.htm"
-        ],
-        "underlying_fact_ids": [
-          "d57925237e94dcc736b9cd11bcf72a707974bde27ad211f62958b99f691be996"
-        ]
-      },
-      {
-        "fact_id": "bbca6f2a86832e94e243566c40b768bdc0987565c5072725767738cd0703b892",
-        "event_id": "3a845a147f713639d4947fb2c03f117119ef063e38160dfd3e5d345e88238cd1",
-        "kind": "pressure",
-        "causal_role": "BOOM",
-        "rationale": "Spending commitments increase capital dependent on future demand, not proof of distress.",
-        "rule_version": "news-alerts-v1",
-        "event_type": "CAPEX_COMMITMENT",
-        "title": "Oracle SEC filing: 10-Q (2026-09-11)",
-        "evidence": "4 Table of Contents ORACLE CORPORATION CONDENSED CONSOLIDATED S TATEMENTS OF CASH FLOWS For the Three Months Ended August 31, 2026 and 2025 (Unaudited) Three Months Ended August 31, (in millions) 2026 2025 Cash flows from operating activities: Net income $ 4,760 $ 2,927 Adjustments to reconcile net income to net cash provided by operating activities: Depreciation 3,156 1,351 Amortization of intangible assets 202 420 Deferred income taxes ( 73 ) 515 Stock-based compensation 1,127 1,124 Other, net ( 4 ) 164 Changes in operating assets and liabilities: Increase in trade receivables, net ( 1,009 ) ( 245 ) Decrease in prepaid expenses and other assets 114 59 Decrease in accounts payable and other liabilities ( 1,076 ) ( 334 ) Increase (decrease) in income taxes payable 546 ( 391 ) Increase in deferred revenues from customer prepayments with significant financing component 11,363 \u2014 Increase in other deferred revenues 3,997 2,550 Net cash provided by operating activities 23,103 8,140 Cash flows from investing activities: Purchases of marketable securities and other investments ( 306 ) ( 471 ) Proceeds from sales and maturities of marketable securities and other investments 225 255 Capital expenditures ( 28,499 ) ( 8,502 ) Net cash used for investing activities ( 28,580 ) ( 8,718 ) Cash flows from financing activities: Proceeds from issuances of common stock via at-the-market program, net of issuance costs 19,909 \u2014 Net proceeds from employee stock programs 41 1,153 Payments of dividends to stockholders ( 1,565 ) ( 1,413 ) Repayments of commercial paper, net \u2014 ( 238 ) (Repayments of) proceeds from short-term financing related to capital expenditures, net ( 830 ) 1,958 Repayments of senior notes, term loan credit agreements and other borrowings ( 4,202 ) ( 1,052 ) Other financing activities, net ( 242 ) ( 198 ) Net cash provided by financing activities 13,111 210 Effect of exchange rate changes on cash, cash equivalents and restricted cash 11 27 Net increase (decrease) in cash, cash equivalents and restricted cash 7,645 ( 341 ) Cash, cash equivalents and restricted cash at beginning of period 31,289 10,786 Cash, cash equivalents and restricted cash at end of period $ 38,934 $ 10,445 Non-cash investing activities: Unpaid capital expenditures $ 6,247 $ 4,010 See notes to condensed consolidated financial statements.",
-        "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526389274/orcl-20260831.htm",
-        "date": "2026-09-11T00:00:00+00:00",
-        "reviewed_at": "2026-09-12T13:37:25.484851+00:00",
-        "sources": [
-          "https://www.sec.gov/Archives/edgar/data/1341439/000119312526389274/orcl-20260831.htm"
-        ],
-        "underlying_fact_ids": [
-          "bbca6f2a86832e94e243566c40b768bdc0987565c5072725767738cd0703b892"
-        ]
-      },
-      {
-        "fact_id": "af5368654401d287c4566ce632ffe17158e4137806aca0ef729db7f86602052e",
-        "event_id": "6599adb9ad666336c4ac8a65ea7bb50a4a7c7692636c20004293b5776e330d67",
-        "kind": "context",
-        "causal_role": "RESILIENCE",
-        "rationale": "Cash flow informs self-funding capacity; its sign and trend must be read from the source.",
-        "rule_version": "news-alerts-v1",
-        "event_type": "FREE_CASH_FLOW",
-        "title": "Oracle SEC filing: 10-Q (2026-09-11)",
-        "evidence": "We calculate free cash flow as follows: Three Months Ended August 31, (Dollars in millions) 2026 Change 2025 Net cash provided by operating activities $ 23,103 184% $ 8,140 Capital expenditures (28,499 ) 235% (8,502 ) Free cash flow $ (5,396 ) * $ (362 ) Net income $ 4,760 $ 2,927 Net cash provided by operating activities as a percent of net income 485% 278% * Not meaningful Recent Financing Activities : Common Stock : On February 2, 2026, we entered into an equity distribution agreement with certain sales agents party thereto, as amended on June 23, 2026, pursuant to which we may sell shares of our common stock having aggregate sales proceeds of up to $20 billion from time to time through an \u201cat-the-market\u201d offering program (the 34 Table of Contents ATM Program).",
-        "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526389274/orcl-20260831.htm",
-        "date": "2026-09-11T00:00:00+00:00",
-        "reviewed_at": "2026-09-12T13:37:25.484851+00:00",
-        "sources": [
-          "https://www.sec.gov/Archives/edgar/data/1341439/000119312526389274/orcl-20260831.htm"
-        ],
-        "underlying_fact_ids": [
-          "af5368654401d287c4566ce632ffe17158e4137806aca0ef729db7f86602052e"
-        ]
       }
     ]
   },
@@ -4664,13 +4586,13 @@
         "id": "Alphabet",
         "label": "Alphabet",
         "kind": "company",
-        "weight": 70
+        "weight": 71
       },
       {
         "id": "OpenAI",
         "label": "OpenAI",
         "kind": "company",
-        "weight": 47
+        "weight": 50
       },
       {
         "id": "Anthropic",
@@ -4679,16 +4601,16 @@
         "weight": 37
       },
       {
+        "id": "Nvidia",
+        "label": "Nvidia",
+        "kind": "company",
+        "weight": 31
+      },
+      {
         "id": "Oracle",
         "label": "Oracle",
         "kind": "company",
         "weight": 30
-      },
-      {
-        "id": "Nvidia",
-        "label": "Nvidia",
-        "kind": "company",
-        "weight": 26
       },
       {
         "id": "Alibaba",
@@ -4928,6 +4850,54 @@
         "date": "2022-10-27",
         "summary": "Twitter reported that the merger was completed on October 27, 2022 and Twitter became a wholly owned subsidiary of X Holdings. The transaction valued Twitter at approximately $44 billion.",
         "score": 20,
+        "weight": 1
+      },
+      {
+        "id": "evidence:07c093b1cae76f6e6836c035a31396d4ca0a0f76656e4be9cb74344dc570c1e9",
+        "label": "CoreWeave SEC filing: 8-K (2026-12-09)",
+        "kind": "evidence",
+        "category": "Credit / infrastructure",
+        "source": "SEC EDGAR",
+        "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000490/crwv-20261207.htm",
+        "date": "2026-12-09",
+        "summary": "SEC filing 8-K for CoreWeave. Review for debt, guarantees, capital expenditure, customer concentration, refinancing, AI infrastructure commitments, or IPO information.",
+        "score": 13,
+        "weight": 1
+      },
+      {
+        "id": "evidence:31ba2a93caa4da0fc03fcc4055a8e028fc0175403066b8428b69e80de59f4f7d",
+        "label": "Microsoft SEC filing: 8-K (2026-12-09)",
+        "kind": "evidence",
+        "category": "Credit / infrastructure",
+        "source": "SEC EDGAR",
+        "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526492053/d189247d8k.htm",
+        "date": "2026-12-09",
+        "summary": "SEC filing 8-K for Microsoft. Review for debt, guarantees, capital expenditure, customer concentration, refinancing, AI infrastructure commitments, or IPO information.",
+        "score": 13,
+        "weight": 1
+      },
+      {
+        "id": "evidence:2b22a06714c9f53408fccaa510fe80455f90ab938b2f345f4fa710686e894ce4",
+        "label": "NVIDIA SEC filing: 8-K (2026-12-09)",
+        "kind": "evidence",
+        "category": "Credit / infrastructure",
+        "source": "SEC EDGAR",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm",
+        "date": "2026-12-09",
+        "summary": "SEC filing 8-K for NVIDIA. Review for debt, guarantees, capital expenditure, customer concentration, refinancing, AI infrastructure commitments, or IPO information.",
+        "score": 13,
+        "weight": 1
+      },
+      {
+        "id": "evidence:01ac0c959ed4ea50eadb2945136ca62ea5b7bd7644304f71715a5008f759b016",
+        "label": "NVIDIA SEC filing: 10-Q (2026-12-09)",
+        "kind": "evidence",
+        "category": "Credit / infrastructure",
+        "source": "SEC EDGAR",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+        "date": "2026-12-09",
+        "summary": "SEC filing 10-Q for NVIDIA. Review for debt, guarantees, capital expenditure, customer concentration, refinancing, AI infrastructure commitments, or IPO information.",
+        "score": 13,
         "weight": 1
       },
       {
@@ -7979,6 +7949,18 @@
         "weight": 1
       },
       {
+        "id": "evidence:84920b74321dd5468607f329bb535a0139476a0d93dff397b0180c6b3429e011",
+        "label": "SpaceX and Anthropic led 2026\u2019s IPO boom, and OpenAI could follow in 2027 - Crypto Briefing",
+        "kind": "evidence",
+        "category": "IPO / public markets",
+        "source": "Crypto Briefing",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ra1RYYjRXdHhqLUpXUlR5cEd0bVl0dlppeFlTenptcWtfN2kyb3FkNVJRZXYzWWYwbW8xQkUtU1FIYzBCaXJRQlg1Y09BNWNFcmpuT3daVXg4al9xVHZWM05QaFRRV1lTXy14VVdVQ1BiNUNFTFQ0?oc=5",
+        "date": "Wed, 09 Dec 2026 15:35:28 GMT",
+        "summary": "SpaceX and Anthropic led 2026\u2019s IPO boom, and OpenAI could follow in 2027 Crypto Briefing",
+        "score": 6,
+        "weight": 1
+      },
+      {
         "id": "evidence:fb61fd64416c9bec6af62a04bc9a50e00b9e5850daf26c81315f870b3b9b4664",
         "label": "SpaceX and Anthropic First, OpenAI Next: How IPOs Drain Capital From Bitcoin - Benzinga",
         "kind": "evidence",
@@ -9080,6 +9062,54 @@
         "date": "Wed, 05 Nov 2025 08:00:00 GMT",
         "summary": "Nvidia Deals: Round Tripping Or Vendor Financing? - RIA Real Investment Advice",
         "score": 6,
+        "weight": 1
+      },
+      {
+        "id": "evidence:8b1bcbd75f088ee3de6b9db2eeb69163a5289c8ec443c72b74ddbd9704023bf6",
+        "label": "AI Drama \u2014 Anthropic IPO and Jensen Huang\u2019s NVIDIA Saga - Fair Observer",
+        "kind": "evidence",
+        "category": "IPO / public markets",
+        "source": "Fair Observer",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNjNkaGxaMWJydmdKVlNKTEFYcWdmTHZnMzhnamhacENNeEZXSm1lRXpTeXBiSlFkNS0yWUdFOERvSTNTNDhTTkNwM1ZNNkgzaktYOVZ2OWxCQWtQYVV4X002U3lReVZnQm5lcGtfNzh4T2x5bWFERjE3NTNoMEdGMzdGbXlmYl9zNURWNFcxeUtIUHdfaFcwdDdpRQ?oc=5",
+        "date": "Wed, 09 Dec 2026 13:51:16 GMT",
+        "summary": "AI Drama \u2014 Anthropic IPO and Jensen Huang\u2019s NVIDIA Saga Fair Observer",
+        "score": 5,
+        "weight": 1
+      },
+      {
+        "id": "evidence:0757e61657d2a052adcc412771dac1934cddf7679cccf514be145b8ecda5b8ba",
+        "label": "\u2018Free Pop Is Over\u2019 for OpenAI After Anthropic\u2019s Rout, Tech Analyst Luke Lango Says: But a Late-2027 IPO Could \u2018Ride the Recovery\u2019 - Yahoo Finance",
+        "kind": "evidence",
+        "category": "IPO / public markets",
+        "source": "Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbW1WblAybmJmLVV6bERqUVFtNGJqX2xBbTZaNWY3UnNnZzJHRW1GMldhWk53LUUybC1vWnlDUTR4X0pHdVpUWEhOeVU2dnVzT1NOelBqZWJKalN4RHFvM21QWnJjXzlzT29WVFJEUmNJSTRRWEFOUDFqT0lXTEZCdzBUQ0JvWHV2RzlZc1hCQkFWVFZmQm9TR18tNA?oc=5",
+        "date": "Wed, 25 Nov 2026 08:00:00 GMT",
+        "summary": "\u2018Free Pop Is Over\u2019 for OpenAI After Anthropic\u2019s Rout, Tech Analyst Luke Lango Says: But a Late-2027 IPO Could \u2018Ride the Recovery\u2019 Yahoo Finance",
+        "score": 5,
+        "weight": 1
+      },
+      {
+        "id": "evidence:c6c4a4f867dcca64daab8d073e6c7f092cfc724cc6f25cab5509a6be3edc462c",
+        "label": "SpaceX and Anthropic Opened the IPO Floodgates. Here Are 3 Tech IPOs to Watch for Next. - The Globe and Mail",
+        "kind": "evidence",
+        "category": "IPO / public markets",
+        "source": "The Globe and Mail",
+        "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPN2ZNY3VyazBnTHRnTWN1WU9saTV0OE15QjZZQ3JfdzNLUGdIdnFoMEZJUGRjY0YzZXAwWGd0M1RWQlpEYTUyX180NUsycW9fM3ItQTZGcnhRNFhpbmprYkUyNm9TSmZCT2VNdVFmMXJTNl9ZSFpuTWwzT20tUzBCcXZPb0V1RnNGVC0zWEdaaFJWSkZEanJYelpZNHdaXzl3eE5NUUhSYndDUms1LVFkYXNpbnVlTC1lRWJybDN4NTk0VlZGRmFhc29VOGRzaXFCR2VuUGZ3WURUNHF4dVBBaGZudTNOWDlPWVhHb1dkbDBaXzE3Q2h3ZTI1RlNYQQ?oc=5",
+        "date": "Wed, 09 Dec 2026 15:51:22 GMT",
+        "summary": "SpaceX and Anthropic Opened the IPO Floodgates. Here Are 3 Tech IPOs to Watch for Next. The Globe and Mail",
+        "score": 5,
+        "weight": 1
+      },
+      {
+        "id": "evidence:1bec36c5c82e49b78a33dcea4a1b49bc5208ca1bc4c55e3bbdb7f17cbada5bca",
+        "label": "OpenAI's Greg Brockman calls a 2027 IPO most likely, weeks after Anthropic listed - Startup Fortune",
+        "kind": "evidence",
+        "category": "IPO / public markets",
+        "source": "Startup Fortune",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMTNSUVppQlh5aHM2TUxIZ215T1dmZzlvZnk3cDYwY2tadFNxa0JtQW5tSi1od1k0eGlkRFdyamxaLWtJXzA5bUVBRkNWRjBBN3c4QkpnM0gzVThkaGF5N0stWF9zZ1dOQXpaQ3RlRE5QOEJOdHZ1c0x5cVpsWUZRM1pBWjh5R0hXV0FMRTdyUjBDRFR4WUxYYjhadXJyWVk0VnJOMlhXcFNTZVE?oc=5",
+        "date": "Wed, 09 Dec 2026 01:54:14 GMT",
+        "summary": "OpenAI's Greg Brockman calls a 2027 IPO most likely, weeks after Anthropic listed Startup Fortune",
+        "score": 5,
         "weight": 1
       },
       {
@@ -14313,117 +14343,30 @@
         "summary": "OpenAI receives $5.5B in SB Energy warrants ahead of SoftBank IPO: WSJ The News International",
         "score": 5,
         "weight": 1
-      },
-      {
-        "id": "evidence:b2b828ed80affc1aad22ef26ad55074c7e5388021184c7c2e3c477dda42b7453",
-        "label": "Anthropic Wants to Go Bigger Than SpaceX\u2014Claude Maker Reportedly Eyes $30 Trillion Revenue Opportunity Ahead of Fall IPO - Yahoo Finance",
-        "kind": "evidence",
-        "category": "IPO / public markets",
-        "source": "Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOb1Z2Z0xoQko1VW04UU1EaEFSZ0dIckRKcjEyemp6Y3JPRTBLOTY0M1ZGdU95U3JISExha0p5LWhjWVhMVVI0cTRDeG5oLWNQUTZaT21TX0JBS3hKVjI4dFd2aG9wQUk1akFwZlpTRnpPUHJvbVhLTjZmT3pFM1hXd0hpODFSTWU5QjR0UWI4SHlQQUFfYmlqdk9LVkswaXVyaEE?oc=5",
-        "date": "Fri, 28 Aug 2026 12:30:54 GMT",
-        "summary": "Anthropic Wants to Go Bigger Than SpaceX\u2014Claude Maker Reportedly Eyes $30 Trillion Revenue Opportunity Ahead of Fall IPO Yahoo Finance",
-        "score": 5,
-        "weight": 1
-      },
-      {
-        "id": "evidence:118bd2a2b5c130c8ff7d7695ddb5b584b18d9fa64ea0bcc04bd6c7c9b8c87c78",
-        "label": "How The Anthropic And OpenAI IPOs Could Shake Up The AI Brawl - Investor's Business Daily",
-        "kind": "evidence",
-        "category": "IPO / public markets",
-        "source": "Investor's Business Daily",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSVp1eHJqM0t1clZEdUMzeURaeko5TFpJR2hVdHV5TUo1VGs4b1JXRm50R1ZBUlN4U2pJQzFiYzZJLUhhcVEwTXFtS3hVb1pfa2RkX05Na3RGQnlhdzMtN2p0YUtqbDkweG1xRFh0U1VmeENZYW1zdnliZTcyNjdIMGlaZDBTb2tMSmQ1UmZ0cnI1LVA1?oc=5",
-        "date": "Fri, 28 Aug 2026 12:05:00 GMT",
-        "summary": "How The Anthropic And OpenAI IPOs Could Shake Up The AI Brawl Investor's Business Daily",
-        "score": 5,
-        "weight": 1
-      },
-      {
-        "id": "evidence:fe6376512411037f7566d48dca7981974d50ab908bfa0dd7ece4a81767ede4c6",
-        "label": "Nasdaq-100 futures surge 1.5% as Nvidia earnings lift tech sector. - CME Group",
-        "kind": "evidence",
-        "category": "Risk distribution",
-        "source": "CME Group",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRXFzMGtJQ1FJaURNVEFpcVBRQVdnWmUzSU9RSnRfLTkweHBvVE0ydTRVMno0dUxJSnJFUDFvbndzcHN4MENiUHVsdVdwQ0Jrc0I0cUc0RDVEM2h3R3pvUmREM1luNXBQa2JaUHpXSEVTMk1hVm1qMnBoclhlcHRMeGFvU0hwbVZ6aE9ZTGZfWTMxYjM1Y0ZZMHNPck1QMzNXSVc2aEJYZWR2Wi10RWVETQ?oc=5",
-        "date": "Fri, 28 Aug 2026 00:13:30 GMT",
-        "summary": "Nasdaq-100 futures surge 1.5% as Nvidia earnings lift tech sector. CME Group",
-        "score": 5,
-        "weight": 1
-      },
-      {
-        "id": "evidence:1678c0ecff6099e1e8f83c88a334afa3f5a5f659131a131b99f136752155ca7c",
-        "label": "Anthropic\u2019s IPO math just got more aggressive than SpaceX\u2019s - thestreet.com",
-        "kind": "evidence",
-        "category": "IPO / public markets",
-        "source": "thestreet.com",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9CclFCRkRiTHZTd1ZqMGJqWHI5QXpFcU9UYTR5QjdMSFN4VE1LRjREblNRV1YtRkxnVk5aRXg0Wjdxd3FBSk52MG44VGl0ZlY1aUQtVnJ4b1VnaG45LXJTd1ZOUFFMQ09nZ2VVUzRSRWF2TklUWGVabnFURFA?oc=5",
-        "date": "Thu, 27 Aug 2026 15:03:00 GMT",
-        "summary": "Anthropic\u2019s IPO math just got more aggressive than SpaceX\u2019s thestreet.com",
-        "score": 5,
-        "weight": 1
-      },
-      {
-        "id": "evidence:eb644dee29db7f63342c0478629000c3cb50c3c7b9f60288c17d6bebc7dee8c9",
-        "label": "Anthropic Considers Letting Shareholders Sell In IPO, Departing from SpaceX Playbook - The Information",
-        "kind": "evidence",
-        "category": "IPO / public markets",
-        "source": "The Information",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRlBPakdvNTViSHNvdWxubjlLejMtS0dwbkdseEczM0NlelloNENycmdNYlNQbHhTZVI0OWtxbEtZczR0OXVPRmpKZkhuRXRtTW05ZF9KV3ZPaWpaTnNnZlpYM0dWNVhrM0VCakMzNTJpQzZ1X1ZEUUFEd3h0Q3JPVTNLSFJlR0VXN21ONVZvRjFTREFnVVdoR1NDNmVHc25PcHhTVVB0TllWMmc0a0tCOEdZcHZ3dw?oc=5",
-        "date": "Thu, 27 Aug 2026 18:12:00 GMT",
-        "summary": "Anthropic Considers Letting Shareholders Sell In IPO, Departing from SpaceX Playbook The Information",
-        "score": 5,
-        "weight": 1
-      },
-      {
-        "id": "evidence:c17240aba53fa99353c5008e593cc27d5fef6e41570545c51a9ce0475c1a2dbc",
-        "label": "[Anthropic vs. OpenAI] On the Eve of IPOs, a Battle for Dominance in a $30 Trillion Market! Searching for the \"Next Star\" from the AI Ecosystems of These Two Companies - Moomoo",
-        "kind": "evidence",
-        "category": "IPO / public markets",
-        "source": "Moomoo",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQV045a0FEVDJiT2VXaFRJVF9mRkJjYjNYeWt2OTBxbkM0ZVVQYVlHTmduX256WG91MzBZN1dDcnIxMEdKYWZBalNwRHJsZGlUdm5TWHlaSHNRR3J1Y3Vmd2hBcGNmQjFkWm55Xzl5OTRQcDVpbGV3ZUF0YWZsbm9remV6UVlub3JKZ3RTbGRSdmMzSU8wNUZYNnFoQjJwbkhqelE?oc=5",
-        "date": "Wed, 26 Aug 2026 08:20:55 GMT",
-        "summary": "[Anthropic vs. OpenAI] On the Eve of IPOs, a Battle for Dominance in a $30 Trillion Market! Searching for the \"Next Star\" from the AI Ecosystems of These Two Companies Moomoo",
-        "score": 5,
-        "weight": 1
-      },
-      {
-        "id": "evidence:7bd689f5194696c7c3a7a05c59429c6714bccba765a83293d1bfc74fbff88eae",
-        "label": "Ahead of OpenAI, Anthropic IPOs, AI Investing Splits by Model Ecosystem - Seoul Economic Daily",
-        "kind": "evidence",
-        "category": "IPO / public markets",
-        "source": "Seoul Economic Daily",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWWk3eHF1STlPYTdQVk5ZcHNVQVpUTVI0aktSYnZlOXB4b3ZvU2RTRDd2LWQ5YTUtbjFTdl9rNzdOd1pjejlobkJsTzdfLTY4ZmJrRDhOek5nZUxGY3hVdVhTYVBsUndSYlFEOTd0QkU4NzdmeFZ1Q2ZaNnRuRGJwTnVFSzhwZ0NPZ2xqTkxyUzMtbV9DYngwUS1oZk1DcVNTR21R?oc=5",
-        "date": "Wed, 26 Aug 2026 01:00:05 GMT",
-        "summary": "Ahead of OpenAI, Anthropic IPOs, AI Investing Splits by Model Ecosystem Seoul Economic Daily",
-        "score": 5,
-        "weight": 1
-      },
-      {
-        "id": "evidence:439997eeda34c3729b1916f9a0035d0d7536d82881b81d7f77761bb55b24abce",
-        "label": "SpaceX Raised $86 Billion and OpenAI Is Next. This ETF Owns the IPO Class of 2026 - AOL.com",
-        "kind": "evidence",
-        "category": "IPO / public markets",
-        "source": "AOL.com",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPaW5EQmZZZVpmVDkwZ1V0S3NFUEdpLTFmRmtheU10ZTdqRXFLQXZsX3Vock1PUllJT2tLT2dUNm02TDFaTkp5ZDlKZklVZnFFc3VCbFFtYm96SXRuTHRJc284amhsZHR3bWhERV9vSE9LU194UW5wRklYWEJiZ3ZxVw?oc=5",
-        "date": "Tue, 25 Aug 2026 01:18:57 GMT",
-        "summary": "SpaceX Raised $86 Billion and OpenAI Is Next. This ETF Owns the IPO Class of 2026 AOL.com",
-        "score": 5,
-        "weight": 1
-      },
-      {
-        "id": "evidence:dd1823efa68312692fe9f387839e8721444d6e86492c9fa736722ad2fa3d82b8",
-        "label": "SpaceX Raised $86 Billion and OpenAI Is Next. This ETF Owns the IPO Class of 2026 - 24/7 Wall St.",
-        "kind": "evidence",
-        "category": "IPO / public markets",
-        "source": "24/7 Wall St.",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPczJRYklpWnNTdmgzQUV0OGFQT2JraVpBUjk4dnNOZjN0TDFCLVR3VFMwdUJ5YmNiZXpINUd1b1RVdEF3aXhfTUs5eEV3QkdKQVNtUDhsVVJqemN4OVpPMnJtckNnMHJmM3o0TzVSX0dqSjc1ZGo1aFg0LUNxMUZRdVQ1ZGNRUTZqRVFZeFpyYm0tZDdDRDIxSGFWRk1laTh4c3VndnZDRnl0TEtLTF90UjZPbWd5SDkyUkxVVEcxSGZycUVHc2c?oc=5",
-        "date": "Tue, 25 Aug 2026 01:02:52 GMT",
-        "summary": "SpaceX Raised $86 Billion and OpenAI Is Next. This ETF Owns the IPO Class of 2026 24/7 Wall St.",
-        "score": 5,
-        "weight": 1
       }
     ],
     "edges": [
+      {
+        "source": "OpenAI",
+        "target": "Nvidia",
+        "type": "GUARANTEES",
+        "weight": 1,
+        "mentions": 1
+      },
+      {
+        "source": "Nvidia",
+        "target": "OpenAI",
+        "type": "GUARANTEES",
+        "weight": 2,
+        "mentions": 2
+      },
+      {
+        "source": "Alphabet",
+        "target": "Nvidia",
+        "type": "BENCHMARK_GAIN",
+        "weight": 1,
+        "mentions": 1
+      },
       {
         "source": "Nvidia",
         "target": "OpenAI",
@@ -14789,13 +14732,6 @@
         "mentions": 1
       },
       {
-        "source": "Nvidia",
-        "target": "OpenAI",
-        "type": "GUARANTEES",
-        "weight": 1,
-        "mentions": 1
-      },
-      {
         "source": "Oracle",
         "target": "SoftBank",
         "type": "CAPEX_COMMITMENT",
@@ -14952,6 +14888,34 @@
       {
         "source": "X (Twitter)",
         "target": "evidence:6a27a4cc2e6f4dea1a06476b1361bdf37345d2fbf54a866b0395f0fa80b167f7",
+        "type": "EVIDENCE",
+        "weight": 1,
+        "mentions": 1
+      },
+      {
+        "source": "CoreWeave",
+        "target": "evidence:07c093b1cae76f6e6836c035a31396d4ca0a0f76656e4be9cb74344dc570c1e9",
+        "type": "EVIDENCE",
+        "weight": 1,
+        "mentions": 1
+      },
+      {
+        "source": "Microsoft",
+        "target": "evidence:31ba2a93caa4da0fc03fcc4055a8e028fc0175403066b8428b69e80de59f4f7d",
+        "type": "EVIDENCE",
+        "weight": 1,
+        "mentions": 1
+      },
+      {
+        "source": "Nvidia",
+        "target": "evidence:2b22a06714c9f53408fccaa510fe80455f90ab938b2f345f4fa710686e894ce4",
+        "type": "EVIDENCE",
+        "weight": 1,
+        "mentions": 1
+      },
+      {
+        "source": "Nvidia",
+        "target": "evidence:01ac0c959ed4ea50eadb2945136ca62ea5b7bd7644304f71715a5008f759b016",
         "type": "EVIDENCE",
         "weight": 1,
         "mentions": 1
@@ -16883,6 +16847,27 @@
       },
       {
         "source": "Anthropic",
+        "target": "evidence:84920b74321dd5468607f329bb535a0139476a0d93dff397b0180c6b3429e011",
+        "type": "EVIDENCE",
+        "weight": 1,
+        "mentions": 1
+      },
+      {
+        "source": "OpenAI",
+        "target": "evidence:84920b74321dd5468607f329bb535a0139476a0d93dff397b0180c6b3429e011",
+        "type": "EVIDENCE",
+        "weight": 1,
+        "mentions": 1
+      },
+      {
+        "source": "SpaceX",
+        "target": "evidence:84920b74321dd5468607f329bb535a0139476a0d93dff397b0180c6b3429e011",
+        "type": "EVIDENCE",
+        "weight": 1,
+        "mentions": 1
+      },
+      {
+        "source": "Anthropic",
         "target": "evidence:fb61fd64416c9bec6af62a04bc9a50e00b9e5850daf26c81315f870b3b9b4664",
         "type": "EVIDENCE",
         "weight": 1,
@@ -18550,6 +18535,62 @@
       {
         "source": "Nvidia",
         "target": "evidence:b51bb2cfaf218284903bded9ab0c27b690904ffe4a8d18b0e57bef59b94882e8",
+        "type": "EVIDENCE",
+        "weight": 1,
+        "mentions": 1
+      },
+      {
+        "source": "Anthropic",
+        "target": "evidence:8b1bcbd75f088ee3de6b9db2eeb69163a5289c8ec443c72b74ddbd9704023bf6",
+        "type": "EVIDENCE",
+        "weight": 1,
+        "mentions": 1
+      },
+      {
+        "source": "Nvidia",
+        "target": "evidence:8b1bcbd75f088ee3de6b9db2eeb69163a5289c8ec443c72b74ddbd9704023bf6",
+        "type": "EVIDENCE",
+        "weight": 1,
+        "mentions": 1
+      },
+      {
+        "source": "Anthropic",
+        "target": "evidence:0757e61657d2a052adcc412771dac1934cddf7679cccf514be145b8ecda5b8ba",
+        "type": "EVIDENCE",
+        "weight": 1,
+        "mentions": 1
+      },
+      {
+        "source": "OpenAI",
+        "target": "evidence:0757e61657d2a052adcc412771dac1934cddf7679cccf514be145b8ecda5b8ba",
+        "type": "EVIDENCE",
+        "weight": 1,
+        "mentions": 1
+      },
+      {
+        "source": "Anthropic",
+        "target": "evidence:c6c4a4f867dcca64daab8d073e6c7f092cfc724cc6f25cab5509a6be3edc462c",
+        "type": "EVIDENCE",
+        "weight": 1,
+        "mentions": 1
+      },
+      {
+        "source": "SpaceX",
+        "target": "evidence:c6c4a4f867dcca64daab8d073e6c7f092cfc724cc6f25cab5509a6be3edc462c",
+        "type": "EVIDENCE",
+        "weight": 1,
+        "mentions": 1
+      },
+      {
+        "source": "Anthropic",
+        "target": "evidence:1bec36c5c82e49b78a33dcea4a1b49bc5208ca1bc4c55e3bbdb7f17cbada5bca",
+        "type": "EVIDENCE",
+        "weight": 1,
+        "mentions": 1
+      },
+      {
+        "source": "OpenAI",
+        "target": "evidence:1bec36c5c82e49b78a33dcea4a1b49bc5208ca1bc4c55e3bbdb7f17cbada5bca",
         "type": "EVIDENCE",
         "weight": 1,
         "mentions": 1
@@ -24353,125 +24394,6 @@
       {
         "source": "SoftBank",
         "target": "evidence:1238fb6b7d058e68b853271c52b8ff9063d78f1d9707dc50f56eb0162599c840",
-        "type": "EVIDENCE",
-        "weight": 1,
-        "mentions": 1
-      },
-      {
-        "source": "Anthropic",
-        "target": "evidence:b2b828ed80affc1aad22ef26ad55074c7e5388021184c7c2e3c477dda42b7453",
-        "type": "EVIDENCE",
-        "weight": 1,
-        "mentions": 1
-      },
-      {
-        "source": "SpaceX",
-        "target": "evidence:b2b828ed80affc1aad22ef26ad55074c7e5388021184c7c2e3c477dda42b7453",
-        "type": "EVIDENCE",
-        "weight": 1,
-        "mentions": 1
-      },
-      {
-        "source": "Anthropic",
-        "target": "evidence:118bd2a2b5c130c8ff7d7695ddb5b584b18d9fa64ea0bcc04bd6c7c9b8c87c78",
-        "type": "EVIDENCE",
-        "weight": 1,
-        "mentions": 1
-      },
-      {
-        "source": "OpenAI",
-        "target": "evidence:118bd2a2b5c130c8ff7d7695ddb5b584b18d9fa64ea0bcc04bd6c7c9b8c87c78",
-        "type": "EVIDENCE",
-        "weight": 1,
-        "mentions": 1
-      },
-      {
-        "source": "Nvidia",
-        "target": "evidence:fe6376512411037f7566d48dca7981974d50ab908bfa0dd7ece4a81767ede4c6",
-        "type": "EVIDENCE",
-        "weight": 1,
-        "mentions": 1
-      },
-      {
-        "source": "Anthropic",
-        "target": "evidence:1678c0ecff6099e1e8f83c88a334afa3f5a5f659131a131b99f136752155ca7c",
-        "type": "EVIDENCE",
-        "weight": 1,
-        "mentions": 1
-      },
-      {
-        "source": "SpaceX",
-        "target": "evidence:1678c0ecff6099e1e8f83c88a334afa3f5a5f659131a131b99f136752155ca7c",
-        "type": "EVIDENCE",
-        "weight": 1,
-        "mentions": 1
-      },
-      {
-        "source": "Anthropic",
-        "target": "evidence:eb644dee29db7f63342c0478629000c3cb50c3c7b9f60288c17d6bebc7dee8c9",
-        "type": "EVIDENCE",
-        "weight": 1,
-        "mentions": 1
-      },
-      {
-        "source": "SpaceX",
-        "target": "evidence:eb644dee29db7f63342c0478629000c3cb50c3c7b9f60288c17d6bebc7dee8c9",
-        "type": "EVIDENCE",
-        "weight": 1,
-        "mentions": 1
-      },
-      {
-        "source": "Anthropic",
-        "target": "evidence:c17240aba53fa99353c5008e593cc27d5fef6e41570545c51a9ce0475c1a2dbc",
-        "type": "EVIDENCE",
-        "weight": 1,
-        "mentions": 1
-      },
-      {
-        "source": "OpenAI",
-        "target": "evidence:c17240aba53fa99353c5008e593cc27d5fef6e41570545c51a9ce0475c1a2dbc",
-        "type": "EVIDENCE",
-        "weight": 1,
-        "mentions": 1
-      },
-      {
-        "source": "Anthropic",
-        "target": "evidence:7bd689f5194696c7c3a7a05c59429c6714bccba765a83293d1bfc74fbff88eae",
-        "type": "EVIDENCE",
-        "weight": 1,
-        "mentions": 1
-      },
-      {
-        "source": "OpenAI",
-        "target": "evidence:7bd689f5194696c7c3a7a05c59429c6714bccba765a83293d1bfc74fbff88eae",
-        "type": "EVIDENCE",
-        "weight": 1,
-        "mentions": 1
-      },
-      {
-        "source": "OpenAI",
-        "target": "evidence:439997eeda34c3729b1916f9a0035d0d7536d82881b81d7f77761bb55b24abce",
-        "type": "EVIDENCE",
-        "weight": 1,
-        "mentions": 1
-      },
-      {
-        "source": "SpaceX",
-        "target": "evidence:439997eeda34c3729b1916f9a0035d0d7536d82881b81d7f77761bb55b24abce",
-        "type": "EVIDENCE",
-        "weight": 1,
-        "mentions": 1
-      },
-      {
-        "source": "OpenAI",
-        "target": "evidence:dd1823efa68312692fe9f387839e8721444d6e86492c9fa736722ad2fa3d82b8",
-        "type": "EVIDENCE",
-        "weight": 1,
-        "mentions": 1
-      },
-      {
-        "source": "SpaceX",
-        "target": "evidence:dd1823efa68312692fe9f387839e8721444d6e86492c9fa736722ad2fa3d82b8",
         "type": "EVIDENCE",
         "weight": 1,
         "mentions": 1
@@ -39277,7 +39199,7 @@
       "amount": null,
       "currency": null,
       "confidence": 0.88,
-      "mentions": 2,
+      "mentions": 30,
       "review_status": "flagged",
       "evidence_text": "Review for debt, guarantees, capital expenditure, customer concentration, refinancing, AI infrastructure commitments, or IPO information.",
       "title": "Amazon SEC filing: 8-K (2026-12-04)",
@@ -39292,7 +39214,7 @@
       "amount": null,
       "currency": null,
       "confidence": 0.82,
-      "mentions": 2,
+      "mentions": 6,
       "review_status": "flagged",
       "evidence_text": "Review for debt, guarantees, capital expenditure, customer concentration, refinancing, AI infrastructure commitments, or IPO information.",
       "title": "Amazon SEC filing: 8-K (2026-12-04)",
@@ -39307,11 +39229,206 @@
       "amount": null,
       "currency": null,
       "confidence": 0.76,
-      "mentions": 2,
+      "mentions": 7,
       "review_status": "flagged",
       "evidence_text": "Review for debt, guarantees, capital expenditure, customer concentration, refinancing, AI infrastructure commitments, or IPO information.",
       "title": "Amazon SEC filing: 8-K (2026-12-04)",
       "url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/tm2631152d1_8k.htm",
+      "source": "SEC EDGAR"
+    },
+    {
+      "date": "2026-12-09",
+      "event_type": "GUARANTEES",
+      "source_entity": "Nvidia",
+      "target_entity": null,
+      "amount": 2000000.0,
+      "currency": null,
+      "confidence": 0.88,
+      "mentions": 1,
+      "review_status": "provisional",
+      "evidence_text": "nvda-20261025 0001045810 1/31 2027 Q3 FALSE P3Y P5Y http://fasb.org/us-gaap/2026#AccruedLiabilitiesCurrent 361 xbrli:shares iso4217:USD iso4217:USD xbrli:shares xbrli:pure utr:GW nvda:entity nvda:segment 0001045810 2026-01-26 2026-10-25 0001045810 2026-12-07 0001045810 2026-07-27 2026-10-25 0001045810 2025-07-28 2025-10-26 0001045810 2025-01-27 2025-10-26 0001045810 us-gaap:CorporateNonSegmentMember 2026-07-27 2026-10-25 0001045810 us-gaap:CorporateNonSegmentMember 2025-07-28 2025-10-26 0001045810 us-gaap:CorporateNonSegmentMember 2026-01-26 2026-10-25 0001045810 us-gaap:CorporateNonSegmentMember 2025-01-27 2025-10-26 0001045810 2026-10-25 0001045810 2026-01-25 0001045810 us-gaap:CommonStockMember 2026-07-26 0001045810 us-gaap:AdditionalPaidInCapitalMember 2026-07-26 0001045810 us-gaap:AccumulatedOtherComprehensiveIncomeMember 2026-07-26 0001045810 us-gaap:RetainedEarningsMember 2026-07-26 0001045810 2026-07-26 0001045810 us-gaap:RetainedEarningsMember 2026-07-27 2026-10-25 0001045810 us-gaap:AccumulatedOtherComprehensiveIncomeMember 2026-07-27 2026-10-25 0001045810 us-gaap:CommonStockMember 2026-07-27 2026-10-25 0001045810 us-gaap:AdditionalPaidInCapitalMember 2026-07-27 2026-10-25 0001045810 us-gaap:CommonStockMember 2026-10-25 0001045810 us-gaap:AdditionalPaidInCapitalMember 2026-10-25 0001045810 us-gaap:AccumulatedOtherComprehensiveIncomeMember 2026-10-25 0001045810 us-gaap:RetainedEarningsMember 2026-10-25 0001045810 us-gaap:CommonStockMember 2025-07-27 0001045810 us-gaap:AdditionalPaidInCapitalMember 2025-07-27 0001045810 us-gaap:AccumulatedOtherComprehensiveIncomeMember 2025-07-27 0001045810 us-gaap:RetainedEarningsMember 2025-07-27 0001045810 2025-07-27 0001045810 us-gaap:RetainedEarningsMember 2025-07-28 2025-10-26 0001045810 us-gaap:AccumulatedOtherComprehensiveIncomeMember 2025-07-28 2025-10-26 0001045810 us-gaap:CommonStockMember 2025-07-28 2025-10-26 0001045810 us-gaap:AdditionalPaidInCapitalMember 2025-07-28 2025-10-26 0001045810 us-gaap:CommonStockMember 2025-10-26 0001045810 us-gaap:AdditionalPaidInCapitalMember 2025-10-26 0001045810 us-gaap:AccumulatedOtherComprehensiveIncomeMember 2025-10-26 0001045810 us-gaap:RetainedEarningsMember 2025-10-26 0001045810 2025-10-26 0001045810 us-gaap:CommonStockMember 2026-01-25 0001045810 us-gaap:AdditionalPaidInCapitalMember 2026-01-25 0001045810 us-gaap:AccumulatedOtherComprehensiveIncomeMember 2026-01-25 0001045810 us-gaap:RetainedEarningsMember 2026-01-25 0001045810 us-gaap:RetainedEarningsMember 2026-01-26 2026-10-25 0001045810 us-gaap:AccumulatedOtherComprehensiveIncomeMember 2026-01-26 2026-10-25 0001045810 us-gaap:CommonStockMember 2026-01-26 2026-10-25 0001045810 us-gaap:AdditionalPaidInCapitalMember 2026-01-26 2026-10-25 0001045810 us-gaap:CommonStockMember 2025-01-26 0001045810 us-gaap:AdditionalPaidInCapitalMember 2025-01-26 0001045810 us-gaap:AccumulatedOtherComprehensiveIncomeMember 2025-01-26 0001045810 us-gaap:RetainedEarningsMember 2025-01-26 0001045810 2025-01-26 0001045810 us-gaap:RetainedEarningsMember 2025-01-27 2025-10-26 0001045810 us-gaap:AccumulatedOtherComprehensiveIncomeMember 2025-01-27 2025-10-26 0001045810 us-gaap:CommonStockMember 2025-01-27 2025-10-26 0001045810 us-gaap:AdditionalPaidInCapitalMember 2025-01-27 2025-10-26 0001045810 us-gaap:CostOfRevenue 2026-07-27 2026-10-25 0001045810 us-gaap:CostOfRevenue 2025-07-28 2025-10-26 0001045810 us-gaap:CostOfRevenue 2026-01-26 2026-10-25 0001045810 us-gaap:CostOfRevenue 2025-01-27 2025-10-26 0001045810 us-gaap:ResearchAndDevelopmentExpense 2026-07-27 2026-10-25 0001045810 us-gaap:ResearchAndDevelopmentExpense 2025-07-28 2025-10-26 0001045810 us-gaap:ResearchAndDevelopmentExpense 2026-01-26 2026-10-25 0001045810 us-gaap:ResearchAndDevelopmentExpense 2025-01-27 2025-10-26 0001045810 us-gaap:SellingGeneralAndAdministrativeExpense 2026-07-27 2026-10-25 0001045810 us-gaap:SellingGeneralAndAdministrativeExpense 2025-07-28 2025-10-26 0001045810 us-gaap:SellingGeneralAndAdministrativeExpense 2026-01-26 2026-10-25 0001045810 us-gaap:SellingGeneralAndAdministrativeExpense 2025-01-27 2025-10-26 0001045810 nvda:RSUsPSUsandMarketbasedPSUsMember 2026-01-25 0001045810 nvda:RSUsPSUsandMarketbasedPSUsMember 2026-01-26 2026-10-25 0001045810 nvda:RSUsPSUsandMarketbasedPSUsMember 2026-10-25 0001045810 us-gaap:EmployeeStockMember 2026-01-26 2026-10-25 0001045810 nvda:IntangibleAssetsArisingFromBusinessCombinationMember 2026-10-25 0001045810 nvda:IntangibleAssetsArisingFromBusinessCombinationMember 2026-01-25 0001045810 nvda:PatentsAndLicensedTechnologyMember 2026-10-25 0001045810 nvda:PatentsAndLicensedTechnologyMember 2026-01-25 0001045810 us-gaap:USTreasurySecuritiesMember us-gaap:FairValueInputsLevel2Member 2026-10-25 0001045810 us-gaap:USTreasurySecuritiesMember us-gaap:CashAndCashEquivalentsAtCarryingValue us-gaap:FairValueInputsLevel2Member 2026-10-25 0001045810 us-gaap:USTreasurySecuritiesMember us-gaap:DebtSecuritiesCurrent us-gaap:FairValueInputsLevel2Member 2026-10-25 0001045810 us-gaap:USTreasurySecuritiesMember us-gaap:EquitySecuritiesFvNi us-gaap:FairValueInputsLevel2Member 2026-10-25 0001045810 us-gaap:USTreasurySecuritiesMember us-gaap:OtherAssetsNoncurrent us-gaap:FairValueInputsLevel2Member 2026-10-25 0001045810 us-gaap:USGovernmentAgenciesDebtSecuritiesMember us-gaap:FairValueInputsLevel2Member 2026-10-25 0001045810 us-gaap:USGovernmentAgenciesDebtSecuritiesMember us-gaap:CashAndCashEquivalentsAtCarryingValue us-gaap:FairValueInputsLevel2Member 2026-10-25 0001045810 us-gaap:USGovernmentAgenciesDebtSecuritiesMember us-gaap:DebtSecuritiesCurrent us-gaap:FairValueInputsLevel2Member 2026-10-25 0001045810 us-gaap:USGovernmentAgenciesDebtSecuritiesMember us-gaap:EquitySecuritiesFvNi us-gaap:FairValueInputsLevel2Member 2026-10-25 0001045810 us-gaap:USGovernmentAgenciesDebtSecuritiesMember us-gaap:OtherAssetsNoncurrent us-gaap:FairValueInputsLevel2Member 2026-10-25 0001045810 us-gaap:MoneyMarketFundsMember us-gaap:FairValueInputsLevel1Member 2026-10-25 0001045810 us-gaap:MoneyMarketFundsMember us-gaap:CashAndCashEquivalentsAtCarryingValue us-gaap:FairValueInputsLevel1Member 2026-10-25 0001045810 us-gaap:MoneyMarketFundsMember us-gaap:DebtSecuritiesCurrent us-gaap:FairValueInputsLevel1Member 2026-10-25 0001045810 us-gaap:MoneyMarketFundsMember us-gaap:EquitySecuritiesFvNi us-gaap:FairValueInputsLevel1Member 2026-10-25 0001045810 us-gaap:MoneyMarketFundsMember us-gaap:OtherAssetsNoncurrent us-gaap:FairValueInputsLevel1Member 2026-10-25 0001045810 nvda:PubliclyHeldEquitySecuritiesMember us-gaap:FairValueInputsLevel1Member 2026-10-25 0001045810 nvda:PubliclyHeldEquitySecuritiesMember us-gaap:CashAndCashEquivalentsAtCarryingValue us-gaap:FairValueInputsLevel1Member 2026-10-25 0001045810 nvda:PubliclyHeldEquitySecuritiesMember us-gaap:DebtSecuritiesCurrent us-gaap:FairValueInputsLevel1Member 2026-10-25 0001045810 nvda:PubliclyHeldEquitySecuritiesMember us-gaap:EquitySecuritiesFvNi us-gaap:FairValueInputsLevel1Member 2026-10-25 0001045810 nvda:PubliclyHeldEquitySecuritiesMember us-gaap:OtherAssetsNoncurrent us-gaap:FairValueInputsLevel1Member 2026-10-25 0001045810 nvda:PubliclyHeldEquitySecuritiesMember us-gaap:FairValueInputsLevel2Member 2026-10-25 0001045810 nvda:PubliclyHeldEquitySecuritiesMember us-gaap:CashAndCashEquivalentsAtCarryingValue us-gaap:FairValueInputsLevel2Member 2026-10-25 0001045810 nvda:PubliclyHeldEquitySecuritiesMember us-gaap:DebtSecuritiesCurrent us-gaap:FairValueInputsLevel2Member 2026-10-25 0001045810 nvda:PubliclyHeldEquitySecuritiesMember us-gaap:EquitySecuritiesFvNi us-gaap:FairValueInputsLevel2Member 2026-10-25 0001045810 nvda:PubliclyHeldEquitySecuritiesMember us-gaap:OtherAssetsNoncurrent us-gaap:FairValueInputsLevel2Member 2026-10-25 0001045810 nvda:DebtSecuritiesConvertibleToPubliclyHeldEquitySecuritiesMember us-gaap:FairValueInputsLevel2Member 2026-10-25 0001045810 nvda:DebtSecuritiesConvertibleToPubliclyHeldEquitySecuritiesMember us-gaap:CashAndCashEquivalentsAtCarryingValue us-gaap:FairValueInputsLevel2Member 2026-10-25 0001045810 nvda:DebtSecuritiesConvertibleToPubliclyHeldEquitySecuritiesMember us-gaap:DebtSecuritiesCurrent us-gaap:FairValueInputsLevel2Member 2026-10-25 0001045810 nvda:DebtSecuritiesConvertibleToPubliclyHeldEquitySecuritiesMember us-gaap:EquitySecuritiesFvNi us-gaap:FairValueInputsLevel2Member 2026-10-25 0001045810 nvda:DebtSecuritiesConvertibleToPubliclyHeldEquitySecuritiesMember us-gaap:OtherAssetsNoncurrent us-gaap:FairValueInputsLevel2Member 2026-10-25 0001045810 us-gaap:CashAndCashEquivalentsAtCarryingValue 2026-10-25 0001045810 us-gaap:DebtSecuritiesCurrent 2026-10-25 0001045810 us-gaap:EquitySecuritiesFvNi 2026-10-25 0001045810 us-gaap:OtherAssetsNoncurrent 2026-10-25 0001045810 nvda:EquityAndDebtSecuritiesMember 2026-10-25 0001045810 nvda:PubliclyHeldEquitySecuritiesMember 2026-07-27 2026-10-25 0001045810 nvda:PubliclyHeldEquitySecuritiesMember 2026-01-26 2026-10-25 0001045810 nvda:PubliclyHeldEquitySecuritiesMember 2025-07-28 2025-10-26 0001045810 nvda:PubliclyHeldEquitySecuritiesMember 2025-01-27 2025-10-26 0001045810 us-gaap:USTreasurySecuritiesMember us-gaap:FairValueInputsLevel2Member 2026-01-25 0001045810 us-gaap:USTreasurySecuritiesMember us-gaap:CashAndCashEquivalentsAtCarryingValue us-gaap:FairValueInputsLevel2Member 2026-01-25 0001045810 us-gaap:USTreasurySecuritiesMember us-gaap:DebtSecuritiesCurrent us-gaap:FairValueInputsLevel2Member 2026-01-25 0001045810 us-gaap:USTreasurySecuritiesMember us-gaap:EquitySecuritiesFvNi us-gaap:FairValueInputsLevel2Member 2026-01-25 0001045810 us-gaap:USTreasurySecuritiesMember us-gaap:OtherAssetsNoncurrent us-gaap:FairValueInputsLevel2Member 2026-01-25 0001045810 us-gaap:CorporateDebtSecuritiesMember us-gaap:FairValueInputsLevel2Member 2026-01-25 0001045810 us-gaap:CorporateDebtSecuritiesMember us-gaap:CashAndCashEquivalentsAtCarryingValue us-gaap:FairValueInputsLevel2Member 2026-01-25 0001045810 us-gaap:CorporateDebtSecuritiesMember us-gaap:DebtSecuritiesCurrent us-gaap:FairValueInputsLevel2Member 2026-01-25 0001045810 us-gaap:CorporateDebtSecuritiesMember us-gaap:EquitySecuritiesFvNi us-gaap:FairValueInputsLevel2Member 2026-01-25 0001045810 us-gaap:CorporateDebtSecuritiesMember us-gaap:OtherAssetsNoncurrent us-gaap:FairValueInputsLevel2Member 2026-01-25 0001045810 us-gaap:USGovernmentAgenciesDebtSecuritiesMember us-gaap:FairValueInputsLevel2Member 2026-01-25 0001045810 us-gaap:USGovernmentAgenciesDebtSecuritiesMember us-gaap:CashAndCashEquivalentsAtCarryingValue us-gaap:FairValueInputsLevel2Member 2026-01-25 0001045810 us-gaap:USGovernmentAgenciesDebtSecuritiesMember us-gaap:DebtSecuritiesCurrent us-gaap:FairValueInputsLevel2Member 2026-01-25 0001045810 us-gaap:USGovernmentAgenciesDebtSecuritiesMember us-gaap:EquitySecuritiesFvNi us-gaap:FairValueInputsLevel2Member 2026-01-25 0001045810 us-gaap:USGovernmentAgenciesDebtSecuritiesMember us-gaap:OtherAssetsNoncurrent us-gaap:FairValueInputsLevel2Member 2026-01-25 0001045810 us-gaap:CertificatesOfDepositMember us-gaap:FairValueInputsLevel2Member 2026-01-25 0001045810 us-gaap:CertificatesOfDepositMember us-gaap:CashAndCashEquivalentsAtCarryingValue us-gaap:FairValueInputsLevel2Member 2026-01-25 0001045810 us-gaap:CertificatesOfDepositMember us-gaap:DebtSecuritiesCurrent us-gaap:FairValueInputsLevel2Member 2026-01-25 0001045810 us-gaap:CertificatesOfDepositMember us-gaap:EquitySecuritiesFvNi us-gaap:FairValueInputsLevel2Member 2026-01-25 0001045810 us-gaap:CertificatesOfDepositMember us-gaap:OtherAssetsNoncurrent us-gaap:FairValueInputsLevel2Member 2026-01-25 0001045810 us-gaap:ForeignGovernmentDebtMember us-gaap:FairValueInputsLevel2Member 2026-01-25 0001045810 us-gaap:ForeignGovernmentDebtMember us-gaap:CashAndCashEquivalentsAtCarryingValue us-gaap:FairValueInputsLevel2Member 2026-01-25 0001045810 us-gaap:ForeignGovernmentDebtMember us-gaap:DebtSecuritiesCurrent us-gaap:FairValueInputsLevel2Member 2026-01-25 0001045810 us-gaap:ForeignGovernmentDebtMember us-gaap:EquitySecuritiesFvNi us-gaap:FairValueInputsLevel2Member 2026-01-25 0001045810 us-gaap:ForeignGovernmentDebtMember us-gaap:OtherAssetsNoncurrent us-gaap:FairValueInputsLevel2Member 2026-01-25 0001045810 us-gaap:MoneyMarketFundsMember us-gaap:FairValueInputsLevel1Member 2026-01-25 0001045810 us-gaap:MoneyMarketFundsMember us-gaap:CashAndCashEquivalentsAtCarryingValue us-gaap:FairValueInputsLevel1Member 2026-01-25 0001045810 us-gaap:MoneyMarketFundsMember us-gaap:DebtSecuritiesCurrent us-gaap:FairValueInputsLevel1Member 2026-01-25 0001045810 us-gaap:MoneyMarketFundsMember us-gaap:EquitySecuritiesFvNi us-gaap:FairValueInputsLevel1Member 2026-01-25 0001045810 us-gaap:MoneyMarketFundsMember us-gaap:OtherAssetsNoncurrent us-gaap:FairValueInputsLevel1Member 2026-01-25 0001045810 nvda:PubliclyHeldEquitySecuritiesMember us-gaap:FairValueInputsLevel1Member 2026-01-25 0001045810 nvda:PubliclyHeldEquitySecuritiesMember us-gaap:CashAndCashEquivalentsAtCarryingValue us-gaap:FairValueInputsLevel1Member 2026-01-25 0001045810 nvda:PubliclyHeldEquitySecuritiesMember us-gaap:DebtSecuritiesCurrent us-gaap:FairValueInputsLevel1Member 2026-01-25 0001045810 nvda:PubliclyHeldEquitySecuritiesMember us-gaap:EquitySecuritiesFvNi us-gaap:FairValueInputsLevel1Member 2026-01-25 0001045810 nvda:PubliclyHeldEquitySecuritiesMember us-gaap:OtherAssetsNoncurrent us-gaap:FairValueInputsLevel1Member 2026-01-25 0001045810 us-gaap:CashAndCashEquivalentsAtCarryingValue 2026-01-25 0001045810 us-gaap:DebtSecuritiesCurrent 2026-01-25 0001045810 us-gaap:EquitySecuritiesFvNi 2026-01-25 0001045810 us-gaap:OtherAssetsNoncurrent 2026-01-25 0001045810 nvda:PubliclyHeldEquitySecuritiesMember 2026-01-25 0001045810 us-gaap:SubsequentEventMember us-gaap:EquitySecuritiesMember 2026-11-01 2026-11-30 0001045810 us-gaap:EquitySecuritiesMember 2026-10-25 0001045810 nvda:CarryingValuesAndFutureCommittedAmountsMember 2026-10-25 0001045810 us-gaap:CustomerConcentrationRiskMember nvda:AccountsReceivableCustomerAMember us-gaap:AccountsReceivableMember 2026-01-26 2026-10-25 0001045810 us-gaap:CustomerConcentrationRiskMember nvda:AccountsReceivableCustomerBMember us-gaap:AccountsReceivableMember 2026-01-26 2026-10-25 0001045810 us-gaap:CustomerConcentrationRiskMember nvda:AccountsReceivableCustomerCMember us-gaap:AccountsReceivableMember 2025-01-27 2026-01-25 0001045810 us-gaap:CustomerConcentrationRiskMember nvda:AccountsReceivableCustomerDMember us-gaap:AccountsReceivableMember 2025-01-27 2026-01-25 0001045810 us-gaap:CustomerConcentrationRiskMember nvda:AccountsReceivableCustomerEMember us-gaap:AccountsReceivableMember 2025-01-27 2026-01-25 0001045810 nvda:InvestmentGradeCustomerMember srt:MinimumMember 2026-10-25 0001045810 nvda:InvestmentGradeCustomerMember srt:MaximumMember 2026-10-25 0001045810 nvda:GroqInc.Member 2026-10-25 0001045810 nvda:PoolsideInc.Member 2026-10-25 0001045810 nvda:NatureOfExpenseCustomerAdvancesAndDeferralsMember 2026-10-25 0001045810 nvda:NatureOfExpenseCustomerAdvancesAndDeferralsMember 2026-01-25 0001045810 nvda:InventoryPurchaseObligationsInExcessOfProjectionsMember 2026-07-27 2026-10-25 0001045810 nvda:InventoryPurchaseObligationsInExcessOfProjectionsMember 2025-07-28 2025-10-26 0001045810 nvda:InventoryPurchaseObligationsInExcessOfProjectionsMember 2026-01-26 2026-10-25 0001045810 nvda:InventoryPurchaseObligationsInExcessOfProjectionsMember 2025-01-27 2025-10-26 0001045810 2026-10-26 2026-10-25 0001045810 us-gaap:ForeignExchangeForwardMember 2026-01-26 2026-10-25 0001045810 nvda:PublicCompanyWarrantsMember srt:MinimumMember 2026-10-25 0001045810 nvda:PublicCompanyWarrantsMember srt:MaximumMember 2026-10-25 0001045810 us-gaap:NondesignatedMember nvda:PublicCompanyWarrantsMember 2026-10-25 0001045810 us-gaap:NondesignatedMember nvda:PublicCompanyWarrantsMember 2026-07-27 2026-10-25 0001045810 us-gaap:NondesignatedMember nvda:PublicCompanyWarrantsMember 2026-01-26 2026-10-25 0001045810 us-gaap:DesignatedAsHedgingInstrumentMember us-gaap:ForeignExchangeForwardMember 2026-10-25 0001045810 us-gaap:DesignatedAsHedgingInstrumentMember us-gaap:ForeignExchangeForwardMember 2026-01-25 0001045810 us-gaap:NondesignatedMember us-gaap:ForeignExchangeForwardMember 2026-10-25 0001045810 us-gaap:NondesignatedMember us-gaap:ForeignExchangeForwardMember 2026-01-25 0001045810 us-gaap:NondesignatedMember nvda:PublicCompanyWarrantsMember 2026-01-25 0001045810 us-gaap:NondesignatedMember nvda:EquityForwardContractMember 2026-10-25 0001045810 us-gaap:NondesignatedMember nvda:EquityForwardContractMember 2026-01-25 0001045810 us-gaap:NondesignatedMember nvda:EquityForwardContractMember 2026-07-27 2026-10-25 0001045810 us-gaap:NondesignatedMember nvda:EquityForwardContractMember 2026-01-26 2026-10-25 0001045810 us-gaap:NondesignatedMember nvda:CreditDerivativesMember 2026-10-25 0001045810 us-gaap:NotesPayableOtherPayablesMember nvda:A2026NotesMember 2026-10-25 0001045810 us-gaap:NotesPayableOtherPayablesMember nvda:A2026NotesMember 2026-01-25 0001045810 us-gaap:NotesPayableOtherPayablesMember nvda:A2028NotesOneMember 2026-10-25 0001045810 us-gaap:NotesPayableOtherPayablesMember nvda:A2028NotesOneMember 2026-01-26 2026-10-25 0001045810 us-gaap:NotesPayableOtherPayablesMember nvda:A2028NotesOneMember 2026-01-25 0001045810 us-gaap:NotesPayableOtherPayablesMember nvda:A2028NotesTwoMember 2026-10-25 0001045810 us-gaap:NotesPayableOtherPayablesMember nvda:A2028NotesTwoMember 2026-01-26 2026-10-25 0001045810 us-gaap:NotesPayableOtherPayablesMember nvda:A2028NotesTwoMember 2026-01-25 0001045810 us-gaap:NotesPayableOtherPayablesMember nvda:A2029NotesMember 2026-10-25 0001045810 us-gaap:NotesPayableOtherPayablesMember nvda:A2029NotesMember 2026-01-26 2026-10-25 0001045810 us-gaap:NotesPayableOtherPayablesMember nvda:A2029NotesMember 2026-01-25 0001045810 us-gaap:NotesPayableOtherPayablesMember nvda:A2030NotesMember 2026-10-25 0001045810 us-gaap:NotesPayableOtherPayablesMember nvda:A2030NotesMember 2026-01-26 2026-10-25 0001045810 us-gaap:NotesPayableOtherPayablesMember nvda:A2030NotesMember 2026-01-25 0001045810 us-gaap:NotesPayableOtherPayablesMember nvda:A2031NotesOneMember 2026-10-25 0001045810 us-gaap:NotesPayableOtherPayablesMember nvda:A2031NotesOneMember 2026-01-26 2026-10-25 0001045810 us-gaap:NotesPayableOtherPayablesMember nvda:A2031NotesOneMember 2026-01-25 0001045810 us-gaap:NotesPayableOtherPayablesMember nvda:A2031NotesTwoMember 2026-10-25 0001045810 us-gaap:NotesPayableOtherPayablesMember nvda:A2031NotesTwoMember 2026-01-26 2026-10-25 0001045810 us-gaap:NotesPayableOtherPayablesMember nvda:A2031NotesTwoMember 2026-01-25 0001045810 us-gaap:NotesPayableOtherPayablesMember nvda:A2033NotesMember 2026-10-25 0001045810 us-gaap:NotesPayableOtherPayablesMember nvda:A2033NotesMember 2026-01-26 2026-10-25 0001045810 us-gaap:NotesPayableOtherPayablesMember nvda:A2033NotesMember 2026-01-25 0001045810 us-gaap:NotesPayableOtherPayablesMember nvda:A2036NotesMember 2026-10-25 0001045810 us-gaap:NotesPayableOtherPayablesMember nvda:A2036NotesMember 2026-01-26 2026-10-25 0001045810 us-gaap:NotesPayableOtherPayablesMember nvda:A2036NotesMember 2026-01-25 0001045810 us-gaap:NotesPayableOtherPayablesMember nvda:A2040NotesMember 2026-10-25 0001045810 us-gaap:NotesPayableOtherPayablesMember nvda:A2040NotesMember 2026-01-26 2026-10-25 0001045810 us-gaap:NotesPayableOtherPayablesMember nvda:A2040NotesMember 2026-01-25 0001045810 us-gaap:NotesPayableOtherPayablesMember nvda:A2046NotesMember 2026-10-25 0001045810 us-gaap:NotesPayableOtherPayablesMember nvda:A2046NotesMember 2026-01-26 2026-10-25 0001045810 us-gaap:NotesPayableOtherPayablesMember nvda:A2046NotesMember 2026-01-25 0001045810 us-gaap:NotesPayableOtherPayablesMember nvda:A2050NotesMember 2026-10-25 0001045810 us-gaap:NotesPayableOtherPayablesMember nvda:A2050NotesMember 2026-01-26 2026-10-25 0001045810 us-gaap:NotesPayableOtherPayablesMember nvda:A2050NotesMember 2026-01-25 0001045810 us-gaap:NotesPayableOtherPayablesMember nvda:A2056NotesMember 2026-10-25 0001045810 us-gaap:NotesPayableOtherPayablesMember nvda:A2056NotesMember 2026-01-26 2026-10-25 0001045810 us-gaap:NotesPayableOtherPayablesMember nvda:A2056NotesMember 2026-01-25 0001045810 us-gaap:NotesPayableOtherPayablesMember nvda:A2060NotesMember 2026-10-25 0001045810 us-gaap:NotesPayableOtherPayablesMember nvda:A2060NotesMember 2026-01-26 2026-10-25 0001045810 us-gaap:NotesPayableOtherPayablesMember nvda:A2060NotesMember 2026-01-25 0001045810 us-gaap:NotesPayableOtherPayablesMember nvda:A2026NotesMember 2026-01-26 2026-10-25 0001045810 us-gaap:NotesPayableOtherPayablesMember 2026-06-30 0001045810 us-gaap:CommercialPaperMember nvda:CommercialPaperProgramMember 2026-10-25 0001045810 nvda:SupplyAndCapacityCommitmentsMember 2026-10-25 0001045810 nvda:CloudServiceAgreementCommitmentsMember 2026-10-25 0001045810 nvda:DataCenterLeaseNotYetCommencedMember 2026-10-25 0001045810 nvda:EquityInvestmentCommitmentsMember 2026-10-25 0001045810 nvda:CapitalExpenditureObligationsMember 2026-10-25 0001045810 nvda:FuturePurchaseAndOtherCommitmentsMember 2026-10-25 0001045810 nvda:PrepaidSupplierCommitmentsMember 2026-10-25 0001045810 us-gaap:SubsequentEventMember nvda:EquityInvestmentCommitmentsMember 2026-12-07 0001045810 nvda:NeocloudCloudServiceAgreementsMember 2026-10-25 0001045810 nvda:CreditDerivativesMember nvda:LandPowerAndShellGuaranteesForNeocloudsMember 2026-10-25 0001045810 nvda:SBEnergyCorp.Member nvda:CreditDerivativesMember us-gaap:FinancialGuaranteeMember 2026-10-25 0001045810 nvda:CreditDerivativesMember nvda:PowerAndSystemsCreditSupportGuaranteesMember 2026-10-25 0001045810 nvda:CreditDerivativesMember 2026-10-25 0001045810 nvda:CreditDerivativesMember srt:MinimumMember 2026-01-26 2026-10-25 0001045810 nvda:CreditDerivativesMember srt:MaximumMember 2026-01-26 2026-10-25 0001045810 nvda:SBEnergyCorp.Member nvda:CreditDerivativesMember us-gaap:FinancialGuaranteeMember 2026-07-27 2026-10-25 0001045810 nvda:CreditDerivativesMember nvda:PowerAndSystemsCreditSupportGuaranteesMember 2026-07-27 2026-10-25 0001045810 nvda:CreditDerivativesMember nvda:PowerAndSystemsCreditSupportGuaranteesMember srt:MinimumMember 2026-07-27 2026-10-25 0001045810 nvda:CreditDerivativesMember nvda:PowerAndSystemsCreditSupportGuaranteesMember srt:MaximumMember 2026-07-27 2026-10-25 0001045810 nvda:InReNVIDIACorporationSecuritiesLitigationMember 2026-09-01 2026-09-30 0001045810 nvda:InReNVIDIACorporationSecuritiesLitigationMember 2026-10-25 0001045810 2026-05-18 0001045810 2026-09-30 0001045810 2026-01-26 2026-04-26 0001045810 2026-04-27 2026-07-26 0001045810 nvda:ComputeAndNetworkingSegmentMember us-gaap:OperatingSegmentsMember 2026-07-27 2026-10-25 0001045810 nvda:GraphicsSegmentMember us-gaap:OperatingSegmentsMember 2026-07-27 2026-10-25 0001045810 us-gaap:OperatingSegmentsMember 2026-07-27 2026-10-25 0001045810 nvda:ComputeAndNetworkingSegmentMember us-gaap:OperatingSegmentsMember 2025-07-28 2025-10-26 0001045810 nvda:GraphicsSegmentMember us-gaap:OperatingSegmentsMember 2025-07-28 2025-10-26 0001045810 us-gaap:OperatingSegmentsMember 2025-07-28 2025-10-26 0001045810 nvda:ComputeAndNetworkingSegmentMember us-gaap:OperatingSegmentsMember 2026-01-26 2026-10-25 0001045810 nvda:GraphicsSegmentMember us-gaap:OperatingSegmentsMember 2026-01-26 2026-10-25 0001045810 us-gaap:OperatingSegmentsMember 2026-01-26 2026-10-25 0001045810 nvda:ComputeAndNetworkingSegmentMember us-gaap:OperatingSegmentsMember 2025-01-27 2025-10-26 0001045810 nvda:GraphicsSegmentMember us-gaap:OperatingSegmentsMember 2025-01-27 2025-10-26 0001045810 us-gaap:OperatingSegmentsMember 2025-01-27 2025-10-26 0001045810 nvda:ComputeAndNetworkingSegmentMember 2026-07-27 2026-10-25 0001045810 nvda:ComputeAndNetworkingSegmentMember 2025-07-28 2025-10-26 0001045810 nvda:ComputeAndNetworkingSegmentMember 2026-01-26 2026-10-25 0001045810 nvda:ComputeAndNetworkingSegmentMember 2025-01-27 2025-10-26 0001045810 nvda:GraphicsSegmentMember 2026-07-27 2026-10-25 0001045810 nvda:GraphicsSegmentMember 2025-07-28 2025-10-26 0001045810 nvda:GraphicsSegmentMember 2026-01-26 2026-10-25 0001045810 nvda:GraphicsSegmentMember 2025-01-27 2025-10-26 0001045810 country:US 2026-07-27 2026-10-25 0001045810 country:US 2025-07-28 2025-10-26 0001045810 country:US 2026-01-26 2026-10-25 0001045810 country:US 2025-01-27 2025-10-26 0001045810 country:TW 2026-07-27 2026-10-25 0001045810 country:TW 2025-07-28 2025-10-26 0001045810 country:TW 2026-01-26 2026-10-25 0001045810 country:TW 2025-01-27 2025-10-26 0001045810 nvda:ChinaIncludingHongKongMember 2026-07-27 2026-10-25 0001045810 nvda:ChinaIncludingHongKongMember 2025-07-28 2025-10-26 0001045810 nvda:ChinaIncludingHongKongMember 2026-01-26 2026-10-25 0001045810 nvda:ChinaIncludingHongKongMember 2025-01-27 2025-10-26 0001045810 nvda:OtherCountriesMember 2026-07-27 2026-10-25 0001045810 nvda:OtherCountriesMember 2025-07-28 2025-10-26 0001045810 nvda:OtherCountriesMember 2026-01-26 2026-10-25 0001045810 nvda:OtherCountriesMember 2025-01-27 2025-10-26 0001045810 us-gaap:CustomerConcentrationRiskMember nvda:TopFiveDirectCustomersInGeographicAreaMember us-gaap:SalesRevenueNetMember country:US 2026-07-27 2026-10-25 0001045810 us-gaap:CustomerConcentrationRiskMember nvda:TopFiveDirectCustomersInGeographicAreaMember us-gaap:SalesRevenueNetMember country:US 2025-07-28 2025-10-26 0001045810 us-gaap:CustomerConcentrationRiskMember nvda:TopFiveDirectCustomersInGeographicAreaMember us-gaap:SalesRevenueNetMember country:US 2026-01-26 2026-10-25 0001045810 us-gaap:CustomerConcentrationRiskMember nvda:TopFiveDirectCustomersInGeographicAreaMember us-gaap:SalesRevenueNetMember country:US 2025-01-27 2025-10-26 0001045810 us-gaap:CustomerConcentrationRiskMember nvda:TopFiveDirectCustomersInGeographicAreaMember us-gaap:SalesRevenueNetMember country:TW 2026-07-27 2026-10-25 0001045810 us-gaap:CustomerConcentrationRiskMember nvda:TopFiveDirectCustomersInGeographicAreaMember us-gaap:SalesRevenueNetMember country:TW 2025-07-28 2025-10-26 0001045810 us-gaap:CustomerConcentrationRiskMember nvda:TopFiveDirectCustomersInGeographicAreaMember us-gaap:SalesRevenueNetMember country:TW 2026-01-26 2026-10-25 0001045810 us-gaap:CustomerConcentrationRiskMember nvda:TopFiveDirectCustomersInGeographicAreaMember us-gaap:SalesRevenueNetMember country:TW 2025-01-27 2025-10-26 0001045810 us-gaap:CustomerConcentrationRiskMember nvda:TopFiveDirectCustomersInGeographicAreaMember us-gaap:SalesRevenueNetMember nvda:ChinaIncludingHongKongMember 2026-07-27 2026-10-25 0001045810 us-gaap:CustomerConcentrationRiskMember nvda:TopFiveDirectCustomersInGeographicAreaMember us-gaap:SalesRevenueNetMember nvda:ChinaIncludingHongKongMember 2025-07-28 2025-10-26 0001045810 us-gaap:CustomerConcentrationRiskMember nvda:TopFiveDirectCustomersInGeographicAreaMember us-gaap:SalesRevenueNetMember nvda:ChinaIncludingHongKongMember 2026-01-26 2026-10-25 0001045810 us-gaap:CustomerConcentrationRiskMember nvda:TopFiveDirectCustomersInGeographicAreaMember us-gaap:SalesRevenueNetMember nvda:ChinaIncludingHongKongMember 2025-01-27 2025-10-26 0001045810 us-gaap:CustomerConcentrationRiskMember us-gaap:SalesRevenueNetMember nvda:BrazilIndonesiaMalaysiaSingaporeAndThailandHeadquarteredCountriesMember 2025-07-28 2025-10-26 0001045810 us-gaap:CustomerConcentrationRiskMember us-gaap:SalesRevenueNetMember nvda:BrazilIndonesiaMalaysiaSingaporeAndThailandHeadquarteredCountriesMember 2026-01-26 2026-10-25 0001045810 us-gaap:CustomerConcentrationRiskMember us-gaap:SalesRevenueNetMember nvda:BrazilIndonesiaMalaysiaSingaporeAndThailandHeadquarteredCountriesMember 2026-07-27 2026-10-25 0001045810 us-gaap:CustomerConcentrationRiskMember us-gaap:SalesRevenueNetMember nvda:BrazilIndonesiaMalaysiaSingaporeAndThailandHeadquarteredCountriesMember 2025-01-27 2025-10-26 0001045810 us-gaap:CustomerConcentrationRiskMember us-gaap:SalesRevenueNetMember us-gaap:NonUsMember 2026-07-27 2026-10-25 0001045810 us-gaap:CustomerConcentrationRiskMember us-gaap:SalesRevenueNetMember us-gaap:NonUsMember 2026-01-26 2026-10-25 0001045810 us-gaap:CustomerConcentrationRiskMember us-gaap:SalesRevenueNetMember us-gaap:NonUsMember 2025-07-28 2025-10-26 0001045810 us-gaap:CustomerConcentrationRiskMember us-gaap:SalesRevenueNetMember us-gaap:NonUsMember 2025-01-27 2025-10-26 0001045810 us-gaap:CustomerConcentrationRiskMember nvda:RevenueCustomer1Member us-gaap:SalesRevenueNetMember nvda:ComputeAndNetworkingMember 2026-07-27 2026-10-25 0001045810 us-gaap:CustomerConcentrationRiskMember nvda:RevenueCustomer2Member us-gaap:SalesRevenueNetMember nvda:ComputeAndNetworkingMember 2026-07-27 2026-10-25 0001045810 us-gaap:CustomerConcentrationRiskMember nvda:RevenueCustomer3Member us-gaap:SalesRevenueNetMember nvda:ComputeAndNetworkingMember 2026-07-27 2026-10-25 0001045810 us-gaap:CustomerConcentrationRiskMember nvda:RevenueCustomer4Member us-gaap:SalesRevenueNetMember nvda:ComputeAndNetworkingMember 2026-01-26 2026-10-25 0001045810 us-gaap:CustomerConcentrationRiskMember nvda:RevenueCustomer5Member us-gaap:SalesRevenueNetMember nvda:ComputeAndNetworkingMember 2026-01-26 2026-10-25 0001045810 us-gaap:CustomerConcentrationRiskMember nvda:RevenueCustomer6Member us-gaap:SalesRevenueNetMember nvda:ComputeAndNetworkingMember 2026-01-26 2026-10-25 0001045810 us-gaap:CustomerConcentrationRiskMember nvda:RevenueCustomer7Member us-gaap:SalesRevenueNetMember nvda:ComputeAndNetworkingMember 2026-01-26 2026-10-25 0001045810 us-gaap:CustomerConcentrationRiskMember nvda:RevenueCustomer8Member us-gaap:SalesRevenueNetMember nvda:ComputeAndNetworkingMember 2025-07-28 2025-10-26 0001045810 us-gaap:CustomerConcentrationRiskMember nvda:RevenueCustomer9Member us-gaap:SalesRevenueNetMember nvda:ComputeAndNetworkingMember 2025-07-28 2025-10-26 0001045810 us-gaap:CustomerConcentrationRiskMember nvda:RevenueCustomer10Member us-gaap:SalesRevenueNetMember nvda:ComputeAndNetworkingMember 2025-07-28 2025-10-26 0001045810 us-gaap:CustomerConcentrationRiskMember nvda:RevenueCustomer11Member us-gaap:SalesRevenueNetMember nvda:ComputeAndNetworkingMember 2025-07-28 2025-10-26 0001045810 us-gaap:CustomerConcentrationRiskMember nvda:RevenueCustomer12Member us-gaap:SalesRevenueNetMember nvda:ComputeAndNetworkingMember 2025-01-27 2025-10-26 0001045810 us-gaap:CustomerConcentrationRiskMember nvda:RevenueCustomer13Member us-gaap:SalesRevenueNetMember nvda:ComputeAndNetworkingMember 2025-01-27 2025-10-26 0001045810 nvda:DataCenterMember 2026-07-27 2026-10-25 0001045810 nvda:DataCenterMember 2025-07-28 2025-10-26 0001045810 nvda:DataCenterMember 2026-01-26 2026-10-25 0001045810 nvda:DataCenterMember 2025-01-27 2025-10-26 0001045810 nvda:HyperscaleMember 2026-07-27 2026-10-25 0001045810 nvda:HyperscaleMember 2025-07-28 2025-10-26 0001045810 nvda:HyperscaleMember 2026-01-26 2026-10-25 0001045810 nvda:HyperscaleMember 2025-01-27 2025-10-26 0001045810 nvda:AICloudsIndustrialEnterpriseMember 2026-07-27 2026-10-25 0001045810 nvda:AICloudsIndustrialEnterpriseMember 2025-07-28 2025-10-26 0001045810 nvda:AICloudsIndustrialEnterpriseMember 2026-01-26 2026-10-25 0001045810 nvda:AICloudsIndustrialEnterpriseMember 2025-01-27 2025-10-26 0001045810 nvda:EdgeComputingMember 2026-07-27 2026-10-25 0001045810 nvda:EdgeComputingMember 2025-07-28 2025-10-26 0001045810 nvda:EdgeComputingMember 2026-01-26 2026-10-25 0001045810 nvda:EdgeComputingMember 2025-01-27 2025-10-26 0001045810 nvda:PoolsideInc.Member 2026-08-01 2026-08-31 0001045810 nvda:PoolsideInc.Member 2026-08-31 0001045810 nvda:PoolsideInc.Member us-gaap:DevelopedTechnologyRightsMember 2026-08-31 0001045810 nvda:PoolsideInc.Member us-gaap:DevelopedTechnologyRightsMember 2026-08-01 2026-08-31 0001045810 nvda:HuggingFaceIncMember 2026-09-01 2026-09-30 0001045810 nvda:MelissaLoraMember 2026-07-27 2026-10-25 0001045810 nvda:MelissaLoraMember 2026-10-25 UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C.",
+      "title": "NVIDIA SEC filing: 10-Q (2026-12-09)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+      "source": "SEC EDGAR"
+    },
+    {
+      "date": "2026-12-09",
+      "event_type": "CAPEX_COMMITMENT",
+      "source_entity": null,
+      "target_entity": null,
+      "amount": 69.0,
+      "currency": "USD",
+      "confidence": 0.76,
+      "mentions": 1,
+      "review_status": "provisional",
+      "evidence_text": "Future commitments by fiscal year as of October 25, 2026, were as follows: Remainder of 2027 2028 2029 2030 2031 2032 and thereafter Total (In billions) Supply and capacity $ 69 $ 203 $ 92 $ 10 $ 8 $ 8 $ 390 Cloud service agreements 2 7 7 6 4 2 28 Data center leases not commenced \u2014 1 2 4 4 63 74 Equity investments 5 11 2 2 \u2014 \u2014 20 Capital expenditures 6 \u2014 \u2014 \u2014 \u2014 \u2014 6 Total $ 82 $ 222 $ 103 $ 22 $ 16 $ 73 $ 518 Supply and capacity \u2013 We have partnered with our extensive supplier network to secure the necessary supply and critical components needed to meet demand for the next several years, increasing supply commitments to $ 390 billion and had $ 8 billion of prepaid assets with certain suppliers as of October 25, 2026.",
+      "title": "NVIDIA SEC filing: 10-Q (2026-12-09)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+      "source": "SEC EDGAR"
+    },
+    {
+      "date": "2026-12-09",
+      "event_type": "GUARANTEES",
+      "source_entity": null,
+      "target_entity": null,
+      "amount": 3.5,
+      "currency": "USD",
+      "confidence": 0.88,
+      "mentions": 1,
+      "review_status": "provisional",
+      "evidence_text": "The following table summarizes the maximum gross exposure related to our guarantees: Oct 25, 2026 (In billions) Land, power, and shell guarantees for neoclouds $ 3.5 SB Energy Corp.",
+      "title": "NVIDIA SEC filing: 10-Q (2026-12-09)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+      "source": "SEC EDGAR"
+    },
+    {
+      "date": "2026-12-09",
+      "event_type": "GUARANTEES",
+      "source_entity": null,
+      "target_entity": null,
+      "amount": 9500000000000.0,
+      "currency": null,
+      "confidence": 0.88,
+      "mentions": 1,
+      "review_status": "flagged",
+      "evidence_text": "credit support guarantees 105.0 Power and systems credit support guarantees 9.5 Total $ 118.0 The maximum gross exposure under all agreements is reduced as the partners make payments to the lessors over terms ranging from five to twenty years .",
+      "title": "NVIDIA SEC filing: 10-Q (2026-12-09)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+      "source": "SEC EDGAR"
+    },
+    {
+      "date": "2026-12-09",
+      "event_type": "GUARANTEES",
+      "source_entity": null,
+      "target_entity": null,
+      "amount": 712000000.0,
+      "currency": "USD",
+      "confidence": 0.88,
+      "mentions": 1,
+      "review_status": "provisional",
+      "evidence_text": "In addition, partners for land, power, and shell guarantees for neoclouds have placed $ 712 million in escrow to partially mitigate our potential exposure.",
+      "title": "NVIDIA SEC filing: 10-Q (2026-12-09)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+      "source": "SEC EDGAR"
+    },
+    {
+      "date": "2026-12-09",
+      "event_type": "GUARANTEES",
+      "source_entity": "OpenAI",
+      "target_entity": "Nvidia",
+      "amount": 105000000000.0,
+      "currency": "USD",
+      "confidence": 0.88,
+      "mentions": 1,
+      "review_status": "provisional",
+      "evidence_text": "credit support guarantees \u2013 In the third quarter of fiscal year 2027, we entered into guarantees with SB Energy Corp., or SB Energy, capped at a total of $ 105 billion, to provide credit support on a land, power, and shell buildout with subsidiaries of SB Energy that are deemed to be VIEs, on behalf of a customer, an affiliate of OpenAI Group PBC, or OpenAI, related to leases for approximately 4.25 gigawatts of IT load in the aggregate at SB Energy\u2019s PORTS Technology 19 NVIDIA Corporation and Subsidiaries Notes to Condensed Consolidated Financial Statements (Continued) (Unaudited) Campus in Pike County, Ohio.",
+      "title": "NVIDIA SEC filing: 10-Q (2026-12-09)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+      "source": "SEC EDGAR"
+    },
+    {
+      "date": "2026-12-09",
+      "event_type": "GUARANTEES",
+      "source_entity": "OpenAI",
+      "target_entity": null,
+      "amount": null,
+      "currency": null,
+      "confidence": 0.88,
+      "mentions": 1,
+      "review_status": "provisional",
+      "evidence_text": "The guarantees terminate upon certain events, including OpenAI achieving a satisfactory credit rating or the completion of each respective lease term.",
+      "title": "NVIDIA SEC filing: 10-Q (2026-12-09)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+      "source": "SEC EDGAR"
+    },
+    {
+      "date": "2026-12-09",
+      "event_type": "GUARANTEES",
+      "source_entity": "Nvidia",
+      "target_entity": null,
+      "amount": null,
+      "currency": null,
+      "confidence": 0.88,
+      "mentions": 1,
+      "review_status": "provisional",
+      "evidence_text": "In exchange for the guarantees, the site will exclusively host NVIDIA AI infrastructure, subject to limited exceptions.",
+      "title": "NVIDIA SEC filing: 10-Q (2026-12-09)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+      "source": "SEC EDGAR"
+    },
+    {
+      "date": "2026-12-09",
+      "event_type": "GUARANTEES",
+      "source_entity": null,
+      "target_entity": null,
+      "amount": 9500000000.0,
+      "currency": "USD",
+      "confidence": 0.88,
+      "mentions": 1,
+      "review_status": "provisional",
+      "evidence_text": "The maximum potential amount of future payments under these guarantees was $ 9.5 billion as of October 25, 2026.",
+      "title": "NVIDIA SEC filing: 10-Q (2026-12-09)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+      "source": "SEC EDGAR"
+    },
+    {
+      "date": "2026-12-09",
+      "event_type": "GUARANTEES",
+      "source_entity": "Nvidia",
+      "target_entity": "OpenAI",
+      "amount": 105000000000.0,
+      "currency": "USD",
+      "confidence": 0.88,
+      "mentions": 1,
+      "review_status": "provisional",
+      "evidence_text": "In the third quarter of fiscal year 2027, we entered into guarantees of up to $105 billion for approximately 4.25 gigawatts at SB Energy\u2019s PORTS-Pike campus in Ohio, which will exclusively host NVIDIA infrastructure under 20-year OpenAI leases, with our guarantee exposure declining as OpenAI pays rent.",
+      "title": "NVIDIA SEC filing: 10-Q (2026-12-09)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+      "source": "SEC EDGAR"
+    },
+    {
+      "date": "2026-12-09",
+      "event_type": "PURCHASES_FROM",
+      "source_entity": null,
+      "target_entity": null,
+      "amount": 10000000000.0,
+      "currency": null,
+      "confidence": 0.78,
+      "mentions": 2,
+      "review_status": "provisional",
+      "evidence_text": "We may execute repurchases from time to time, subject to market conditions, operating requirements and other investment opportunities, in the open market, in privately negotiated transactions, pursuant to a Rule 10b5-1 trading plan or in structured share repurchase agreements in compliance with Rule 10b-18 of the Exchange Act.",
+      "title": "NVIDIA SEC filing: 10-Q (2026-12-09)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+      "source": "SEC EDGAR"
+    },
+    {
+      "date": "2026-12-09",
+      "event_type": "INVESTS_IN",
+      "source_entity": null,
+      "target_entity": null,
+      "amount": null,
+      "currency": null,
+      "confidence": 0.86,
+      "mentions": 3,
+      "review_status": "provisional",
+      "evidence_text": "Non-marketable equity securities are measured based on cost minus impairment, if any, and are adjusted for observable price changes in orderly transactions for an identical or similar investment in the same issuer.",
+      "title": "NVIDIA SEC filing: 10-Q (2026-12-09)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
+      "source": "SEC EDGAR"
+    },
+    {
+      "date": "2026-12-09",
+      "event_type": "IMPAIRMENT",
+      "source_entity": null,
+      "target_entity": null,
+      "amount": null,
+      "currency": null,
+      "confidence": 0.86,
+      "mentions": 1,
+      "review_status": "provisional",
+      "evidence_text": "47 Additional risks relating to acquisitions include, but are not limited to: \u2022 difficulty in integrating the technology, systems, products, policies, processes, or operations and integrating and retaining the employees, including key personnel, of the acquired business; \u2022 assumption of liabilities and incurring amortization expenses, impairment charges to goodwill or write-downs of acquired assets; \u2022 integrating accounting, forecasting and controls, procedures and reporting cycles; \u2022 coordinating and integrating operations, particularly in countries in which we do not currently operate; \u2022 stock price impact, fines, fees or reputation harm if we are unable to obtain regulatory approval for an acquisition or are otherwise unable to close an acquisition; \u2022 potential issuances of debt to finance our acquisitions, resulting in increased debt, increased interest expense, and compliance with debt covenants or other restrictions; \u2022 the potential for our acquisitions to result in dilutive issuances of our equity securities; \u2022 the potential variability of the amount and form of any performance-based consideration; \u2022 negative changes in general economic conditions in the regions or the industries in which we or our target operate; \u2022 exposure to additional cybersecurity risks and vulnerabilities; and \u2022 impairment of relationships with, or loss of our or our target\u2019s employees, vendors and customers.",
+      "title": "NVIDIA SEC filing: 10-Q (2026-12-09)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm",
       "source": "SEC EDGAR"
     },
     {
@@ -42390,6 +42507,21 @@
       "source": "reuters.com"
     },
     {
+      "date": "Wed, 09 Dec 2026 21:11:15 GMT",
+      "event_type": "BENCHMARK_GAIN",
+      "source_entity": "Alphabet",
+      "target_entity": "Nvidia",
+      "amount": 7000000000.0,
+      "currency": null,
+      "confidence": 0.62,
+      "mentions": 1,
+      "review_status": "provisional",
+      "evidence_text": "Google\u2019s TPUv7 Beats Nvidia\u2019s GB200 by \u201cMore Than 2.3x\u201d on Performance per Dollar, per SemiAnalysis - TIKR.com Google\u2019s TPUv7 Beats Nvidia\u2019s GB200 by \u201cMore Than 2.3x\u201d on Performance per Dollar, per SemiAnalysis TIKR.com Google News",
+      "title": "Google\u2019s TPUv7 Beats Nvidia\u2019s GB200 by \u201cMore Than 2.3x\u201d on Performance per Dollar, per SemiAnalysis - TIKR.com",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNckI5X1pUZXVhbWRFWU8xaXlQYXkzR3ZzelBna1A4d2FnNXR3c0laSTdKSkI1bFRyNFYtRXZhWXZiSjVhcDZNUHNWem8xaW1mZExkTml5Q2NhTHBuemtuSXVoOURVNDdIUDhMNHhPRkFsdERCT0MwTEJYWGpIQlJmN0tOTGJKakRqc19Kc1Z2ZjdSZzQwSkJObGJMS2dUUTdETlMzNzFQN095b0hFU3VTcjBSSXZNYXdaSHpjQmxFZkZ3ZXJKTnFNWThJLTROQQ?oc=5",
+      "source": "TIKR.com"
+    },
+    {
       "date": "Wed, 09 Sep 2026 00:00:00 GMT",
       "event_type": "PRICE_CUT",
       "source_entity": "Anthropic",
@@ -42902,10 +43034,10 @@
   ],
   "collector_runs": [
     {
-      "id": 1071,
+      "id": 1075,
       "collector": "company-economic-news",
-      "started_at": "2026-12-08T21:57:19+00:00",
-      "completed_at": "2026-12-08T21:57:40+00:00",
+      "started_at": "2026-12-10T00:53:32+00:00",
+      "completed_at": "2026-12-10T00:53:51+00:00",
       "status": "ok",
       "items_seen": 36,
       "items_new": 30,
@@ -42915,23 +43047,23 @@
       "target_window_end": null,
       "acquisition_start": null,
       "acquisition_end": null,
-      "collection_execution_id": "4d9bb7b3-8c67-48bc-b401-7808376694cd"
+      "collection_execution_id": "58753ffa-a69a-45b2-994a-8c1b5dae07ac"
     },
     {
-      "id": 1072,
+      "id": 1076,
       "collector": "external-competitive-pressure",
-      "started_at": "2026-12-08T21:57:40+00:00",
-      "completed_at": "2026-12-08T21:57:41+00:00",
+      "started_at": "2026-12-10T00:53:51+00:00",
+      "completed_at": "2026-12-10T00:53:52+00:00",
       "status": "ok",
       "items_seen": 40,
-      "items_new": 1,
+      "items_new": 2,
       "error": null,
       "repair_execution_id": null,
       "target_window_start": null,
       "target_window_end": null,
       "acquisition_start": null,
       "acquisition_end": null,
-      "collection_execution_id": "4d9bb7b3-8c67-48bc-b401-7808376694cd"
+      "collection_execution_id": "58753ffa-a69a-45b2-994a-8c1b5dae07ac"
     },
     {
       "id": 56,
@@ -42950,36 +43082,36 @@
       "collection_execution_id": null
     },
     {
-      "id": 1070,
+      "id": 1074,
       "collector": "google-news-rss",
-      "started_at": "2026-12-08T21:57:17+00:00",
-      "completed_at": "2026-12-08T21:57:18+00:00",
+      "started_at": "2026-12-10T00:53:29+00:00",
+      "completed_at": "2026-12-10T00:53:31+00:00",
       "status": "ok",
       "items_seen": 62,
-      "items_new": 3,
+      "items_new": 15,
       "error": null,
       "repair_execution_id": null,
       "target_window_start": null,
       "target_window_end": null,
       "acquisition_start": null,
       "acquisition_end": null,
-      "collection_execution_id": "4d9bb7b3-8c67-48bc-b401-7808376694cd"
+      "collection_execution_id": "58753ffa-a69a-45b2-994a-8c1b5dae07ac"
     },
     {
-      "id": 1073,
+      "id": 1077,
       "collector": "sec-edgar",
-      "started_at": "2026-12-08T21:57:41+00:00",
-      "completed_at": "2026-12-08T21:57:43+00:00",
+      "started_at": "2026-12-10T00:53:53+00:00",
+      "completed_at": "2026-12-10T00:53:58+00:00",
       "status": "ok",
       "items_seen": 21,
-      "items_new": 1,
+      "items_new": 4,
       "error": null,
       "repair_execution_id": null,
       "target_window_start": null,
       "target_window_end": null,
       "acquisition_start": null,
       "acquisition_end": null,
-      "collection_execution_id": "4d9bb7b3-8c67-48bc-b401-7808376694cd"
+      "collection_execution_id": "58753ffa-a69a-45b2-994a-8c1b5dae07ac"
     },
     {
       "id": 57,
@@ -42999,13 +43131,13 @@
     }
   ],
   "document_count": 1500,
-  "event_count": 1228,
-  "mention_count": 8806,
+  "event_count": 1242,
+  "mention_count": 8860,
   "review_counts": {
-    "provisional": 60,
+    "provisional": 73,
     "confirmed": 347,
-    "flagged": 821,
-    "flagged_retry_pending": 11
+    "flagged": 822,
+    "flagged_retry_pending": 12
   },
   "feature_family": [
     {
@@ -45766,8 +45898,8 @@
     "modeling_allowed": false
   },
   "acceptance_queue": {
-    "run_id": "9dcdad04a4be37528aa1f1a80802099e052d1d80292811f89c26d54cb6e2ea15",
-    "created_at": "2026-12-08T21:57:52+00:00",
+    "run_id": "53c6452d97116d5543a8355aa158edecd230c6d3446dfd286733abc03f61ce89",
+    "created_at": "2026-12-10T00:54:07+00:00",
     "item_count": 1,
     "pending_review": 0,
     "duplicate_fact": 1,
@@ -45837,6 +45969,6 @@
     "claimed_tier": "heuristic",
     "statement": "Historical benchmark evidence readiness passed; the revised reading has not been historically validated."
   },
-  "database_state_version": "v1-0cafbef8227163d5",
-  "database_sha256": "0cafbef8227163d5bd2f66f07115da00763271743a12d0ab4664c96935b91bbb"
+  "database_state_version": "v1-8c1da95f3df52980",
+  "database_sha256": "8c1da95f3df529804649cbfde0b9ae1ba287975b4a9677b4c172480f2d3e54df"
 }
