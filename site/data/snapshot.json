@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-13T02:01:54.496267+00:00",
+  "generated_at": "2026-12-14T01:55:44.845828+00:00",
   "thesis": "What if the AI boom isn\u2019t a bubble\u2014but the construction of a financial system that could make the next collapse everyone\u2019s problem?",
   "thesis_explanation": "ASRO is an open-source experiment built to test a hypothesis: that unprecedented AI spending, circular investment, debt, guarantees, infrastructure commitments and increasingly concentrated valuations could create a deeply interconnected financial system\u2014and that, as these companies enter public markets and major indexes, some of that risk could gradually migrate into funds, pensions and ordinary retirement savings. ASRO does not assume this collapse will happen. It continuously collects evidence to determine whether the conditions that could produce it are actually forming\u2014or whether the hypothesis is wrong.",
   "signal": {
-    "score": 78.0,
+    "score": 76.8,
     "label": "FRAGILE",
     "direction": "unknown",
-    "known_dimensions": 6,
+    "known_dimensions": 5,
     "gate_passed": true,
-    "gate_reason": "material evidence in fragility and capital",
+    "gate_reason": "material evidence in stress and capital",
     "indicator_version": "reviewed-evidence-v3",
     "indicator_validation": "Revised indicator: not historically validated",
     "evidence_direction": "higher_pressure",
     "benchmark_calibration_label": "HISTORICALLY CALIBRATED",
     "calibration_label": "NOT YET CALIBRATED",
     "basis": "reviewed_evidence_heuristic",
-    "reading_as_of": "2026-12-13T02:00:53.195766+00:00",
+    "reading_as_of": "2026-12-14T01:54:43.615643+00:00",
     "support_totals": {
-      "risk": 14.4664,
+      "risk": 13.3184,
       "safety": 2.2800000000000002
     }
   },
@@ -25,7 +25,7 @@
     "capital": 81.6,
     "monetization": 41.1,
     "circularity": 71.3,
-    "fragility": 59.3,
+    "fragility": null,
     "stress": 55.2,
     "transmission": null,
     "cannibalization": null,
@@ -35,7 +35,6 @@
   "dimension_evidence": {
     "capital": 8,
     "monetization": 1,
-    "fragility": 1,
     "external_pressure": 3,
     "counter_evidence": 1,
     "stress": 1,
@@ -44,7 +43,6 @@
   "dimension_basis": {
     "capital": "reviewed_evidence",
     "monetization": "reviewed_evidence",
-    "fragility": "reviewed_evidence",
     "external_pressure": "reviewed_evidence",
     "counter_evidence": "reviewed_evidence",
     "stress": "reviewed_evidence",
@@ -62,10 +60,6 @@
     "circularity": {
       "direction": "higher_pressure",
       "evidence_count": 3
-    },
-    "fragility": {
-      "direction": "higher_pressure",
-      "evidence_count": 1
     },
     "stress": {
       "direction": "higher_pressure",
@@ -227,24 +221,6 @@
         "source": "Crypto Briefing",
         "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMUd6MFRqWnE0YkJSLUtBdEFIM3ZWamlpS2pVeEtWVUZhSlFfajFxRWptaER1V3ZNSzVIVDNpN1p3SkctM3NDYzM3Z253WUhURF9SZTZjNmVyYjFuenJ3UUI0SXpPZVd1ZE5EYmFVRmRFd3VyR1BmWloxcVR1UUxCa3ZQX0ZYYXBmSXMzbDNpWWpvYkk4cnp5cVN3X0xrMXpkdWU0?oc=5",
         "evidence": "OpenAI revenue run rate drops to $50B, raising financial stability concerns - Crypto Briefing OpenAI revenue run rate drops to $50B, raising financial stability concerns Crypto Briefing Google News"
-      }
-    ],
-    "fragility": [
-      {
-        "variable": "AI-related debt",
-        "entity": "ByteDance",
-        "value": 29600000000.0,
-        "unit": "USD",
-        "role": "measured value",
-        "effect": "raises the warning",
-        "confidence": 0.82,
-        "support": 1.148,
-        "date": "Mon, 14 Sep 2026 08:06:08 GMT",
-        "event_type": "LENDS_TO",
-        "title": "ByteDance Signed a $29.6 Billion Loan to Fund Its AI Buildout Abroad - Startup Fortune",
-        "source": "Startup Fortune",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQXRKdFlhUmI1VXROM0h6eHFIT1hiMTRVdVJBeGRKcUZTT2h2Y3JFNllidHdScUtpcHZiT1J2a2VIQ3RZcGwwZ3BNVktkbnQ2U0dRSDF3QTVSTzd6OEJYSE1KaDlsQWdaWU1pLW1KaTc2R3NxUGZNVWRFMC1xRVN3SDktRDVDOFRxNGdUOW52RDVwdzE0aWI0UTdB?oc=5",
-        "evidence": "ByteDance Signed a $29.6 Billion Loan to Fund Its AI Buildout Abroad - Startup Fortune ByteDance Signed a $29.6 Billion Loan to Fund Its AI Buildout Abroad Startup Fortune Google News"
       }
     ],
     "external_pressure": [
@@ -532,6 +508,20 @@
     }
   ],
   "history": [
+    {
+      "captured_at": "2026-12-14T01:54:43.615643+00:00",
+      "score": 76.8,
+      "label": "FRAGILE",
+      "dimensions": "{\"capital\": 81.6, \"monetization\": 41.1, \"circularity\": 71.3, \"fragility\": null, \"stress\": 55.2, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 40.3}",
+      "indicator_version": "reviewed-evidence-v3"
+    },
+    {
+      "captured_at": "2026-12-14T01:54:18+00:00",
+      "score": 76.8,
+      "label": "FRAGILE",
+      "dimensions": "{\"capital\": 81.6, \"monetization\": 41.1, \"circularity\": 71.3, \"fragility\": null, \"stress\": 55.2, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 40.3}",
+      "indicator_version": "reviewed-evidence-v3"
+    },
     {
       "captured_at": "2026-12-13T02:00:53.195766+00:00",
       "score": 78.0,
@@ -3072,595 +3062,21 @@
       "label": "FORMING",
       "dimensions": "{\"cannibalization\": 0.82, \"external_pressure\": 43.75428571428572, \"monetization\": 100.0, \"stress\": 77.52, \"counter_evidence\": 100.0, \"transmission\": 1.2000000992884452e-08, \"circularity\": 1.232000101936137e-08, \"capital\": 46.85454041759518, \"fragility\": 22.61212121594788}",
       "indicator_version": "legacy-v1"
-    },
-    {
-      "captured_at": "2026-08-21T18:52:27.643469+00:00",
-      "score": 36.4,
-      "label": "FORMING",
-      "dimensions": "{\"stress\": 77.52, \"fragility\": 22.61212121594788, \"cannibalization\": 0.82, \"external_pressure\": 43.75428571428572, \"circularity\": 1.232000101936137e-08, \"capital\": 46.85454041759518, \"counter_evidence\": 100.0, \"transmission\": 1.2000000992884452e-08, \"monetization\": 100.0}",
-      "indicator_version": "legacy-v1"
-    },
-    {
-      "captured_at": "2026-08-21T18:47:08.556730+00:00",
-      "score": 36.4,
-      "label": "FORMING",
-      "dimensions": "{\"counter_evidence\": 100.0, \"fragility\": 22.61212121594788, \"circularity\": 1.232000101936137e-08, \"external_pressure\": 43.75428571428572, \"capital\": 46.85454041759518, \"cannibalization\": 0.82, \"transmission\": 1.2000000992884452e-08, \"stress\": 77.52, \"monetization\": 100.0}",
-      "indicator_version": "legacy-v1"
     }
   ],
   "comparable_history": [
     {
-      "captured_at": "2026-12-13T02:00:53.195766+00:00",
-      "score": 78.0,
+      "captured_at": "2026-12-14T01:54:43.615643+00:00",
+      "score": 76.8,
       "label": "FRAGILE",
-      "dimensions": "{\"capital\": 81.6, \"monetization\": 41.1, \"circularity\": 71.3, \"fragility\": 59.3, \"stress\": 55.2, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 40.3}",
+      "dimensions": "{\"capital\": 81.6, \"monetization\": 41.1, \"circularity\": 71.3, \"fragility\": null, \"stress\": 55.2, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 40.3}",
       "indicator_version": "reviewed-evidence-v3"
     },
     {
-      "captured_at": "2026-12-13T02:00:28+00:00",
-      "score": 78.0,
+      "captured_at": "2026-12-14T01:54:18+00:00",
+      "score": 76.8,
       "label": "FRAGILE",
-      "dimensions": "{\"capital\": 81.6, \"monetization\": 41.1, \"circularity\": 71.3, \"fragility\": 59.3, \"stress\": 55.2, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 40.3}",
-      "indicator_version": "reviewed-evidence-v3"
-    },
-    {
-      "captured_at": "2026-12-12T03:22:24.128654+00:00",
-      "score": 78.0,
-      "label": "FRAGILE",
-      "dimensions": "{\"capital\": 81.6, \"monetization\": 41.1, \"circularity\": 71.3, \"fragility\": 59.3, \"stress\": 55.2, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 40.3}",
-      "indicator_version": "reviewed-evidence-v3"
-    },
-    {
-      "captured_at": "2026-12-12T03:21:56+00:00",
-      "score": 78.0,
-      "label": "FRAGILE",
-      "dimensions": "{\"capital\": 81.6, \"monetization\": 41.1, \"circularity\": 71.3, \"fragility\": 59.3, \"stress\": 55.2, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 40.3}",
-      "indicator_version": "reviewed-evidence-v3"
-    },
-    {
-      "captured_at": "2026-12-10T00:54:36.084503+00:00",
-      "score": 78.0,
-      "label": "FRAGILE",
-      "dimensions": "{\"capital\": 81.6, \"monetization\": 41.1, \"circularity\": 71.3, \"fragility\": 59.3, \"stress\": 55.2, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 40.3}",
-      "indicator_version": "reviewed-evidence-v3"
-    },
-    {
-      "captured_at": "2026-12-10T00:53:58+00:00",
-      "score": 78.0,
-      "label": "FRAGILE",
-      "dimensions": "{\"capital\": 81.6, \"monetization\": 41.1, \"circularity\": 71.3, \"fragility\": 59.3, \"stress\": 55.2, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 40.3}",
-      "indicator_version": "reviewed-evidence-v3"
-    },
-    {
-      "captured_at": "2026-12-08T21:58:21.836152+00:00",
-      "score": 75.0,
-      "label": "FRAGILE",
-      "dimensions": "{\"capital\": 82.8, \"monetization\": 41.1, \"circularity\": 71.3, \"fragility\": 59.3, \"stress\": 55.2, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 33.8}",
-      "indicator_version": "reviewed-evidence-v3"
-    },
-    {
-      "captured_at": "2026-12-08T21:57:43+00:00",
-      "score": 75.0,
-      "label": "FRAGILE",
-      "dimensions": "{\"capital\": 82.8, \"monetization\": 41.1, \"circularity\": 71.3, \"fragility\": 59.3, \"stress\": 55.2, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 33.8}",
-      "indicator_version": "reviewed-evidence-v3"
-    },
-    {
-      "captured_at": "2026-12-07T23:50:34.024040+00:00",
-      "score": 75.0,
-      "label": "FRAGILE",
-      "dimensions": "{\"capital\": 82.8, \"monetization\": 41.1, \"circularity\": 71.3, \"fragility\": 59.3, \"stress\": 55.2, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 33.8}",
-      "indicator_version": "reviewed-evidence-v3"
-    },
-    {
-      "captured_at": "2026-12-07T23:50:00+00:00",
-      "score": 75.0,
-      "label": "FRAGILE",
-      "dimensions": "{\"capital\": 82.8, \"monetization\": 41.1, \"circularity\": 71.3, \"fragility\": 59.3, \"stress\": 55.2, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 33.8}",
-      "indicator_version": "reviewed-evidence-v3"
-    },
-    {
-      "captured_at": "2026-12-06T18:44:54.496525+00:00",
-      "score": 75.6,
-      "label": "FRAGILE",
-      "dimensions": "{\"capital\": 82.8, \"monetization\": 41.1, \"circularity\": 71.3, \"fragility\": 59.3, \"stress\": 59.6, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 33.8}",
-      "indicator_version": "reviewed-evidence-v3"
-    },
-    {
-      "captured_at": "2026-12-06T18:44:18+00:00",
-      "score": 75.6,
-      "label": "FRAGILE",
-      "dimensions": "{\"capital\": 82.8, \"monetization\": 41.1, \"circularity\": 71.3, \"fragility\": 59.3, \"stress\": 59.6, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 33.8}",
-      "indicator_version": "reviewed-evidence-v3"
-    },
-    {
-      "captured_at": "2026-12-04T19:03:56.310270+00:00",
-      "score": 75.6,
-      "label": "FRAGILE",
-      "dimensions": "{\"capital\": 82.8, \"monetization\": 41.1, \"circularity\": 71.3, \"fragility\": 59.3, \"stress\": 59.6, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 33.8}",
-      "indicator_version": "reviewed-evidence-v3"
-    },
-    {
-      "captured_at": "2026-12-04T19:03:22+00:00",
-      "score": 75.6,
-      "label": "FRAGILE",
-      "dimensions": "{\"capital\": 82.8, \"monetization\": 41.1, \"circularity\": 71.3, \"fragility\": 59.3, \"stress\": 59.6, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 33.8}",
-      "indicator_version": "reviewed-evidence-v3"
-    },
-    {
-      "captured_at": "2026-12-02T07:59:27.116773+00:00",
-      "score": 75.6,
-      "label": "FRAGILE",
-      "dimensions": "{\"capital\": 82.8, \"monetization\": 41.1, \"circularity\": 71.3, \"fragility\": 59.3, \"stress\": 59.6, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 33.8}",
-      "indicator_version": "reviewed-evidence-v3"
-    },
-    {
-      "captured_at": "2026-12-02T07:58:53+00:00",
-      "score": 75.6,
-      "label": "FRAGILE",
-      "dimensions": "{\"capital\": 82.8, \"monetization\": 41.1, \"circularity\": 71.3, \"fragility\": 59.3, \"stress\": 59.6, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 33.8}",
-      "indicator_version": "reviewed-evidence-v3"
-    },
-    {
-      "captured_at": "2026-11-30T23:24:21.155072+00:00",
-      "score": 75.6,
-      "label": "FRAGILE",
-      "dimensions": "{\"capital\": 82.8, \"monetization\": 41.1, \"circularity\": 71.3, \"fragility\": 59.3, \"stress\": 59.6, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 33.8}",
-      "indicator_version": "reviewed-evidence-v3"
-    },
-    {
-      "captured_at": "2026-11-30T23:23:54+00:00",
-      "score": 75.6,
-      "label": "FRAGILE",
-      "dimensions": "{\"capital\": 82.8, \"monetization\": 41.1, \"circularity\": 71.3, \"fragility\": 59.3, \"stress\": 59.6, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 33.8}",
-      "indicator_version": "reviewed-evidence-v3"
-    },
-    {
-      "captured_at": "2026-11-29T18:42:48.020398+00:00",
-      "score": 75.6,
-      "label": "FRAGILE",
-      "dimensions": "{\"capital\": 82.8, \"monetization\": 41.1, \"circularity\": 71.3, \"fragility\": 59.3, \"stress\": 59.6, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 33.8}",
-      "indicator_version": "reviewed-evidence-v3"
-    },
-    {
-      "captured_at": "2026-11-29T18:42:21+00:00",
-      "score": 75.6,
-      "label": "FRAGILE",
-      "dimensions": "{\"capital\": 82.8, \"monetization\": 41.1, \"circularity\": 71.3, \"fragility\": 59.3, \"stress\": 59.6, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 33.8}",
-      "indicator_version": "reviewed-evidence-v3"
-    },
-    {
-      "captured_at": "2026-11-28T18:15:30.150023+00:00",
-      "score": 75.6,
-      "label": "FRAGILE",
-      "dimensions": "{\"capital\": 82.8, \"monetization\": 41.1, \"circularity\": 71.3, \"fragility\": 59.3, \"stress\": 59.6, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 33.8}",
-      "indicator_version": "reviewed-evidence-v3"
-    },
-    {
-      "captured_at": "2026-11-28T18:14:59+00:00",
-      "score": 75.6,
-      "label": "FRAGILE",
-      "dimensions": "{\"capital\": 82.8, \"monetization\": 41.1, \"circularity\": 71.3, \"fragility\": 59.3, \"stress\": 59.6, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 33.8}",
-      "indicator_version": "reviewed-evidence-v3"
-    },
-    {
-      "captured_at": "2026-11-27T19:29:33.642568+00:00",
-      "score": 75.6,
-      "label": "FRAGILE",
-      "dimensions": "{\"capital\": 82.8, \"monetization\": 41.1, \"circularity\": 71.3, \"fragility\": 59.3, \"stress\": 59.6, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 33.8}",
-      "indicator_version": "reviewed-evidence-v3"
-    },
-    {
-      "captured_at": "2026-11-27T19:28:57+00:00",
-      "score": 75.6,
-      "label": "FRAGILE",
-      "dimensions": "{\"capital\": 82.8, \"monetization\": 41.1, \"circularity\": 71.3, \"fragility\": 59.3, \"stress\": 59.6, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 33.8}",
-      "indicator_version": "reviewed-evidence-v3"
-    },
-    {
-      "captured_at": "2026-11-26T19:38:06.827515+00:00",
-      "score": 75.6,
-      "label": "FRAGILE",
-      "dimensions": "{\"capital\": 82.8, \"monetization\": 41.1, \"circularity\": 71.3, \"fragility\": 59.3, \"stress\": 59.6, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 33.8}",
-      "indicator_version": "reviewed-evidence-v3"
-    },
-    {
-      "captured_at": "2026-11-26T19:37:32+00:00",
-      "score": 75.6,
-      "label": "FRAGILE",
-      "dimensions": "{\"capital\": 82.8, \"monetization\": 41.1, \"circularity\": 71.3, \"fragility\": 59.3, \"stress\": 59.6, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 33.8}",
-      "indicator_version": "reviewed-evidence-v3"
-    },
-    {
-      "captured_at": "2026-11-25T19:57:21.708590+00:00",
-      "score": 75.6,
-      "label": "FRAGILE",
-      "dimensions": "{\"capital\": 82.8, \"monetization\": 41.1, \"circularity\": 71.3, \"fragility\": 59.3, \"stress\": 59.6, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 33.8}",
-      "indicator_version": "reviewed-evidence-v3"
-    },
-    {
-      "captured_at": "2026-11-25T19:56:55+00:00",
-      "score": 75.6,
-      "label": "FRAGILE",
-      "dimensions": "{\"capital\": 82.8, \"monetization\": 41.1, \"circularity\": 71.3, \"fragility\": 59.3, \"stress\": 59.6, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 33.8}",
-      "indicator_version": "reviewed-evidence-v3"
-    },
-    {
-      "captured_at": "2026-11-24T20:40:33.168986+00:00",
-      "score": 75.6,
-      "label": "FRAGILE",
-      "dimensions": "{\"capital\": 82.8, \"monetization\": 41.1, \"circularity\": 71.3, \"fragility\": 59.3, \"stress\": 59.6, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 33.8}",
-      "indicator_version": "reviewed-evidence-v3"
-    },
-    {
-      "captured_at": "2026-11-24T20:40:08+00:00",
-      "score": 75.6,
-      "label": "FRAGILE",
-      "dimensions": "{\"capital\": 82.8, \"monetization\": 41.1, \"circularity\": 71.3, \"fragility\": 59.3, \"stress\": 59.6, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 33.8}",
-      "indicator_version": "reviewed-evidence-v3"
-    },
-    {
-      "captured_at": "2026-11-23T22:03:42.754907+00:00",
-      "score": 78.6,
-      "label": "FRAGILE",
-      "dimensions": "{\"capital\": 83.9, \"monetization\": 41.1, \"circularity\": 77.6, \"fragility\": 59.3, \"stress\": 59.6, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 33.8}",
-      "indicator_version": "reviewed-evidence-v3"
-    },
-    {
-      "captured_at": "2026-11-23T22:03:05+00:00",
-      "score": 78.6,
-      "label": "FRAGILE",
-      "dimensions": "{\"capital\": 83.9, \"monetization\": 41.1, \"circularity\": 77.6, \"fragility\": 59.3, \"stress\": 59.6, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 33.8}",
-      "indicator_version": "reviewed-evidence-v3"
-    },
-    {
-      "captured_at": "2026-11-22T17:50:26.200142+00:00",
-      "score": 78.6,
-      "label": "FRAGILE",
-      "dimensions": "{\"capital\": 83.9, \"monetization\": 41.1, \"circularity\": 77.6, \"fragility\": 59.3, \"stress\": 59.6, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 33.8}",
-      "indicator_version": "reviewed-evidence-v3"
-    },
-    {
-      "captured_at": "2026-11-22T17:49:49+00:00",
-      "score": 78.6,
-      "label": "FRAGILE",
-      "dimensions": "{\"capital\": 83.9, \"monetization\": 41.1, \"circularity\": 77.6, \"fragility\": 59.3, \"stress\": 59.6, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 33.8}",
-      "indicator_version": "reviewed-evidence-v3"
-    },
-    {
-      "captured_at": "2026-11-21T17:30:06.086297+00:00",
-      "score": 78.6,
-      "label": "FRAGILE",
-      "dimensions": "{\"capital\": 83.9, \"monetization\": 41.1, \"circularity\": 77.6, \"fragility\": 59.3, \"stress\": 59.6, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 33.8}",
-      "indicator_version": "reviewed-evidence-v3"
-    },
-    {
-      "captured_at": "2026-11-21T17:29:38+00:00",
-      "score": 78.6,
-      "label": "FRAGILE",
-      "dimensions": "{\"capital\": 83.9, \"monetization\": 41.1, \"circularity\": 77.6, \"fragility\": 59.3, \"stress\": 59.6, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 33.8}",
-      "indicator_version": "reviewed-evidence-v3"
-    },
-    {
-      "captured_at": "2026-11-20T18:38:08.706387+00:00",
-      "score": 78.6,
-      "label": "FRAGILE",
-      "dimensions": "{\"capital\": 83.9, \"monetization\": 41.1, \"circularity\": 77.6, \"fragility\": 59.3, \"stress\": 59.6, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 33.8}",
-      "indicator_version": "reviewed-evidence-v3"
-    },
-    {
-      "captured_at": "2026-11-20T18:37:32+00:00",
-      "score": 78.6,
-      "label": "FRAGILE",
-      "dimensions": "{\"capital\": 83.9, \"monetization\": 41.1, \"circularity\": 77.6, \"fragility\": 59.3, \"stress\": 59.6, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 33.8}",
-      "indicator_version": "reviewed-evidence-v3"
-    },
-    {
-      "captured_at": "2026-11-19T19:00:38.530921+00:00",
-      "score": 78.6,
-      "label": "FRAGILE",
-      "dimensions": "{\"capital\": 83.9, \"monetization\": 41.1, \"circularity\": 77.6, \"fragility\": 59.3, \"stress\": 59.6, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 33.8}",
-      "indicator_version": "reviewed-evidence-v3"
-    },
-    {
-      "captured_at": "2026-11-19T19:00:06+00:00",
-      "score": 78.6,
-      "label": "FRAGILE",
-      "dimensions": "{\"capital\": 83.9, \"monetization\": 41.1, \"circularity\": 77.6, \"fragility\": 59.3, \"stress\": 59.6, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 33.8}",
-      "indicator_version": "reviewed-evidence-v3"
-    },
-    {
-      "captured_at": "2026-11-18T18:52:04.038940+00:00",
-      "score": 78.6,
-      "label": "FRAGILE",
-      "dimensions": "{\"capital\": 83.9, \"monetization\": 41.1, \"circularity\": 77.6, \"fragility\": 59.3, \"stress\": 59.6, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 33.8}",
-      "indicator_version": "reviewed-evidence-v3"
-    },
-    {
-      "captured_at": "2026-11-18T18:51:38+00:00",
-      "score": 78.6,
-      "label": "FRAGILE",
-      "dimensions": "{\"capital\": 83.9, \"monetization\": 41.1, \"circularity\": 77.6, \"fragility\": 59.3, \"stress\": 59.6, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 33.8}",
-      "indicator_version": "reviewed-evidence-v3"
-    },
-    {
-      "captured_at": "2026-11-17T19:12:00.965063+00:00",
-      "score": 78.6,
-      "label": "FRAGILE",
-      "dimensions": "{\"capital\": 83.9, \"monetization\": 41.1, \"circularity\": 77.6, \"fragility\": 59.3, \"stress\": 59.6, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 33.8}",
-      "indicator_version": "reviewed-evidence-v3"
-    },
-    {
-      "captured_at": "2026-11-17T19:11:24+00:00",
-      "score": 78.6,
-      "label": "FRAGILE",
-      "dimensions": "{\"capital\": 83.9, \"monetization\": 41.1, \"circularity\": 77.6, \"fragility\": 59.3, \"stress\": 59.6, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 33.8}",
-      "indicator_version": "reviewed-evidence-v3"
-    },
-    {
-      "captured_at": "2026-11-15T17:07:07.853255+00:00",
-      "score": 78.6,
-      "label": "FRAGILE",
-      "dimensions": "{\"capital\": 83.9, \"monetization\": 41.1, \"circularity\": 77.6, \"fragility\": 59.3, \"stress\": 59.6, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 33.8}",
-      "indicator_version": "reviewed-evidence-v3"
-    },
-    {
-      "captured_at": "2026-11-15T17:06:41+00:00",
-      "score": 78.6,
-      "label": "FRAGILE",
-      "dimensions": "{\"capital\": 83.9, \"monetization\": 41.1, \"circularity\": 77.6, \"fragility\": 59.3, \"stress\": 59.6, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 33.8}",
-      "indicator_version": "reviewed-evidence-v3"
-    },
-    {
-      "captured_at": "2026-11-14T16:37:23.753440+00:00",
-      "score": 78.6,
-      "label": "FRAGILE",
-      "dimensions": "{\"capital\": 83.9, \"monetization\": 41.1, \"circularity\": 77.6, \"fragility\": 59.3, \"stress\": 59.6, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 33.8}",
-      "indicator_version": "reviewed-evidence-v3"
-    },
-    {
-      "captured_at": "2026-11-14T16:36:46+00:00",
-      "score": 78.6,
-      "label": "FRAGILE",
-      "dimensions": "{\"capital\": 83.9, \"monetization\": 41.1, \"circularity\": 77.6, \"fragility\": 59.3, \"stress\": 59.6, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 33.8}",
-      "indicator_version": "reviewed-evidence-v3"
-    },
-    {
-      "captured_at": "2026-11-13T17:44:44.337678+00:00",
-      "score": 78.6,
-      "label": "FRAGILE",
-      "dimensions": "{\"capital\": 83.9, \"monetization\": 41.1, \"circularity\": 77.6, \"fragility\": 59.3, \"stress\": 59.6, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 33.8}",
-      "indicator_version": "reviewed-evidence-v3"
-    },
-    {
-      "captured_at": "2026-11-13T17:44:09+00:00",
-      "score": 78.6,
-      "label": "FRAGILE",
-      "dimensions": "{\"capital\": 83.9, \"monetization\": 41.1, \"circularity\": 77.6, \"fragility\": 59.3, \"stress\": 59.6, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 33.8}",
-      "indicator_version": "reviewed-evidence-v3"
-    },
-    {
-      "captured_at": "2026-11-12T18:18:25.675269+00:00",
-      "score": 78.6,
-      "label": "FRAGILE",
-      "dimensions": "{\"capital\": 83.9, \"monetization\": 41.1, \"circularity\": 77.6, \"fragility\": 59.3, \"stress\": 59.6, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 33.8}",
-      "indicator_version": "reviewed-evidence-v3"
-    },
-    {
-      "captured_at": "2026-11-12T18:17:59+00:00",
-      "score": 78.6,
-      "label": "FRAGILE",
-      "dimensions": "{\"capital\": 83.9, \"monetization\": 41.1, \"circularity\": 77.6, \"fragility\": 59.3, \"stress\": 59.6, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 33.8}",
-      "indicator_version": "reviewed-evidence-v3"
-    },
-    {
-      "captured_at": "2026-11-11T17:54:56.967568+00:00",
-      "score": 78.6,
-      "label": "FRAGILE",
-      "dimensions": "{\"capital\": 83.9, \"monetization\": 41.1, \"circularity\": 77.6, \"fragility\": 59.3, \"stress\": 59.6, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 33.8}",
-      "indicator_version": "reviewed-evidence-v3"
-    },
-    {
-      "captured_at": "2026-11-11T17:54:19+00:00",
-      "score": 78.6,
-      "label": "FRAGILE",
-      "dimensions": "{\"capital\": 83.9, \"monetization\": 41.1, \"circularity\": 77.6, \"fragility\": 59.3, \"stress\": 59.6, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 33.8}",
-      "indicator_version": "reviewed-evidence-v3"
-    },
-    {
-      "captured_at": "2026-11-10T17:49:04.444224+00:00",
-      "score": 78.6,
-      "label": "FRAGILE",
-      "dimensions": "{\"capital\": 83.9, \"monetization\": 41.1, \"circularity\": 77.6, \"fragility\": 59.3, \"stress\": 59.6, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 33.8}",
-      "indicator_version": "reviewed-evidence-v3"
-    },
-    {
-      "captured_at": "2026-11-10T17:48:45+00:00",
-      "score": 78.6,
-      "label": "FRAGILE",
-      "dimensions": "{\"capital\": 83.9, \"monetization\": 41.1, \"circularity\": 77.6, \"fragility\": 59.3, \"stress\": 59.6, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 33.8}",
-      "indicator_version": "reviewed-evidence-v3"
-    },
-    {
-      "captured_at": "2026-11-09T20:43:43.281555+00:00",
-      "score": 80.7,
-      "label": "HIGH CONVERGENCE",
-      "dimensions": "{\"capital\": 85.0, \"monetization\": 41.1, \"circularity\": 79.8, \"fragility\": 59.3, \"stress\": 63.1, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 33.8}",
-      "indicator_version": "reviewed-evidence-v3"
-    },
-    {
-      "captured_at": "2026-11-09T20:43:10+00:00",
-      "score": 80.7,
-      "label": "HIGH CONVERGENCE",
-      "dimensions": "{\"capital\": 85.0, \"monetization\": 41.1, \"circularity\": 79.8, \"fragility\": 59.3, \"stress\": 63.1, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 33.8}",
-      "indicator_version": "reviewed-evidence-v3"
-    },
-    {
-      "captured_at": "2026-11-08T16:40:45.196368+00:00",
-      "score": 80.7,
-      "label": "HIGH CONVERGENCE",
-      "dimensions": "{\"capital\": 85.0, \"monetization\": 41.1, \"circularity\": 79.8, \"fragility\": 59.3, \"stress\": 63.1, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 33.8}",
-      "indicator_version": "reviewed-evidence-v3"
-    },
-    {
-      "captured_at": "2026-11-08T16:40:20+00:00",
-      "score": 80.7,
-      "label": "HIGH CONVERGENCE",
-      "dimensions": "{\"capital\": 85.0, \"monetization\": 41.1, \"circularity\": 79.8, \"fragility\": 59.3, \"stress\": 63.1, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 33.8}",
-      "indicator_version": "reviewed-evidence-v3"
-    },
-    {
-      "captured_at": "2026-11-07T16:25:58.354108+00:00",
-      "score": 80.7,
-      "label": "HIGH CONVERGENCE",
-      "dimensions": "{\"capital\": 85.0, \"monetization\": 41.1, \"circularity\": 79.8, \"fragility\": 59.3, \"stress\": 63.1, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 33.8}",
-      "indicator_version": "reviewed-evidence-v3"
-    },
-    {
-      "captured_at": "2026-11-07T16:25:31+00:00",
-      "score": 80.7,
-      "label": "HIGH CONVERGENCE",
-      "dimensions": "{\"capital\": 85.0, \"monetization\": 41.1, \"circularity\": 79.8, \"fragility\": 59.3, \"stress\": 63.1, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 33.8}",
-      "indicator_version": "reviewed-evidence-v3"
-    },
-    {
-      "captured_at": "2026-11-06T17:30:17.375892+00:00",
-      "score": 80.8,
-      "label": "HIGH CONVERGENCE",
-      "dimensions": "{\"capital\": 85.0, \"monetization\": 41.1, \"circularity\": 79.8, \"fragility\": 59.3, \"stress\": 63.1, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 55.7, \"counter_evidence\": 33.8}",
-      "indicator_version": "reviewed-evidence-v3"
-    },
-    {
-      "captured_at": "2026-11-06T17:29:46+00:00",
-      "score": 80.7,
-      "label": "HIGH CONVERGENCE",
-      "dimensions": "{\"capital\": 85.0, \"monetization\": 41.1, \"circularity\": 79.8, \"fragility\": 59.3, \"stress\": 63.1, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 33.8}",
-      "indicator_version": "reviewed-evidence-v3"
-    },
-    {
-      "captured_at": "2026-11-05T18:01:49.117584+00:00",
-      "score": 80.7,
-      "label": "HIGH CONVERGENCE",
-      "dimensions": "{\"capital\": 85.0, \"monetization\": 41.1, \"circularity\": 79.8, \"fragility\": 59.3, \"stress\": 63.1, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 33.8}",
-      "indicator_version": "reviewed-evidence-v3"
-    },
-    {
-      "captured_at": "2026-11-05T18:01:06+00:00",
-      "score": 80.7,
-      "label": "HIGH CONVERGENCE",
-      "dimensions": "{\"capital\": 85.0, \"monetization\": 41.1, \"circularity\": 79.8, \"fragility\": 59.3, \"stress\": 63.1, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 33.8}",
-      "indicator_version": "reviewed-evidence-v3"
-    },
-    {
-      "captured_at": "2026-11-04T18:00:18.413397+00:00",
-      "score": 80.7,
-      "label": "HIGH CONVERGENCE",
-      "dimensions": "{\"capital\": 85.0, \"monetization\": 41.1, \"circularity\": 79.8, \"fragility\": 59.3, \"stress\": 63.1, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 33.8}",
-      "indicator_version": "reviewed-evidence-v3"
-    },
-    {
-      "captured_at": "2026-11-04T17:59:59+00:00",
-      "score": 80.7,
-      "label": "HIGH CONVERGENCE",
-      "dimensions": "{\"capital\": 85.0, \"monetization\": 41.1, \"circularity\": 79.8, \"fragility\": 59.3, \"stress\": 63.1, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 33.8}",
-      "indicator_version": "reviewed-evidence-v3"
-    },
-    {
-      "captured_at": "2026-11-03T17:51:38.076958+00:00",
-      "score": 80.7,
-      "label": "HIGH CONVERGENCE",
-      "dimensions": "{\"capital\": 85.0, \"monetization\": 41.1, \"circularity\": 79.8, \"fragility\": 59.3, \"stress\": 63.1, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 33.8}",
-      "indicator_version": "reviewed-evidence-v3"
-    },
-    {
-      "captured_at": "2026-11-03T17:51:00+00:00",
-      "score": 80.7,
-      "label": "HIGH CONVERGENCE",
-      "dimensions": "{\"capital\": 85.0, \"monetization\": 41.1, \"circularity\": 79.8, \"fragility\": 59.3, \"stress\": 63.1, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 33.8}",
-      "indicator_version": "reviewed-evidence-v3"
-    },
-    {
-      "captured_at": "2026-11-02T20:22:18.574890+00:00",
-      "score": 80.7,
-      "label": "HIGH CONVERGENCE",
-      "dimensions": "{\"capital\": 85.0, \"monetization\": 41.1, \"circularity\": 79.8, \"fragility\": 59.3, \"stress\": 63.1, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 33.8}",
-      "indicator_version": "reviewed-evidence-v3"
-    },
-    {
-      "captured_at": "2026-11-02T20:21:47+00:00",
-      "score": 80.7,
-      "label": "HIGH CONVERGENCE",
-      "dimensions": "{\"capital\": 85.0, \"monetization\": 41.1, \"circularity\": 79.8, \"fragility\": 59.3, \"stress\": 63.1, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 33.8}",
-      "indicator_version": "reviewed-evidence-v3"
-    },
-    {
-      "captured_at": "2026-11-01T16:49:55.197940+00:00",
-      "score": 80.7,
-      "label": "HIGH CONVERGENCE",
-      "dimensions": "{\"capital\": 85.0, \"monetization\": 41.1, \"circularity\": 79.8, \"fragility\": 59.3, \"stress\": 63.1, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 33.8}",
-      "indicator_version": "reviewed-evidence-v3"
-    },
-    {
-      "captured_at": "2026-11-01T16:49:24+00:00",
-      "score": 79.9,
-      "label": "FRAGILE",
-      "dimensions": "{\"capital\": 83.9, \"monetization\": 41.1, \"circularity\": 79.8, \"fragility\": 59.3, \"stress\": 63.1, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 33.8}",
-      "indicator_version": "reviewed-evidence-v3"
-    },
-    {
-      "captured_at": "2026-10-31T15:45:02.411134+00:00",
-      "score": 79.9,
-      "label": "FRAGILE",
-      "dimensions": "{\"capital\": 83.9, \"monetization\": 41.1, \"circularity\": 79.8, \"fragility\": 59.3, \"stress\": 63.1, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 33.8}",
-      "indicator_version": "reviewed-evidence-v3"
-    },
-    {
-      "captured_at": "2026-10-31T15:44:29+00:00",
-      "score": 79.9,
-      "label": "FRAGILE",
-      "dimensions": "{\"capital\": 83.9, \"monetization\": 41.1, \"circularity\": 79.8, \"fragility\": 59.3, \"stress\": 63.1, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 33.8}",
-      "indicator_version": "reviewed-evidence-v3"
-    },
-    {
-      "captured_at": "2026-10-30T16:43:29.901957+00:00",
-      "score": 79.9,
-      "label": "FRAGILE",
-      "dimensions": "{\"capital\": 83.9, \"monetization\": 41.1, \"circularity\": 79.8, \"fragility\": 59.3, \"stress\": 63.1, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 33.8}",
-      "indicator_version": "reviewed-evidence-v3"
-    },
-    {
-      "captured_at": "2026-10-30T16:42:49+00:00",
-      "score": 79.4,
-      "label": "FRAGILE",
-      "dimensions": "{\"capital\": 83.8, \"monetization\": 41.1, \"circularity\": 79.8, \"fragility\": 59.3, \"stress\": 59.6, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 33.8}",
-      "indicator_version": "reviewed-evidence-v3"
-    },
-    {
-      "captured_at": "2026-10-29T16:56:57.334700+00:00",
-      "score": 79.4,
-      "label": "FRAGILE",
-      "dimensions": "{\"capital\": 83.8, \"monetization\": 41.1, \"circularity\": 79.8, \"fragility\": 59.3, \"stress\": 59.6, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 33.8}",
-      "indicator_version": "reviewed-evidence-v3"
-    },
-    {
-      "captured_at": "2026-10-29T16:56:12+00:00",
-      "score": 77.4,
-      "label": "FRAGILE",
-      "dimensions": "{\"capital\": 83.6, \"monetization\": 41.1, \"circularity\": 74.8, \"fragility\": 59.3, \"stress\": 59.6, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 33.8}",
-      "indicator_version": "reviewed-evidence-v3"
-    },
-    {
-      "captured_at": "2026-10-28T16:40:03.486000+00:00",
-      "score": 78.9,
-      "label": "FRAGILE",
-      "dimensions": "{\"capital\": 84.9, \"monetization\": 41.1, \"circularity\": 74.8, \"fragility\": 59.3, \"stress\": 63.1, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 33.8}",
-      "indicator_version": "reviewed-evidence-v3"
-    },
-    {
-      "captured_at": "2026-10-28T16:39:23+00:00",
-      "score": 78.9,
-      "label": "FRAGILE",
-      "dimensions": "{\"capital\": 84.9, \"monetization\": 41.1, \"circularity\": 74.8, \"fragility\": 59.3, \"stress\": 63.1, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 33.8}",
+      "dimensions": "{\"capital\": 81.6, \"monetization\": 41.1, \"circularity\": 71.3, \"fragility\": null, \"stress\": 55.2, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 40.3}",
       "indicator_version": "reviewed-evidence-v3"
     }
   ],
@@ -3813,9 +3229,9 @@
   "news_alerts": {
     "rule_version": "news-alerts-v1",
     "window_days": 90,
-    "as_of": "2026-12-13T02:01:54.497626+00:00",
+    "as_of": "2026-12-14T01:55:44.846987+00:00",
     "counts": {
-      "pressure": 32,
+      "pressure": 31,
       "public_exposure": 1,
       "context": 6
     },
@@ -4579,26 +3995,6 @@
         "underlying_fact_ids": [
           "02ec2864afba034c32190d7eee108978948a27f1c16a4b3170d0056bc4287ebe"
         ]
-      },
-      {
-        "fact_id": "d4413e69fd66f2d2fa0b890e5eb538cb4b6da5c321dcc4b65f94ae79054fbbb6",
-        "event_id": "0e89d49064271907a5f48c0059b3f6f1d312a26226ce450ceed17683218929bf",
-        "kind": "pressure",
-        "causal_role": "TRANSMISSION",
-        "rationale": "Lending connects the lender to the borrower's ability to repay.",
-        "rule_version": "news-alerts-v1",
-        "event_type": "LENDS_TO",
-        "title": "ByteDance Signed a $29.6 Billion Loan to Fund Its AI Buildout Abroad - Startup Fortune",
-        "evidence": "ByteDance Signed a $29.6 Billion Loan to Fund Its AI Buildout Abroad - Startup Fortune ByteDance Signed a $29.6 Billion Loan to Fund Its AI Buildout Abroad Startup Fortune Google News",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQXRKdFlhUmI1VXROM0h6eHFIT1hiMTRVdVJBeGRKcUZTT2h2Y3JFNllidHdScUtpcHZiT1J2a2VIQ3RZcGwwZ3BNVktkbnQ2U0dRSDF3QTVSTzd6OEJYSE1KaDlsQWdaWU1pLW1KaTc2R3NxUGZNVWRFMC1xRVN3SDktRDVDOFRxNGdUOW52RDVwdzE0aWI0UTdB?oc=5",
-        "date": "2026-09-14T08:06:08+00:00",
-        "reviewed_at": "2026-09-14T16:22:42.316930+00:00",
-        "sources": [
-          "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQXRKdFlhUmI1VXROM0h6eHFIT1hiMTRVdVJBeGRKcUZTT2h2Y3JFNllidHdScUtpcHZiT1J2a2VIQ3RZcGwwZ3BNVktkbnQ2U0dRSDF3QTVSTzd6OEJYSE1KaDlsQWdaWU1pLW1KaTc2R3NxUGZNVWRFMC1xRVN3SDktRDVDOFRxNGdUOW52RDVwdzE0aWI0UTdB?oc=5"
-        ],
-        "underlying_fact_ids": [
-          "d4413e69fd66f2d2fa0b890e5eb538cb4b6da5c321dcc4b65f94ae79054fbbb6"
-        ]
       }
     ]
   },
@@ -4608,7 +4004,7 @@
         "id": "Amazon",
         "label": "Amazon",
         "kind": "company",
-        "weight": 87
+        "weight": 88
       },
       {
         "id": "Alphabet",
@@ -9114,6 +8510,18 @@
         "date": "Wed, 05 Nov 2025 08:00:00 GMT",
         "summary": "Nvidia Deals: Round Tripping Or Vendor Financing? - RIA Real Investment Advice",
         "score": 6,
+        "weight": 1
+      },
+      {
+        "id": "evidence:bf5c152153bb0adafb86e308c42f3089c2c3a9db35eb09dca64dd35ed6fe8c41",
+        "label": "OpenAI Accelerates IPO Plans After Anthropic's Market Debut - Seoul Economic Daily",
+        "kind": "evidence",
+        "category": "IPO / public markets",
+        "source": "Seoul Economic Daily",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcnRJVHFCalN4THNVNlJXaEFJWWRMMXk3RWVPcHVhYXhYMS1BRFJkS0lKRHlfWUlwLURsQzN3X3ZGOGJMbDdnNTM0YV9adDRxY1hoYnRMNVhGb25tUUYzeVlOSDVZcWtsUVpiUW5teEdDV1gwVnh2dUoxQmdDc00wQTdUamFqS2FibXp0bXhSbERLOGlacGVCaWFoSGlpdXc?oc=5",
+        "date": "Sun, 13 Dec 2026 08:43:24 GMT",
+        "summary": "OpenAI Accelerates IPO Plans After Anthropic's Market Debut Seoul Economic Daily",
+        "score": 5,
         "weight": 1
       },
       {
@@ -14359,18 +13767,6 @@
         "summary": "SB Energy heads for IPO after Nvidia backs $105 billion OpenAI data-centre project TradingView",
         "score": 5,
         "weight": 1
-      },
-      {
-        "id": "evidence:de6365a56f8baa3e99e549df14c4450fd4f8072927dd7c684c1a38590dbf6aaa",
-        "label": "Better IPO Stock: Anthropic vs. OpenAI - finance.yahoo.com",
-        "kind": "evidence",
-        "category": "IPO / public markets",
-        "source": "finance.yahoo.com",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOd2RSdXpkX09qekJtRm9BRHdCNzFRWWZObVh6Ynlfb1JUU2o2YktEVDdtN0w3YllKT295Nk9BT2tvanBSWXV5eUlyRTdrWDd6NjRpUmkxLWlBaFQtd0w2YVg5ZU85MG5ya18zVTRjNnNnZnFnU0hYdzdVVGdCckxIeHktNGZ0RG9hWFJhQ2JSZU9TdklpRDNGUmV3?oc=5",
-        "date": "Fri, 24 Jul 2026 07:00:00 GMT",
-        "summary": "Better IPO Stock: Anthropic vs. OpenAI finance.yahoo.com",
-        "score": 5,
-        "weight": 1
       }
     ],
     "edges": [
@@ -18612,6 +18008,20 @@
       {
         "source": "Nvidia",
         "target": "evidence:b51bb2cfaf218284903bded9ab0c27b690904ffe4a8d18b0e57bef59b94882e8",
+        "type": "EVIDENCE",
+        "weight": 1,
+        "mentions": 1
+      },
+      {
+        "source": "Anthropic",
+        "target": "evidence:bf5c152153bb0adafb86e308c42f3089c2c3a9db35eb09dca64dd35ed6fe8c41",
+        "type": "EVIDENCE",
+        "weight": 1,
+        "mentions": 1
+      },
+      {
+        "source": "OpenAI",
+        "target": "evidence:bf5c152153bb0adafb86e308c42f3089c2c3a9db35eb09dca64dd35ed6fe8c41",
         "type": "EVIDENCE",
         "weight": 1,
         "mentions": 1
@@ -24429,20 +23839,6 @@
       {
         "source": "OpenAI",
         "target": "evidence:704b5f7f314632942e2303111252c892c9be36b8bef6e3a209930bf664d108b7",
-        "type": "EVIDENCE",
-        "weight": 1,
-        "mentions": 1
-      },
-      {
-        "source": "Anthropic",
-        "target": "evidence:de6365a56f8baa3e99e549df14c4450fd4f8072927dd7c684c1a38590dbf6aaa",
-        "type": "EVIDENCE",
-        "weight": 1,
-        "mentions": 1
-      },
-      {
-        "source": "OpenAI",
-        "target": "evidence:de6365a56f8baa3e99e549df14c4450fd4f8072927dd7c684c1a38590dbf6aaa",
         "type": "EVIDENCE",
         "weight": 1,
         "mentions": 1
@@ -41131,6 +40527,21 @@
       "source": "TIKR.com"
     },
     {
+      "date": "Sun, 13 Dec 2026 19:05:00 GMT",
+      "event_type": "INVESTS_IN",
+      "source_entity": "Amazon",
+      "target_entity": null,
+      "amount": 10.0,
+      "currency": "USD",
+      "confidence": 0.86,
+      "mentions": 2,
+      "review_status": "provisional",
+      "evidence_text": "$10,000 Invested in Costco Stock 5 Years Ago Beat Amazon.",
+      "title": "$10,000 Invested in Costco Stock 5 Years Ago Beat Amazon. Here\u2019s the Better Buy for 2027. - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSXZPXzVGYUszMDJUTl9sNURaRXM5TXNhcXM3YmRpeWthMEdHbExsUG5JY1NIVUtKNlhib0lYTnRFaUpnSWlmTGloaUVEblMwVW9LTGlLNHl5MktKcUQyRDBqNGRydmlQUUpjNHM4R3Qwd2tUTGh3V24ybVZKeHBTbXlVLUt3YzVhRjNubDNFdHdZSUJpYzdmdVFNMU50Y3RZdEppRWZmZ1Q?oc=5",
+      "source": "Nasdaq"
+    },
+    {
       "date": "Sun, 20 Sep 2026 10:41:20 GMT",
       "event_type": "FREE_CASH_FLOW",
       "source_entity": "Alibaba",
@@ -43158,26 +42569,26 @@
   ],
   "collector_runs": [
     {
-      "id": 1083,
+      "id": 1087,
       "collector": "company-economic-news",
-      "started_at": "2026-12-13T02:00:08+00:00",
-      "completed_at": "2026-12-13T02:00:25+00:00",
+      "started_at": "2026-12-14T01:53:55+00:00",
+      "completed_at": "2026-12-14T01:54:14+00:00",
       "status": "ok",
       "items_seen": 36,
-      "items_new": 25,
+      "items_new": 29,
       "error": null,
       "repair_execution_id": null,
       "target_window_start": null,
       "target_window_end": null,
       "acquisition_start": null,
       "acquisition_end": null,
-      "collection_execution_id": "16bb3433-1e84-48c3-a248-b0c890a95d1e"
+      "collection_execution_id": "0ea5d0bb-15e3-4f73-b4fb-f75f4dcc8cf6"
     },
     {
-      "id": 1084,
+      "id": 1088,
       "collector": "external-competitive-pressure",
-      "started_at": "2026-12-13T02:00:25+00:00",
-      "completed_at": "2026-12-13T02:00:25+00:00",
+      "started_at": "2026-12-14T01:54:15+00:00",
+      "completed_at": "2026-12-14T01:54:15+00:00",
       "status": "ok",
       "items_seen": 40,
       "items_new": 0,
@@ -43187,7 +42598,7 @@
       "target_window_end": null,
       "acquisition_start": null,
       "acquisition_end": null,
-      "collection_execution_id": "16bb3433-1e84-48c3-a248-b0c890a95d1e"
+      "collection_execution_id": "0ea5d0bb-15e3-4f73-b4fb-f75f4dcc8cf6"
     },
     {
       "id": 56,
@@ -43206,26 +42617,26 @@
       "collection_execution_id": null
     },
     {
-      "id": 1082,
+      "id": 1086,
       "collector": "google-news-rss",
-      "started_at": "2026-12-13T02:00:03+00:00",
-      "completed_at": "2026-12-13T02:00:07+00:00",
+      "started_at": "2026-12-14T01:53:51+00:00",
+      "completed_at": "2026-12-14T01:53:55+00:00",
       "status": "ok",
       "items_seen": 62,
-      "items_new": 20,
+      "items_new": 12,
       "error": null,
       "repair_execution_id": null,
       "target_window_start": null,
       "target_window_end": null,
       "acquisition_start": null,
       "acquisition_end": null,
-      "collection_execution_id": "16bb3433-1e84-48c3-a248-b0c890a95d1e"
+      "collection_execution_id": "0ea5d0bb-15e3-4f73-b4fb-f75f4dcc8cf6"
     },
     {
-      "id": 1085,
+      "id": 1089,
       "collector": "sec-edgar",
-      "started_at": "2026-12-13T02:00:26+00:00",
-      "completed_at": "2026-12-13T02:00:27+00:00",
+      "started_at": "2026-12-14T01:54:16+00:00",
+      "completed_at": "2026-12-14T01:54:17+00:00",
       "status": "ok",
       "items_seen": 21,
       "items_new": 0,
@@ -43235,7 +42646,7 @@
       "target_window_end": null,
       "acquisition_start": null,
       "acquisition_end": null,
-      "collection_execution_id": "16bb3433-1e84-48c3-a248-b0c890a95d1e"
+      "collection_execution_id": "0ea5d0bb-15e3-4f73-b4fb-f75f4dcc8cf6"
     },
     {
       "id": 57,
@@ -43255,10 +42666,10 @@
     }
   ],
   "document_count": 1500,
-  "event_count": 1247,
-  "mention_count": 8867,
+  "event_count": 1248,
+  "mention_count": 8869,
   "review_counts": {
-    "provisional": 78,
+    "provisional": 79,
     "confirmed": 347,
     "flagged": 822,
     "flagged_retry_pending": 12
@@ -46022,8 +45433,8 @@
     "modeling_allowed": false
   },
   "acceptance_queue": {
-    "run_id": "5b40a5cf7c56d247d704a2ff0d5325bda90189e4da8756ffd4170bf412832a47",
-    "created_at": "2026-12-13T02:00:36+00:00",
+    "run_id": "d999b81154413fa0dcaf2c98c8f91240659a3f16ed21abf41c73ad4b9ba7c222",
+    "created_at": "2026-12-14T01:54:25+00:00",
     "item_count": 1,
     "pending_review": 0,
     "duplicate_fact": 1,
@@ -46093,6 +45504,6 @@
     "claimed_tier": "heuristic",
     "statement": "Historical benchmark evidence readiness passed; the revised reading has not been historically validated."
   },
-  "database_state_version": "v1-637165b49c9aa792",
-  "database_sha256": "637165b49c9aa7920a694b050d62c90c37978098e0302be4f8f05dcac80846b9"
+  "database_state_version": "v1-b61a1c64d09e83b3",
+  "database_sha256": "b61a1c64d09e83b3d77a242f6f6fa63aef23103c4d6b647033ee0364063de51f"
 }
