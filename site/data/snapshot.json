@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-14T01:55:44.845828+00:00",
+  "generated_at": "2026-12-15T07:41:19.542604+00:00",
   "thesis": "What if the AI boom isn\u2019t a bubble\u2014but the construction of a financial system that could make the next collapse everyone\u2019s problem?",
   "thesis_explanation": "ASRO is an open-source experiment built to test a hypothesis: that unprecedented AI spending, circular investment, debt, guarantees, infrastructure commitments and increasingly concentrated valuations could create a deeply interconnected financial system\u2014and that, as these companies enter public markets and major indexes, some of that risk could gradually migrate into funds, pensions and ordinary retirement savings. ASRO does not assume this collapse will happen. It continuously collects evidence to determine whether the conditions that could produce it are actually forming\u2014or whether the hypothesis is wrong.",
   "signal": {
-    "score": 76.8,
+    "score": 75.5,
     "label": "FRAGILE",
     "direction": "unknown",
     "known_dimensions": 5,
@@ -15,14 +15,14 @@
     "benchmark_calibration_label": "HISTORICALLY CALIBRATED",
     "calibration_label": "NOT YET CALIBRATED",
     "basis": "reviewed_evidence_heuristic",
-    "reading_as_of": "2026-12-14T01:54:43.615643+00:00",
+    "reading_as_of": "2026-12-15T07:40:01.193155+00:00",
     "support_totals": {
-      "risk": 13.3184,
+      "risk": 12.2004,
       "safety": 2.2800000000000002
     }
   },
   "dimensions": {
-    "capital": 81.6,
+    "capital": 79.9,
     "monetization": 41.1,
     "circularity": 71.3,
     "fragility": null,
@@ -33,7 +33,7 @@
     "counter_evidence": 40.3
   },
   "dimension_evidence": {
-    "capital": 8,
+    "capital": 7,
     "monetization": 1,
     "external_pressure": 3,
     "counter_evidence": 1,
@@ -51,7 +51,7 @@
   "dimension_direction": {
     "capital": {
       "direction": "higher_pressure",
-      "evidence_count": 8
+      "evidence_count": 7
     },
     "monetization": {
       "direction": "lower_pressure",
@@ -76,22 +76,6 @@
   },
   "dimension_evidence_items": {
     "capital": [
-      {
-        "variable": "AI capital commitments",
-        "entity": "ByteDance",
-        "value": 1.0,
-        "unit": "signal",
-        "role": "directional signal",
-        "effect": "raises the warning",
-        "confidence": 0.86,
-        "support": 1.118,
-        "date": "Tue, 15 Sep 2026 04:55:00 GMT",
-        "event_type": "INVESTS_IN",
-        "title": "ByteDance Completes Integration of Doubao, Feishu, and Volcano Engine; Liang Rubo Says Company Will Increase Investment in China's Enterprise Market - finance.biggo.com",
-        "source": "finance.biggo.com",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBoQ3hhbm5ZYkdwSmlNdURJbUlFWHJUWHhqcUNkdlE1TktIWG0tLUF4dmRWQUNlcVJjVUdnLVVLamQ3eTBTX2RCV1F6RWNVOWJrR0RpZVAyWEUwWEZ0WmZjR2NhdjQ2VlM5YmVlbU1QN2tSWl80ekE?oc=5",
-        "evidence": "ByteDance Completes Integration of Doubao, Feishu, and Volcano Engine; Liang Rubo Says Company Will Increase Investment in China's Enterprise Market - finance.biggo.com ByteDance Completes Integration of Doubao, Feishu, and Volcano Engine; Liang Rubo Says Company Will Increase Investment in China's Enterprise Market finance.biggo.com Google News"
-      },
       {
         "variable": "AI capital commitments",
         "entity": "SoftBank",
@@ -508,6 +492,20 @@
     }
   ],
   "history": [
+    {
+      "captured_at": "2026-12-15T07:40:01.193155+00:00",
+      "score": 75.5,
+      "label": "FRAGILE",
+      "dimensions": "{\"capital\": 79.9, \"monetization\": 41.1, \"circularity\": 71.3, \"fragility\": null, \"stress\": 55.2, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 40.3}",
+      "indicator_version": "reviewed-evidence-v3"
+    },
+    {
+      "captured_at": "2026-12-15T07:39:39+00:00",
+      "score": 75.5,
+      "label": "FRAGILE",
+      "dimensions": "{\"capital\": 79.9, \"monetization\": 41.1, \"circularity\": 71.3, \"fragility\": null, \"stress\": 55.2, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 40.3}",
+      "indicator_version": "reviewed-evidence-v3"
+    },
     {
       "captured_at": "2026-12-14T01:54:43.615643+00:00",
       "score": 76.8,
@@ -3048,23 +3046,23 @@
       "label": "FORMING",
       "dimensions": "{\"monetization\": 100.0, \"external_pressure\": 43.75428571428572, \"cannibalization\": 0.82, \"stress\": 77.52, \"counter_evidence\": 100.0, \"fragility\": 22.61212121594788, \"transmission\": 1.2000000992884452e-08, \"circularity\": 1.232000101936137e-08, \"capital\": 46.85454041759518}",
       "indicator_version": "legacy-v1"
-    },
-    {
-      "captured_at": "2026-08-21T19:18:14.032194+00:00",
-      "score": 36.4,
-      "label": "FORMING",
-      "dimensions": "{\"capital\": 46.85454041759518, \"circularity\": 1.232000101936137e-08, \"transmission\": 1.2000000992884452e-08, \"monetization\": 100.0, \"external_pressure\": 43.75428571428572, \"stress\": 77.52, \"counter_evidence\": 100.0, \"cannibalization\": 0.82, \"fragility\": 22.61212121594788}",
-      "indicator_version": "legacy-v1"
-    },
-    {
-      "captured_at": "2026-08-21T18:56:05.051522+00:00",
-      "score": 36.4,
-      "label": "FORMING",
-      "dimensions": "{\"cannibalization\": 0.82, \"external_pressure\": 43.75428571428572, \"monetization\": 100.0, \"stress\": 77.52, \"counter_evidence\": 100.0, \"transmission\": 1.2000000992884452e-08, \"circularity\": 1.232000101936137e-08, \"capital\": 46.85454041759518, \"fragility\": 22.61212121594788}",
-      "indicator_version": "legacy-v1"
     }
   ],
   "comparable_history": [
+    {
+      "captured_at": "2026-12-15T07:40:01.193155+00:00",
+      "score": 75.5,
+      "label": "FRAGILE",
+      "dimensions": "{\"capital\": 79.9, \"monetization\": 41.1, \"circularity\": 71.3, \"fragility\": null, \"stress\": 55.2, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 40.3}",
+      "indicator_version": "reviewed-evidence-v3"
+    },
+    {
+      "captured_at": "2026-12-15T07:39:39+00:00",
+      "score": 75.5,
+      "label": "FRAGILE",
+      "dimensions": "{\"capital\": 79.9, \"monetization\": 41.1, \"circularity\": 71.3, \"fragility\": null, \"stress\": 55.2, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 40.3}",
+      "indicator_version": "reviewed-evidence-v3"
+    },
     {
       "captured_at": "2026-12-14T01:54:43.615643+00:00",
       "score": 76.8,
@@ -3229,9 +3227,9 @@
   "news_alerts": {
     "rule_version": "news-alerts-v1",
     "window_days": 90,
-    "as_of": "2026-12-14T01:55:44.846987+00:00",
+    "as_of": "2026-12-15T07:41:19.544022+00:00",
     "counts": {
-      "pressure": 31,
+      "pressure": 30,
       "public_exposure": 1,
       "context": 6
     },
@@ -3975,26 +3973,6 @@
         "underlying_fact_ids": [
           "5d0efd46e5ba125f4ee0a7e3c67b2d11408fd0cac1ccb0d8e48293ab9fe0c9cb"
         ]
-      },
-      {
-        "fact_id": "02ec2864afba034c32190d7eee108978948a27f1c16a4b3170d0056bc4287ebe",
-        "event_id": "9a1711267b95bbd84f7aa0bcf00030db04f1f1cfac906e5e23a618c8ef3d16d0",
-        "kind": "pressure",
-        "causal_role": "BOOM",
-        "rationale": "An investment increases capital exposed to the business succeeding.",
-        "rule_version": "news-alerts-v1",
-        "event_type": "INVESTS_IN",
-        "title": "ByteDance Completes Integration of Doubao, Feishu, and Volcano Engine; Liang Rubo Says Company Will Increase Investment in China's Enterprise Market - finance.biggo.com",
-        "evidence": "ByteDance Completes Integration of Doubao, Feishu, and Volcano Engine; Liang Rubo Says Company Will Increase Investment in China's Enterprise Market - finance.biggo.com ByteDance Completes Integration of Doubao, Feishu, and Volcano Engine; Liang Rubo Says Company Will Increase Investment in China's Enterprise Market finance.biggo.com Google News",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBoQ3hhbm5ZYkdwSmlNdURJbUlFWHJUWHhqcUNkdlE1TktIWG0tLUF4dmRWQUNlcVJjVUdnLVVLamQ3eTBTX2RCV1F6RWNVOWJrR0RpZVAyWEUwWEZ0WmZjR2NhdjQ2VlM5YmVlbU1QN2tSWl80ekE?oc=5",
-        "date": "2026-09-15T04:55:00+00:00",
-        "reviewed_at": "2026-09-15T15:00:06.140350+00:00",
-        "sources": [
-          "https://news.google.com/rss/articles/CBMidkFVX3lxTFBoQ3hhbm5ZYkdwSmlNdURJbUlFWHJUWHhqcUNkdlE1TktIWG0tLUF4dmRWQUNlcVJjVUdnLVVLamQ3eTBTX2RCV1F6RWNVOWJrR0RpZVAyWEUwWEZ0WmZjR2NhdjQ2VlM5YmVlbU1QN2tSWl80ekE?oc=5"
-        ],
-        "underlying_fact_ids": [
-          "02ec2864afba034c32190d7eee108978948a27f1c16a4b3170d0056bc4287ebe"
-        ]
       }
     ]
   },
@@ -4016,7 +3994,7 @@
         "id": "OpenAI",
         "label": "OpenAI",
         "kind": "company",
-        "weight": 52
+        "weight": 53
       },
       {
         "id": "Anthropic",
@@ -4028,7 +4006,7 @@
         "id": "Nvidia",
         "label": "Nvidia",
         "kind": "company",
-        "weight": 33
+        "weight": 34
       },
       {
         "id": "Oracle",
@@ -4079,6 +4057,12 @@
         "weight": 10
       },
       {
+        "id": "ByteDance",
+        "label": "ByteDance",
+        "kind": "company",
+        "weight": 8
+      },
+      {
         "id": "DeepSeek",
         "label": "DeepSeek",
         "kind": "company",
@@ -4095,12 +4079,6 @@
         "label": "SoftBank",
         "kind": "company",
         "weight": 7
-      },
-      {
-        "id": "ByteDance",
-        "label": "ByteDance",
-        "kind": "company",
-        "weight": 6
       },
       {
         "id": "X (Twitter)",
@@ -4274,6 +4252,30 @@
         "date": "2022-10-27",
         "summary": "Twitter reported that the merger was completed on October 27, 2022 and Twitter became a wholly owned subsidiary of X Holdings. The transaction valued Twitter at approximately $44 billion.",
         "score": 20,
+        "weight": 1
+      },
+      {
+        "id": "evidence:38e13fc8964d1af8f0c87f7ef719fe6533b0408f4ab732c1cd53d1ce25e5f1bd",
+        "label": "CoreWeave SEC filing: 8-K (2026-12-14)",
+        "kind": "evidence",
+        "category": "Credit / infrastructure",
+        "source": "SEC EDGAR",
+        "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000496/crwv-20261211.htm",
+        "date": "2026-12-14",
+        "summary": "SEC filing 8-K for CoreWeave. Review for debt, guarantees, capital expenditure, customer concentration, refinancing, AI infrastructure commitments, or IPO information.",
+        "score": 13,
+        "weight": 1
+      },
+      {
+        "id": "evidence:2531133b067c1e943825a867c39e3dfda4127c4f173377f99ff5dddc719a12a6",
+        "label": "Oracle SEC filing: 8-K (2026-12-14)",
+        "kind": "evidence",
+        "category": "Credit / infrastructure",
+        "source": "SEC EDGAR",
+        "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-20261214.htm",
+        "date": "2026-12-14",
+        "summary": "SEC filing 8-K for Oracle. Review for debt, guarantees, capital expenditure, customer concentration, refinancing, AI infrastructure commitments, or IPO information.",
+        "score": 13,
         "weight": 1
       },
       {
@@ -6965,6 +6967,18 @@
         "weight": 1
       },
       {
+        "id": "evidence:430a6189bf201fe75b8d4018c1db6abea8cb58f5a8d08bd721d5007a218f87c2",
+        "label": "Arete Research Downgrades Baidu(BIDU.US) to Sell Rating, Cuts Target Price to $58 - Moomoo",
+        "kind": "evidence",
+        "category": "General AI capital",
+        "source": "Moomoo",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNOWdSLW9DQ1JqOVFMYzdyMElzUGRJR0NFMjJfdmNXUFdrRS1aV3Y0WGF3YU9FWnAxQ1ZMTUJmTDR6ekpyOTZVMDlncFdWNnI4ZkFSSkNIRzcwVktaTmFTN0ItTzFiMGkzQU9MRENzVkFtTXlVeXdWbm42bThVaFNXM2NWNk1CZ0dJYVVsbUpuQzlqeHpRazFpWUdoNWVJWFdvcUwzQlgwRjFGNGIwUlE?oc=5",
+        "date": "Tue, 15 Dec 2026 00:23:07 GMT",
+        "summary": "Arete Research Downgrades Baidu(BIDU.US) to Sell Rating, Cuts Target Price to $58 Moomoo",
+        "score": 10,
+        "weight": 1
+      },
+      {
         "id": "evidence:308e3d9f324e6cf75e1266a26ec57e0e2cfeb6e8c16293ffecfd8dddf0732e0b",
         "label": "Baidu Q3 2026 Preview: Growing Disintermediation Risk (Downgrade To SELL) (NASDAQ:BIDU) - Seeking Alpha",
         "kind": "evidence",
@@ -7370,6 +7384,42 @@
         "date": "Wed, 07 Jan 2026 08:00:00 GMT",
         "summary": "Google's 'Cannibalization' Risk Vs Microsoft's Azure Growth: Expert Explains How AI Answers Could Slash GOOG's Ad Revenue Yahoo Finance",
         "score": 7,
+        "weight": 1
+      },
+      {
+        "id": "evidence:10eb6fdc0b3912f51f4e7dfb2ae4538240836827ae157095708cf7af5b557d5e",
+        "label": "OpenAI Could Be the Biggest IPO of 2027. Here's What the Anthropic and SpaceX IPOs Taught Me. - AOL.com",
+        "kind": "evidence",
+        "category": "IPO / public markets",
+        "source": "AOL.com",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9RdDc0Vnl3YkNuanpzall1X2FRMXhDU1hUM0FUVnFMUWEta29XZEl3Z0RjQ2dCWGxvZWlyQlZJX04zeFl0REpWeGRMUFJkcng4THAzbHkyZDBxTXNlWXNfWUQ1cG84Mk1TdXFtdFFkQm1kaW1ldGVvcC1Rc1dGZw?oc=5",
+        "date": "Sat, 12 Dec 2026 13:31:02 GMT",
+        "summary": "OpenAI Could Be the Biggest IPO of 2027. Here's What the Anthropic and SpaceX IPOs Taught Me. AOL.com",
+        "score": 6,
+        "weight": 1
+      },
+      {
+        "id": "evidence:9fd4655a67a7d177ff32bbc02116f9d982742069e3719e5f817bbea3b1c2e5fb",
+        "label": "Anthropic\u2019s Blockbuster IPO Accelerates OpenAI\u2019s Listing Push, as Sluggish Revenue and SoftBank\u2019s Debt Add Urgency - economy.ac",
+        "kind": "evidence",
+        "category": "Credit / infrastructure",
+        "source": "economy.ac",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5Vb3M4NHZWV1BndENDVDdHU191c1JoUEJGREVyeE9zcF9aVVU2blo2cnRIbWdhMVJlNGktWWtOaUdOeHJnNTN6Ml8zeDJqSV9pQjk2UmprRQ?oc=5",
+        "date": "Mon, 14 Dec 2026 09:14:02 GMT",
+        "summary": "Anthropic\u2019s Blockbuster IPO Accelerates OpenAI\u2019s Listing Push, as Sluggish Revenue and SoftBank\u2019s Debt Add Urgency economy.ac",
+        "score": 6,
+        "weight": 1
+      },
+      {
+        "id": "evidence:29e7ad152ec7cc90958106c5581a23ed61a210a555e881c6c1541b32a85e44f4",
+        "label": "Dow Jones Futures Rise, Anthropic Falls On OpenAI, IPO Lockup Expiry. Oracle, Micron Earnings Ahead. - Investor's Business Daily",
+        "kind": "evidence",
+        "category": "IPO / public markets",
+        "source": "Investor's Business Daily",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcUFMVVZWRWMzc2FHdk96NDV3cFFETUVrM0tQbGlucVdYbFdVWjNlTktXak1ib3Z5S3dFbUt6UnNydTQtd2ZzWF9mZ2V4RHJLalhjNDBYMGZpQVFtUjB0cXlLdEFUbUJ3eGw4X1ZoVHJBRGkwNHl0Zk5wOWxpX25aUS1yTVc3OFhZQ0lQQmVsMDlXUjVSVXFENE04VG1kb3FUT0NaaU5SVk5wMmlTS2NuZ29zYzU?oc=5",
+        "date": "Mon, 14 Dec 2026 13:07:00 GMT",
+        "summary": "Dow Jones Futures Rise, Anthropic Falls On OpenAI, IPO Lockup Expiry. Oracle, Micron Earnings Ahead. Investor's Business Daily",
+        "score": 6,
         "weight": 1
       },
       {
@@ -8510,6 +8560,54 @@
         "date": "Wed, 05 Nov 2025 08:00:00 GMT",
         "summary": "Nvidia Deals: Round Tripping Or Vendor Financing? - RIA Real Investment Advice",
         "score": 6,
+        "weight": 1
+      },
+      {
+        "id": "evidence:c3b070cd9921e3ed0ffd45a31eeb12ee83f29326bcaea072e5316bde83265d1a",
+        "label": "Anthropic vs SpaceX: Which IPO Is the One to Own in 2027 and Beyond - Nasdaq",
+        "kind": "evidence",
+        "category": "IPO / public markets",
+        "source": "Nasdaq",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYmxWWHZQRVRHZE5vaVBFNDBmZWpRU2JEMGQ1bEFJWHJrN2dpXzZfd294bEQ1ZDlXWGFQeDlFZzY2QjdqZEFGNGJLMlRaRGQzQllVdk9UdGFNVjNvNXNKaUlhUjVpMzNrYnQ2dDFRbS1NUW45aHR1M09fM2FMTkxqNG9mT2dDWnZVUnJJRDBn?oc=5",
+        "date": "Tue, 15 Dec 2026 01:20:00 GMT",
+        "summary": "Anthropic vs SpaceX: Which IPO Is the One to Own in 2027 and Beyond Nasdaq",
+        "score": 5,
+        "weight": 1
+      },
+      {
+        "id": "evidence:cc2d0c4d439fad4c7445d925ca97b78a658c76c5e6f1cd5c718bfded14673e12",
+        "label": "OpenAI's Plans, DeepSeek's Valuation, and Nscale's Challenges: Key Takeaways on the IPO Ahead of December 13 - Oninvest",
+        "kind": "evidence",
+        "category": "IPO / public markets",
+        "source": "Oninvest",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNU01OcjBDeUZCSzFBcm9WX0xGaGNHUkwyZ045T3J0U2h1VncySG8xOU16eUNsenNXZE5HbUhpT200bUxOeWJCNEdJWWhWUHhUdDVDbEkxb2Q1THNJN3hua3lCc2dXenBRZV9yejdrOHkwMHZEZzQzOGdFUkdRQ1pVT1FocGFWRklCZmp0NnpCWXdQMFp2UlVLVWpVWWxxTVRXN1k5d1I4d3ZvR05MeWUyNWcxYXExX3p3QkxhblhfNlJ3NjREWHdtLWNtN1NOX3hMdERr?oc=5",
+        "date": "Sun, 13 Dec 2026 17:01:00 GMT",
+        "summary": "OpenAI's Plans, DeepSeek's Valuation, and Nscale's Challenges: Key Takeaways on the IPO Ahead of December 13 Oninvest",
+        "score": 5,
+        "weight": 1
+      },
+      {
+        "id": "evidence:4d2f917c9f150b38382f5047635f0c461a035953a75ae33a93a7e23ec6274329",
+        "label": "OpenAI Eyes Early 2027 IPO as Leaked Financials Reveal Revenue Shortfalls After Anthropic\u2019s Successful Market Debut - Tekedia",
+        "kind": "evidence",
+        "category": "IPO / public markets",
+        "source": "Tekedia",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORDFDS1BTWG1SWWVPaFpOY0xmQWdWelNpdXNaWTRMVmoxWjM1aGNudDdaSnlSeUdtOF8xQ2lnd24tRFZDbHF2SGUteVRNVkZ2WTd2WE5rSzItMklwalJVMWFvMGp3R1JncDFWQUY3RlZ0am9PRGpoTGhuZUxlZjVrcGZ2R0ZSai1MTFh3Wk9JVXNQMTd2Q19fU0hxY2sxQkZFdVVIX1R4MF80b0pHZ2xLRmZxU2tXS21Lb0JiQXJTSUhySVRGNkpzR3dMQTExSDFybGszaWtB?oc=5",
+        "date": "Mon, 14 Dec 2026 19:12:50 GMT",
+        "summary": "OpenAI Eyes Early 2027 IPO as Leaked Financials Reveal Revenue Shortfalls After Anthropic\u2019s Successful Market Debut Tekedia",
+        "score": 5,
+        "weight": 1
+      },
+      {
+        "id": "evidence:1cb208be9b0567f47fd4200f3222c0ec0733963670cc111b223d723ac5055227",
+        "label": "\"Will the money run out?\" Investors have lost interest in OpenAI shares following Anthropic's IPO - Oninvest",
+        "kind": "evidence",
+        "category": "IPO / public markets",
+        "source": "Oninvest",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPVnRZYTFJaWZMdURxNGYxY1JQQVhicm1JcDBTeUY3b09mT2NEQTRuNldwTGFHdkRrV20yUzNtWmxhMGNGQ0VFdmhDM0pZczM2TUJpRjJWTXp5cW1uNENWc0Z3SlBLZXVJc0R3U0xuZ3daNGEycUx1MEJ1VXRELTlUWHkzSXM4NDlIWVpSOXdhYVEzdlIyQkZ6c3gzeUJUSk9XdVAtUUtkQnViQ0tJQkhRRFlSWC1JZlZtdmFnVjAwVjJCaVpN?oc=5",
+        "date": "Mon, 14 Dec 2026 11:58:41 GMT",
+        "summary": "\"Will the money run out?\" Investors have lost interest in OpenAI shares following Anthropic's IPO Oninvest",
+        "score": 5,
         "weight": 1
       },
       {
@@ -13647,129 +13745,16 @@
         "summary": "SpaceX vs. Anthropic: Which Is the Better IPO to Own? Yahoo Finance",
         "score": 5,
         "weight": 1
-      },
-      {
-        "id": "evidence:195129e800323eebe2e92f6326d0fd992c292738d25fc18cea360bdae194d36a",
-        "label": "Tencent-Backed Enflame IPO Draws 6,109 Times Online Demand - US News Money",
-        "kind": "evidence",
-        "category": "IPO / public markets",
-        "source": "US News Money",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPV3BiRTZDVnJubzJpWjBwellkOGxJVmZqOWpKMDhaRDI1MzNtNXZrSURMaVZ3TE5yY0RhWExWN3JURUVzZlRUME5kRVBLMnZEWUpfRTZuODRxNUcxdWhaTnVfV1Y1SnpPSjJRV3I2WFdEam51U3BFWXdrQWNTTm9NTWtFZ3llOHdZaFN0b0hFVmx1eUozOFNGdHFZSHFnWVU1OHBYbTBjNUluUWY4ajBhN2NQR013cmdCWUE?oc=5",
-        "date": "Wed, 02 Sep 2026 13:14:00 GMT",
-        "summary": "Tencent-Backed Enflame IPO Draws 6,109 Times Online Demand US News Money",
-        "score": 5,
-        "weight": 1
-      },
-      {
-        "id": "evidence:4594921d20b8cf40aef590e583b13fd26749281c72b2231266151635b119434b",
-        "label": "Crypto-enabled Pre-IPO Trading: Anthropic and OpenAI Perps Trade 42-106% Higher - CoinGecko",
-        "kind": "evidence",
-        "category": "IPO / public markets",
-        "source": "CoinGecko",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZEc0dTAyY09lLW5QZmJMajdUcEZtdHAtM2dROENWMjI4bGVKV08zckJVZDNmNWdqVTl2M2VXbHVuakN1MVd3WE9fblhaZmVWb29oSG9rdTVyTnJodVhNa2JzMWd4VzVTbTJUVDVkQjV0NjYzX3VHVVJuUW5QN29UQUVhNA?oc=5",
-        "date": "Wed, 02 Sep 2026 03:52:56 GMT",
-        "summary": "Crypto-enabled Pre-IPO Trading: Anthropic and OpenAI Perps Trade 42-106% Higher CoinGecko",
-        "score": 5,
-        "weight": 1
-      },
-      {
-        "id": "evidence:2718664db0e2d5705c283533e7d31b459d94344ee3c5f36942523ee1fa7b50bc",
-        "label": "SoftBank's SB Energy Files for IPO While Admitting It Needs OpenAI to Pay Up - Startup Fortune",
-        "kind": "evidence",
-        "category": "IPO / public markets",
-        "source": "Startup Fortune",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdUtkclBKbC1ZNDQ1Y24zamdDaUFaTXNPN2VTQzN3YWQ3VzNGcjFpZ09ZS2x1XzQxUEpKS3BFSFdxbUN2MmtCU184anhkYU54S09OWmJWZlV0QXhOdmtkNkljVk8wa1pyVlBoeFR5Q1FvRmF1U1hTWEN6cUJHZi11blIycEZsMFVGMnBGLUZ6cXhBdG9zcHJ5ZHU1R1dmYWJhYXA4XzV3?oc=5",
-        "date": "Tue, 01 Sep 2026 22:07:54 GMT",
-        "summary": "SoftBank's SB Energy Files for IPO While Admitting It Needs OpenAI to Pay Up Startup Fortune",
-        "score": 5,
-        "weight": 1
-      },
-      {
-        "id": "evidence:82b9f2b49a7cd7e51c0978c44d3f7c11b7772fcf32eb14d904a41e5c806fac26",
-        "label": "OpenAI, Anthropic aim to balance safety, progress as IPOs near - Axios",
-        "kind": "evidence",
-        "category": "IPO / public markets",
-        "source": "Axios",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBDNlVKbGNneGU1NFZNTVdvVXJPTk9tUERCMUd4SEVTMDRfdnBqOWZuLWx4NHhHQVZLT0hKTk1EV3pxTUFuUlJnZUc5QnRLOF9wRFZNSFR1UFVUVUxxSldXWEZabWtfSnQ4ZUdsaWVIVE14VU0?oc=5",
-        "date": "Wed, 02 Sep 2026 09:12:39 GMT",
-        "summary": "OpenAI, Anthropic aim to balance safety, progress as IPOs near Axios",
-        "score": 5,
-        "weight": 1
-      },
-      {
-        "id": "evidence:ccadbaa121e5b6a577cd53a0a93ed05af86b9542eb357b860ba622dbcee9cbd7",
-        "label": "SB Energy IPO filing: Nvidia invests $3B, OpenAI gets warrants - Yahoo Finance",
-        "kind": "evidence",
-        "category": "IPO / public markets",
-        "source": "Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMV82QTVqaUlTdEFvNUxCbnlZTkFEZ3JzNlJRQXlId1JUMmxSbjhOblJ2X2VwcWg1WC1YeWl3ekRSd2lrXzdjbG1RNWs4MEdpWFB4cDB6RlJ4TzZYdjFzVlVrOGktSWRVb1hlOGowZThBdmNQQWJOTldMTUtuTXJ4SERFai1QV0xGd2I4TmNqeDZfVUxjTExn?oc=5",
-        "date": "Tue, 01 Sep 2026 13:06:14 GMT",
-        "summary": "SB Energy IPO filing: Nvidia invests $3B, OpenAI gets warrants Yahoo Finance",
-        "score": 5,
-        "weight": 1
-      },
-      {
-        "id": "evidence:2ebfe4eafbb9920e08f19b058dde7e4323c0cae4816f3262b68b9ad59ad0d183",
-        "label": "OpenAI, Anthropic artificial intelligence IPO boom set to transform San Francisco, starting with soaring real estate prices - abc7news.com",
-        "kind": "evidence",
-        "category": "IPO / public markets",
-        "source": "abc7news.com",
-        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQb2pEWGQwOHBZc2J4MWZwenF3TVA1TWI3RjRTVXBjUkZFQ05LVXFuNUoyc0dRM3JwMlpoc1p1N0tQTTlnOEh2elhNdldtcmhWelR4amV4OGdKbW0wTnQ4NXEyTlJzSTZkRHNHU052aTZFUUhCVzlXclRiNDE1MVl0Ti1GWDRweHNfMTR2UXJ5bzhSN2ZLSjdjTzVEZGFzWGlVSVNKOFlPdDFGNnJPWkZOd2ZBemlld01uSTk4YVNucG1PQ2FKQW9ER2gtdTlOSEdEMndMaEl5cXZ6QWRzLXNWMHNoY9IB6AFBVV95cUxONTl1Z2Z6Sl9VcDVTVDF4NS1UZHFvV0IwYnJKQ2tsQVhLOXoxUmNhOHZKbnRKMFVoTE1FdnplekQ0RWhBWlRWTk9jZTRjZGJhLXVTR1BfWkRXS2VGalRuSGdWcHZSYVJ5VU9BZk5nU2tSb0tGZXdyQjVmVHJ3d0w3UXFKMG50QzZabV8tRTB6bWx1OFR1QmNScVRLakM2emMzaHZncTVnTkkyMUFiSVFmdmhLNFBXVS00R1J4M1Z4T0JDR0RLaVJuNU9hUzREVjVfNFlza1J2UVpiYTByTm5Md1FOWE5LTl80?oc=5",
-        "date": "Thu, 18 Jun 2026 07:00:00 GMT",
-        "summary": "OpenAI, Anthropic artificial intelligence IPO boom set to transform San Francisco, starting with soaring real estate prices abc7news.com",
-        "score": 5,
-        "weight": 1
-      },
-      {
-        "id": "evidence:746c0538a1429a597eea662f7343ffdd21659971b4573e3082c2f2904fd094f7",
-        "label": "AI IPO pipeline: Will OpenAI and Anthropic lead the next wave? - foxbusiness.com",
-        "kind": "evidence",
-        "category": "IPO / public markets",
-        "source": "foxbusiness.com",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9aQmstczdyTmhsd0xqSnlxT2dUbEdBaXE2NXNRS0dHYTdQZWRPSlBaYno4SWs4YVZibWE3c3NlSWd5Nkk4eFl0amhlUjdMYmNfcVRiZ1Y0aVA3V0k?oc=5",
-        "date": "Mon, 31 Aug 2026 22:21:07 GMT",
-        "summary": "AI IPO pipeline: Will OpenAI and Anthropic lead the next wave? foxbusiness.com",
-        "score": 5,
-        "weight": 1
-      },
-      {
-        "id": "evidence:f5c0baf3878324543d63f016c1a2d4fc379ac12bd2960ae0c4e36c7382283680",
-        "label": "OpenAI Vs Anthropic IPO: How They Compare And What We Know | September 2026 - Forbes",
-        "kind": "evidence",
-        "category": "IPO / public markets",
-        "source": "Forbes",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUUt4VEJ2TW1WeWZaUlNIYWR4OE1xVUhQY0NDeVppOWNwVGF0TEpQdGUtT3JGT1hrMFJlcWJ6ck5TbllTdERMb2ZQamstcnZFVkFjTkxkbGQwZmM5Zmg1bnNaMlRZeWI2aEhraVFhX3MzRkRWdXQ5MHNJd3EtTlc0SU5IYk5DSTJGSU9tdWJ3?oc=5",
-        "date": "Thu, 09 Jul 2026 07:00:00 GMT",
-        "summary": "OpenAI Vs Anthropic IPO: How They Compare And What We Know | September 2026 Forbes",
-        "score": 5,
-        "weight": 1
-      },
-      {
-        "id": "evidence:3798ff105a0ff3891629a032a76049d755287281aff782e030b6a27e686e3a42",
-        "label": "Nvidia Puts $3B Into SB Energy, OpenAI Holds Nearly 4M Warrants In IPO - stocktwits.com",
-        "kind": "evidence",
-        "category": "IPO / public markets",
-        "source": "stocktwits.com",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNT191dk9aOWZEY1JoZk42ZDM4ZXNLb0J0MTc5bjk3YkdhS0xLUTRBREd6SG5TdTE2QkdhSExxRDRiTUNxcHV5UXdwMlVKTzFUYmtnaVFNVXNYaWlxYUxUcThPbkZoakJYOXJIdlNpc285N3FPVXJoOFRTT08wTWNUcThqWmlpdFk2SFhyUnBEekk2T3pGM0FyeTFTWGFScXRXdi04cWw0OGl3dnJkcEtHOW1zeUZjTUZCblRYbnNsaWRtTi1WRk5qLVZqRmd6cnNrYXc?oc=5",
-        "date": "Tue, 01 Sep 2026 12:27:00 GMT",
-        "summary": "Nvidia Puts $3B Into SB Energy, OpenAI Holds Nearly 4M Warrants In IPO stocktwits.com",
-        "score": 5,
-        "weight": 1
-      },
-      {
-        "id": "evidence:704b5f7f314632942e2303111252c892c9be36b8bef6e3a209930bf664d108b7",
-        "label": "SB Energy heads for IPO after Nvidia backs $105 billion OpenAI data-centre project - TradingView",
-        "kind": "evidence",
-        "category": "IPO / public markets",
-        "source": "TradingView",
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQQ1VWZkFWS0MzenBvTmw4VS1tMzBWaWVHd2pMdWx3eWc0WVN1YmthdzJROGNpRVdPdTJLdVJ1RXo0TGNtVlVSbmFPbHdGcmxPUDUzRk40cXZYcXZvcGdQUWVlSkIwcl8zUTdxa1BLTG9RbzNQZnJpeFl0Z2ktNWJWekJMS3R0NFJYRE9Vak4xQ3JVTzNhNXhNTERnVjRXLXQ1emliRXIxdDVWSWJla2xMU09Hb1YtUHFyNXVfMk9Ia0FsSjRHWDljNHdXYnpUMlppdVVpSA?oc=5",
-        "date": "Tue, 01 Sep 2026 21:04:24 GMT",
-        "summary": "SB Energy heads for IPO after Nvidia backs $105 billion OpenAI data-centre project TradingView",
-        "score": 5,
-        "weight": 1
       }
     ],
     "edges": [
+      {
+        "source": "ByteDance",
+        "target": "Nvidia",
+        "type": "PURCHASES_FROM",
+        "weight": 1,
+        "mentions": 1
+      },
       {
         "source": "OpenAI",
         "target": "Anthropic",
@@ -14319,6 +14304,20 @@
       {
         "source": "X (Twitter)",
         "target": "evidence:6a27a4cc2e6f4dea1a06476b1361bdf37345d2fbf54a866b0395f0fa80b167f7",
+        "type": "EVIDENCE",
+        "weight": 1,
+        "mentions": 1
+      },
+      {
+        "source": "CoreWeave",
+        "target": "evidence:38e13fc8964d1af8f0c87f7ef719fe6533b0408f4ab732c1cd53d1ce25e5f1bd",
+        "type": "EVIDENCE",
+        "weight": 1,
+        "mentions": 1
+      },
+      {
+        "source": "Oracle",
+        "target": "evidence:2531133b067c1e943825a867c39e3dfda4127c4f173377f99ff5dddc719a12a6",
         "type": "EVIDENCE",
         "weight": 1,
         "mentions": 1
@@ -15907,6 +15906,13 @@
       },
       {
         "source": "Baidu",
+        "target": "evidence:430a6189bf201fe75b8d4018c1db6abea8cb58f5a8d08bd721d5007a218f87c2",
+        "type": "EVIDENCE",
+        "weight": 1,
+        "mentions": 1
+      },
+      {
+        "source": "Baidu",
         "target": "evidence:308e3d9f324e6cf75e1266a26ec57e0e2cfeb6e8c16293ffecfd8dddf0732e0b",
         "type": "EVIDENCE",
         "weight": 1,
@@ -16272,6 +16278,69 @@
       {
         "source": "Microsoft",
         "target": "evidence:7e3204b9b49eb2feff33ce7cee1bd409b7e9308913b15e81b28aaf9a5cafa76a",
+        "type": "EVIDENCE",
+        "weight": 1,
+        "mentions": 1
+      },
+      {
+        "source": "Anthropic",
+        "target": "evidence:10eb6fdc0b3912f51f4e7dfb2ae4538240836827ae157095708cf7af5b557d5e",
+        "type": "EVIDENCE",
+        "weight": 1,
+        "mentions": 1
+      },
+      {
+        "source": "OpenAI",
+        "target": "evidence:10eb6fdc0b3912f51f4e7dfb2ae4538240836827ae157095708cf7af5b557d5e",
+        "type": "EVIDENCE",
+        "weight": 1,
+        "mentions": 1
+      },
+      {
+        "source": "SpaceX",
+        "target": "evidence:10eb6fdc0b3912f51f4e7dfb2ae4538240836827ae157095708cf7af5b557d5e",
+        "type": "EVIDENCE",
+        "weight": 1,
+        "mentions": 1
+      },
+      {
+        "source": "Anthropic",
+        "target": "evidence:9fd4655a67a7d177ff32bbc02116f9d982742069e3719e5f817bbea3b1c2e5fb",
+        "type": "EVIDENCE",
+        "weight": 1,
+        "mentions": 1
+      },
+      {
+        "source": "OpenAI",
+        "target": "evidence:9fd4655a67a7d177ff32bbc02116f9d982742069e3719e5f817bbea3b1c2e5fb",
+        "type": "EVIDENCE",
+        "weight": 1,
+        "mentions": 1
+      },
+      {
+        "source": "SoftBank",
+        "target": "evidence:9fd4655a67a7d177ff32bbc02116f9d982742069e3719e5f817bbea3b1c2e5fb",
+        "type": "EVIDENCE",
+        "weight": 1,
+        "mentions": 1
+      },
+      {
+        "source": "Anthropic",
+        "target": "evidence:29e7ad152ec7cc90958106c5581a23ed61a210a555e881c6c1541b32a85e44f4",
+        "type": "EVIDENCE",
+        "weight": 1,
+        "mentions": 1
+      },
+      {
+        "source": "OpenAI",
+        "target": "evidence:29e7ad152ec7cc90958106c5581a23ed61a210a555e881c6c1541b32a85e44f4",
+        "type": "EVIDENCE",
+        "weight": 1,
+        "mentions": 1
+      },
+      {
+        "source": "Oracle",
+        "target": "evidence:29e7ad152ec7cc90958106c5581a23ed61a210a555e881c6c1541b32a85e44f4",
         "type": "EVIDENCE",
         "weight": 1,
         "mentions": 1
@@ -18008,6 +18077,62 @@
       {
         "source": "Nvidia",
         "target": "evidence:b51bb2cfaf218284903bded9ab0c27b690904ffe4a8d18b0e57bef59b94882e8",
+        "type": "EVIDENCE",
+        "weight": 1,
+        "mentions": 1
+      },
+      {
+        "source": "Anthropic",
+        "target": "evidence:c3b070cd9921e3ed0ffd45a31eeb12ee83f29326bcaea072e5316bde83265d1a",
+        "type": "EVIDENCE",
+        "weight": 1,
+        "mentions": 1
+      },
+      {
+        "source": "SpaceX",
+        "target": "evidence:c3b070cd9921e3ed0ffd45a31eeb12ee83f29326bcaea072e5316bde83265d1a",
+        "type": "EVIDENCE",
+        "weight": 1,
+        "mentions": 1
+      },
+      {
+        "source": "DeepSeek",
+        "target": "evidence:cc2d0c4d439fad4c7445d925ca97b78a658c76c5e6f1cd5c718bfded14673e12",
+        "type": "EVIDENCE",
+        "weight": 1,
+        "mentions": 1
+      },
+      {
+        "source": "OpenAI",
+        "target": "evidence:cc2d0c4d439fad4c7445d925ca97b78a658c76c5e6f1cd5c718bfded14673e12",
+        "type": "EVIDENCE",
+        "weight": 1,
+        "mentions": 1
+      },
+      {
+        "source": "Anthropic",
+        "target": "evidence:4d2f917c9f150b38382f5047635f0c461a035953a75ae33a93a7e23ec6274329",
+        "type": "EVIDENCE",
+        "weight": 1,
+        "mentions": 1
+      },
+      {
+        "source": "OpenAI",
+        "target": "evidence:4d2f917c9f150b38382f5047635f0c461a035953a75ae33a93a7e23ec6274329",
+        "type": "EVIDENCE",
+        "weight": 1,
+        "mentions": 1
+      },
+      {
+        "source": "Anthropic",
+        "target": "evidence:1cb208be9b0567f47fd4200f3222c0ec0733963670cc111b223d723ac5055227",
+        "type": "EVIDENCE",
+        "weight": 1,
+        "mentions": 1
+      },
+      {
+        "source": "OpenAI",
+        "target": "evidence:1cb208be9b0567f47fd4200f3222c0ec0733963670cc111b223d723ac5055227",
         "type": "EVIDENCE",
         "weight": 1,
         "mentions": 1
@@ -23699,146 +23824,6 @@
       {
         "source": "SpaceX",
         "target": "evidence:fe64e565e167ef1db6a0149bcdaacc8e50d02523a14e066695e7eb383cdc53bf",
-        "type": "EVIDENCE",
-        "weight": 1,
-        "mentions": 1
-      },
-      {
-        "source": "Amazon",
-        "target": "evidence:195129e800323eebe2e92f6326d0fd992c292738d25fc18cea360bdae194d36a",
-        "type": "EVIDENCE",
-        "weight": 1,
-        "mentions": 1
-      },
-      {
-        "source": "Tencent",
-        "target": "evidence:195129e800323eebe2e92f6326d0fd992c292738d25fc18cea360bdae194d36a",
-        "type": "EVIDENCE",
-        "weight": 1,
-        "mentions": 1
-      },
-      {
-        "source": "Anthropic",
-        "target": "evidence:4594921d20b8cf40aef590e583b13fd26749281c72b2231266151635b119434b",
-        "type": "EVIDENCE",
-        "weight": 1,
-        "mentions": 1
-      },
-      {
-        "source": "OpenAI",
-        "target": "evidence:4594921d20b8cf40aef590e583b13fd26749281c72b2231266151635b119434b",
-        "type": "EVIDENCE",
-        "weight": 1,
-        "mentions": 1
-      },
-      {
-        "source": "OpenAI",
-        "target": "evidence:2718664db0e2d5705c283533e7d31b459d94344ee3c5f36942523ee1fa7b50bc",
-        "type": "EVIDENCE",
-        "weight": 1,
-        "mentions": 1
-      },
-      {
-        "source": "SoftBank",
-        "target": "evidence:2718664db0e2d5705c283533e7d31b459d94344ee3c5f36942523ee1fa7b50bc",
-        "type": "EVIDENCE",
-        "weight": 1,
-        "mentions": 1
-      },
-      {
-        "source": "Anthropic",
-        "target": "evidence:82b9f2b49a7cd7e51c0978c44d3f7c11b7772fcf32eb14d904a41e5c806fac26",
-        "type": "EVIDENCE",
-        "weight": 1,
-        "mentions": 1
-      },
-      {
-        "source": "OpenAI",
-        "target": "evidence:82b9f2b49a7cd7e51c0978c44d3f7c11b7772fcf32eb14d904a41e5c806fac26",
-        "type": "EVIDENCE",
-        "weight": 1,
-        "mentions": 1
-      },
-      {
-        "source": "Nvidia",
-        "target": "evidence:ccadbaa121e5b6a577cd53a0a93ed05af86b9542eb357b860ba622dbcee9cbd7",
-        "type": "EVIDENCE",
-        "weight": 1,
-        "mentions": 1
-      },
-      {
-        "source": "OpenAI",
-        "target": "evidence:ccadbaa121e5b6a577cd53a0a93ed05af86b9542eb357b860ba622dbcee9cbd7",
-        "type": "EVIDENCE",
-        "weight": 1,
-        "mentions": 1
-      },
-      {
-        "source": "Anthropic",
-        "target": "evidence:2ebfe4eafbb9920e08f19b058dde7e4323c0cae4816f3262b68b9ad59ad0d183",
-        "type": "EVIDENCE",
-        "weight": 1,
-        "mentions": 1
-      },
-      {
-        "source": "OpenAI",
-        "target": "evidence:2ebfe4eafbb9920e08f19b058dde7e4323c0cae4816f3262b68b9ad59ad0d183",
-        "type": "EVIDENCE",
-        "weight": 1,
-        "mentions": 1
-      },
-      {
-        "source": "Anthropic",
-        "target": "evidence:746c0538a1429a597eea662f7343ffdd21659971b4573e3082c2f2904fd094f7",
-        "type": "EVIDENCE",
-        "weight": 1,
-        "mentions": 1
-      },
-      {
-        "source": "OpenAI",
-        "target": "evidence:746c0538a1429a597eea662f7343ffdd21659971b4573e3082c2f2904fd094f7",
-        "type": "EVIDENCE",
-        "weight": 1,
-        "mentions": 1
-      },
-      {
-        "source": "Anthropic",
-        "target": "evidence:f5c0baf3878324543d63f016c1a2d4fc379ac12bd2960ae0c4e36c7382283680",
-        "type": "EVIDENCE",
-        "weight": 1,
-        "mentions": 1
-      },
-      {
-        "source": "OpenAI",
-        "target": "evidence:f5c0baf3878324543d63f016c1a2d4fc379ac12bd2960ae0c4e36c7382283680",
-        "type": "EVIDENCE",
-        "weight": 1,
-        "mentions": 1
-      },
-      {
-        "source": "Nvidia",
-        "target": "evidence:3798ff105a0ff3891629a032a76049d755287281aff782e030b6a27e686e3a42",
-        "type": "EVIDENCE",
-        "weight": 1,
-        "mentions": 1
-      },
-      {
-        "source": "OpenAI",
-        "target": "evidence:3798ff105a0ff3891629a032a76049d755287281aff782e030b6a27e686e3a42",
-        "type": "EVIDENCE",
-        "weight": 1,
-        "mentions": 1
-      },
-      {
-        "source": "Nvidia",
-        "target": "evidence:704b5f7f314632942e2303111252c892c9be36b8bef6e3a209930bf664d108b7",
-        "type": "EVIDENCE",
-        "weight": 1,
-        "mentions": 1
-      },
-      {
-        "source": "OpenAI",
-        "target": "evidence:704b5f7f314632942e2303111252c892c9be36b8bef6e3a209930bf664d108b7",
         "type": "EVIDENCE",
         "weight": 1,
         "mentions": 1
@@ -38644,7 +38629,7 @@
       "amount": null,
       "currency": null,
       "confidence": 0.88,
-      "mentions": 30,
+      "mentions": 33,
       "review_status": "flagged",
       "evidence_text": "Review for debt, guarantees, capital expenditure, customer concentration, refinancing, AI infrastructure commitments, or IPO information.",
       "title": "Amazon SEC filing: 8-K (2026-12-04)",
@@ -38659,7 +38644,7 @@
       "amount": null,
       "currency": null,
       "confidence": 0.82,
-      "mentions": 6,
+      "mentions": 8,
       "review_status": "flagged",
       "evidence_text": "Review for debt, guarantees, capital expenditure, customer concentration, refinancing, AI infrastructure commitments, or IPO information.",
       "title": "Amazon SEC filing: 8-K (2026-12-04)",
@@ -38674,7 +38659,7 @@
       "amount": null,
       "currency": null,
       "confidence": 0.76,
-      "mentions": 7,
+      "mentions": 10,
       "review_status": "flagged",
       "evidence_text": "Review for debt, guarantees, capital expenditure, customer concentration, refinancing, AI infrastructure commitments, or IPO information.",
       "title": "Amazon SEC filing: 8-K (2026-12-04)",
@@ -39805,6 +39790,21 @@
       "title": "Williams Announces $5.34 Billion Investment in Power Innovation Joint Venture from Blackstone - Williams Companies",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQeDVQVlE4cVZEMjBxVEEwNlJjWTVJSUg1NTZFV0ZSSWxXeGFzeFdxX01kRzdQdnJacVFVVFVNajRhdXhTRDhvbTVwOXFPbjNuaC1zaUpPd1JHWWNMSGQxS0pOSnJxUzhndHBsRzFlbkRsSlFoMXFCTE54b1RuZXEtRXJtRU5LWkR2aVBVX0tSeUpJWVlEQ0VOSV9YRW95WXM1TXBYQ1ZKZzR0bHpxVzE5ZFk2UndxYW81NmthLUlCYWFiNkhON0gtSA?oc=5",
       "source": "Williams Companies"
+    },
+    {
+      "date": "Mon, 14 Dec 2026 13:36:45 GMT",
+      "event_type": "INVESTS_IN",
+      "source_entity": "OpenAI",
+      "target_entity": null,
+      "amount": 8000000000.0,
+      "currency": "USD",
+      "confidence": 0.86,
+      "mentions": 1,
+      "review_status": "provisional",
+      "evidence_text": "OpenAI plans $8B investment in Texas data centers: Semafor - Crypto Briefing OpenAI plans $8B investment in Texas data centers: Semafor Crypto Briefing Google News",
+      "title": "OpenAI plans $8B investment in Texas data centers: Semafor - Crypto Briefing",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRnNrUXFHQzdyb0NBRVQ1bHJYdndGeFF2T2dHczdnUEEzY280aVdIT2RvMVlhR0NNWlJLOVhVN09zN3YxeVgwak1qTDF0YXJkVnJHWHFCbnNVNFFrNkc2VDhzQlZjbDNSSGVKaGJJcngzX0w2OWpiTFV5VDhkSjlaNWVmcjRkRmFDeWJZaQ?oc=5",
+      "source": "Crypto Briefing"
     },
     {
       "date": "Mon, 14 Sep 2026 08:06:08 GMT",
@@ -41712,6 +41712,36 @@
       "source": "Yahoo Finance"
     },
     {
+      "date": "Tue, 15 Dec 2026 06:55:00 GMT",
+      "event_type": "PURCHASES_FROM",
+      "source_entity": "ByteDance",
+      "target_entity": "Nvidia",
+      "amount": null,
+      "currency": null,
+      "confidence": 0.78,
+      "mentions": 1,
+      "review_status": "provisional",
+      "evidence_text": "Chipmaker Said to Suspend Shipments of Four Compliant AI Chips, Putting Billions in Orders from ByteDance and Others in Jeopardy - BigGo Finance Nvidia Hits the Brakes on China Sales!",
+      "title": "Nvidia Hits the Brakes on China Sales! Chipmaker Said to Suspend Shipments of Four Compliant AI Chips, Putting Billions in Orders from ByteDance and Others in Jeopardy - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA2Y0lMRzJxeWRIX2dHWk1qejFxaTByNk14Uld6bXo1RGZpM29LTnd6ZllVLXVFb25FNzI0RXM1dDVDa0s4bVpxSzZ6N2RkZUNPQjdoeWhCQ1V1a3h4aXA2NFprOWVPY1FGYzNOQ3JfUExIRFEtcUE?oc=5",
+      "source": "BigGo Finance"
+    },
+    {
+      "date": "Tue, 15 Dec 2026 06:55:00 GMT",
+      "event_type": "PURCHASES_FROM",
+      "source_entity": "ByteDance",
+      "target_entity": null,
+      "amount": null,
+      "currency": null,
+      "confidence": 0.78,
+      "mentions": 1,
+      "review_status": "provisional",
+      "evidence_text": "Chipmaker Said to Suspend Shipments of Four Compliant AI Chips, Putting Billions in Orders from ByteDance and Others in Jeopardy BigGo Finance Google News",
+      "title": "Nvidia Hits the Brakes on China Sales! Chipmaker Said to Suspend Shipments of Four Compliant AI Chips, Putting Billions in Orders from ByteDance and Others in Jeopardy - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA2Y0lMRzJxeWRIX2dHWk1qejFxaTByNk14Uld6bXo1RGZpM29LTnd6ZllVLXVFb25FNzI0RXM1dDVDa0s4bVpxSzZ6N2RkZUNPQjdoeWhCQ1V1a3h4aXA2NFprOWVPY1FGYzNOQ3JfUExIRFEtcUE?oc=5",
+      "source": "BigGo Finance"
+    },
+    {
       "date": "Tue, 15 Jul 2025 07:00:00 GMT",
       "event_type": "INVESTS_IN",
       "source_entity": "Amazon",
@@ -42569,26 +42599,26 @@
   ],
   "collector_runs": [
     {
-      "id": 1087,
+      "id": 1091,
       "collector": "company-economic-news",
-      "started_at": "2026-12-14T01:53:55+00:00",
-      "completed_at": "2026-12-14T01:54:14+00:00",
+      "started_at": "2026-12-15T07:39:17+00:00",
+      "completed_at": "2026-12-15T07:39:35+00:00",
       "status": "ok",
       "items_seen": 36,
-      "items_new": 29,
+      "items_new": 35,
       "error": null,
       "repair_execution_id": null,
       "target_window_start": null,
       "target_window_end": null,
       "acquisition_start": null,
       "acquisition_end": null,
-      "collection_execution_id": "0ea5d0bb-15e3-4f73-b4fb-f75f4dcc8cf6"
+      "collection_execution_id": "054e09fc-6415-457e-b76f-798621ee4f3c"
     },
     {
-      "id": 1088,
+      "id": 1092,
       "collector": "external-competitive-pressure",
-      "started_at": "2026-12-14T01:54:15+00:00",
-      "completed_at": "2026-12-14T01:54:15+00:00",
+      "started_at": "2026-12-15T07:39:35+00:00",
+      "completed_at": "2026-12-15T07:39:36+00:00",
       "status": "ok",
       "items_seen": 40,
       "items_new": 0,
@@ -42598,7 +42628,7 @@
       "target_window_end": null,
       "acquisition_start": null,
       "acquisition_end": null,
-      "collection_execution_id": "0ea5d0bb-15e3-4f73-b4fb-f75f4dcc8cf6"
+      "collection_execution_id": "054e09fc-6415-457e-b76f-798621ee4f3c"
     },
     {
       "id": 56,
@@ -42617,36 +42647,36 @@
       "collection_execution_id": null
     },
     {
-      "id": 1086,
+      "id": 1090,
       "collector": "google-news-rss",
-      "started_at": "2026-12-14T01:53:51+00:00",
-      "completed_at": "2026-12-14T01:53:55+00:00",
+      "started_at": "2026-12-15T07:39:11+00:00",
+      "completed_at": "2026-12-15T07:39:16+00:00",
       "status": "ok",
       "items_seen": 62,
-      "items_new": 12,
+      "items_new": 30,
       "error": null,
       "repair_execution_id": null,
       "target_window_start": null,
       "target_window_end": null,
       "acquisition_start": null,
       "acquisition_end": null,
-      "collection_execution_id": "0ea5d0bb-15e3-4f73-b4fb-f75f4dcc8cf6"
+      "collection_execution_id": "054e09fc-6415-457e-b76f-798621ee4f3c"
     },
     {
-      "id": 1089,
+      "id": 1093,
       "collector": "sec-edgar",
-      "started_at": "2026-12-14T01:54:16+00:00",
-      "completed_at": "2026-12-14T01:54:17+00:00",
+      "started_at": "2026-12-15T07:39:36+00:00",
+      "completed_at": "2026-12-15T07:39:39+00:00",
       "status": "ok",
       "items_seen": 21,
-      "items_new": 0,
+      "items_new": 2,
       "error": null,
       "repair_execution_id": null,
       "target_window_start": null,
       "target_window_end": null,
       "acquisition_start": null,
       "acquisition_end": null,
-      "collection_execution_id": "0ea5d0bb-15e3-4f73-b4fb-f75f4dcc8cf6"
+      "collection_execution_id": "054e09fc-6415-457e-b76f-798621ee4f3c"
     },
     {
       "id": 57,
@@ -42666,10 +42696,10 @@
     }
   ],
   "document_count": 1500,
-  "event_count": 1248,
-  "mention_count": 8869,
+  "event_count": 1251,
+  "mention_count": 8880,
   "review_counts": {
-    "provisional": 79,
+    "provisional": 82,
     "confirmed": 347,
     "flagged": 822,
     "flagged_retry_pending": 12
@@ -45433,8 +45463,8 @@
     "modeling_allowed": false
   },
   "acceptance_queue": {
-    "run_id": "d999b81154413fa0dcaf2c98c8f91240659a3f16ed21abf41c73ad4b9ba7c222",
-    "created_at": "2026-12-14T01:54:25+00:00",
+    "run_id": "e5eb27a2c6e1cdc39bcae05e82555a8904279faef91371deb6d19c4978d8e819",
+    "created_at": "2026-12-15T07:39:42+00:00",
     "item_count": 1,
     "pending_review": 0,
     "duplicate_fact": 1,
@@ -45504,6 +45534,6 @@
     "claimed_tier": "heuristic",
     "statement": "Historical benchmark evidence readiness passed; the revised reading has not been historically validated."
   },
-  "database_state_version": "v1-b61a1c64d09e83b3",
-  "database_sha256": "b61a1c64d09e83b3d77a242f6f6fa63aef23103c4d6b647033ee0364063de51f"
+  "database_state_version": "v1-593fa0be2e12457b",
+  "database_sha256": "593fa0be2e12457bc9602d235dc51f8585b35865de4384309add4fa7bb33a625"
 }
