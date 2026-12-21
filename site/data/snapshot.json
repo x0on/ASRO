@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T15:31:32.220886+00:00",
+  "generated_at": "2026-12-21T19:51:50.138717+00:00",
   "thesis": "What if the AI boom isn\u2019t a bubble\u2014but the construction of a financial system that could make the next collapse everyone\u2019s problem?",
   "thesis_explanation": "ASRO is an open-source experiment built to test a hypothesis: that unprecedented AI spending, circular investment, debt, guarantees, infrastructure commitments and increasingly concentrated valuations could create a deeply interconnected financial system\u2014and that, as these companies enter public markets and major indexes, some of that risk could gradually migrate into funds, pensions and ordinary retirement savings. ASRO does not assume this collapse will happen. It continuously collects evidence to determine whether the conditions that could produce it are actually forming\u2014or whether the hypothesis is wrong.",
   "signal": {
@@ -15,7 +15,7 @@
     "benchmark_calibration_label": "HISTORICALLY CALIBRATED",
     "calibration_label": "NOT YET CALIBRATED",
     "basis": "reviewed_evidence_heuristic",
-    "reading_as_of": "2026-12-19T15:29:53.092634+00:00",
+    "reading_as_of": "2026-12-21T19:50:21.686188+00:00",
     "support_totals": {
       "risk": 11.2124,
       "safety": 2.2800000000000002
@@ -476,6 +476,20 @@
     }
   ],
   "history": [
+    {
+      "captured_at": "2026-12-21T19:50:21.686188+00:00",
+      "score": 74.2,
+      "label": "FRAGILE",
+      "dimensions": "{\"capital\": 78.2, \"monetization\": 41.1, \"circularity\": 71.3, \"fragility\": null, \"stress\": 55.2, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 40.3}",
+      "indicator_version": "reviewed-evidence-v3"
+    },
+    {
+      "captured_at": "2026-12-21T19:49:52+00:00",
+      "score": 74.2,
+      "label": "FRAGILE",
+      "dimensions": "{\"capital\": 78.2, \"monetization\": 41.1, \"circularity\": 71.3, \"fragility\": null, \"stress\": 55.2, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 40.3}",
+      "indicator_version": "reviewed-evidence-v3"
+    },
     {
       "captured_at": "2026-12-19T15:29:53.092634+00:00",
       "score": 74.2,
@@ -3016,23 +3030,23 @@
       "label": "FORMING",
       "dimensions": "{\"monetization\": 100.0, \"circularity\": 1.232000101936137e-08, \"fragility\": 29.235098819297246, \"stress\": 100.0, \"transmission\": 1.2000000992884452e-08, \"external_pressure\": 43.75428571428572, \"counter_evidence\": 100.0, \"cannibalization\": 0.82, \"capital\": 46.85454041759518}",
       "indicator_version": "legacy-v1"
-    },
-    {
-      "captured_at": "2026-08-21T19:37:32.729395+00:00",
-      "score": 36.4,
-      "label": "FORMING",
-      "dimensions": "{\"external_pressure\": 43.75428571428572, \"capital\": 46.85454041759518, \"cannibalization\": 0.82, \"circularity\": 1.232000101936137e-08, \"counter_evidence\": 100.0, \"fragility\": 22.61212121594788, \"stress\": 77.52, \"transmission\": 1.2000000992884452e-08, \"monetization\": 100.0}",
-      "indicator_version": "legacy-v1"
-    },
-    {
-      "captured_at": "2026-08-21T19:34:29.466596+00:00",
-      "score": 36.4,
-      "label": "FORMING",
-      "dimensions": "{\"capital\": 46.85454041759518, \"external_pressure\": 43.75428571428572, \"cannibalization\": 0.82, \"monetization\": 100.0, \"transmission\": 1.2000000992884452e-08, \"fragility\": 22.61212121594788, \"counter_evidence\": 100.0, \"circularity\": 1.232000101936137e-08, \"stress\": 77.52}",
-      "indicator_version": "legacy-v1"
     }
   ],
   "comparable_history": [
+    {
+      "captured_at": "2026-12-21T19:50:21.686188+00:00",
+      "score": 74.2,
+      "label": "FRAGILE",
+      "dimensions": "{\"capital\": 78.2, \"monetization\": 41.1, \"circularity\": 71.3, \"fragility\": null, \"stress\": 55.2, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 40.3}",
+      "indicator_version": "reviewed-evidence-v3"
+    },
+    {
+      "captured_at": "2026-12-21T19:49:52+00:00",
+      "score": 74.2,
+      "label": "FRAGILE",
+      "dimensions": "{\"capital\": 78.2, \"monetization\": 41.1, \"circularity\": 71.3, \"fragility\": null, \"stress\": 55.2, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 40.3}",
+      "indicator_version": "reviewed-evidence-v3"
+    },
     {
       "captured_at": "2026-12-19T15:29:53.092634+00:00",
       "score": 74.2,
@@ -3225,7 +3239,7 @@
   "news_alerts": {
     "rule_version": "news-alerts-v1",
     "window_days": 90,
-    "as_of": "2026-12-19T15:31:32.222617+00:00",
+    "as_of": "2026-12-21T19:51:50.140304+00:00",
     "counts": {
       "pressure": 29,
       "public_exposure": 0,
@@ -7145,6 +7159,18 @@
         "weight": 1
       },
       {
+        "id": "evidence:c205129e777e0f4f38868cdd34037954da26c6f9c5d6d5bd05a81bffb5d1d723",
+        "label": "Anthropic\u2019s stock heads for worst day since IPO as Nasdaq-100 inclusion fails to provide a lift - MarketWatch",
+        "kind": "evidence",
+        "category": "Risk distribution",
+        "source": "MarketWatch",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxObGhZdk10M1FvRGF6aHpmcHVqdTZLajZyN09SZjJtZk54dFZDV1puX0JMNk5ZWHNPR0hRdm9IU2g3Wmh3SEU2bkhJbXVyeWtQUFBuUjJrVEFrYmhjTFFfU1gyUnRyNWNCRF9LZzMyYmFPaTVNRnlTTUh2bTVWdWdpbGlEODJRWF9BeW8zVmJ6YUJEYnVpS25yVW4wR25VZExSY2Q5WEV4VXJUejczUEtJdC02dkR1NUtRODdrblhqSVVEUFEtWnIzeVA2NU1Ga0xINWZn?oc=5",
+        "date": "Mon, 21 Dec 2026 15:33:00 GMT",
+        "summary": "Anthropic\u2019s stock heads for worst day since IPO as Nasdaq-100 inclusion fails to provide a lift MarketWatch",
+        "score": 8,
+        "weight": 1
+      },
+      {
         "id": "evidence:ee3809ca016a50c98486985dc88a19ec9c6e8824068e9ab4eb7315c3b4b9fdf2",
         "label": "Chart of the Day: AI to Slow Down; OpenAI IPO \u201cCanceled\u201d \ud83d\udea8US100 Drops 1.7% at the Start of the Week - XTB.com",
         "kind": "evidence",
@@ -8522,6 +8548,90 @@
         "date": "Wed, 05 Nov 2025 08:00:00 GMT",
         "summary": "Nvidia Deals: Round Tripping Or Vendor Financing? - RIA Real Investment Advice",
         "score": 6,
+        "weight": 1
+      },
+      {
+        "id": "evidence:67967597e047248bd5ba40e42fc4c795f1e169b02c81cc249f9fce803449f6ad",
+        "label": "Key facts: SoftBank reports quarterly loss; OpenAI weighs IPO; chip rebound lifts shares - TradingView",
+        "kind": "evidence",
+        "category": "IPO / public markets",
+        "source": "TradingView",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPX2ZrQUJKSmhqcVd4UUw3X2lxYWw0OE1yTWp6TGM3d1AwNDFvd2pnaHZvR2lXaXRBTmFKUTVWVzEyX1VZZ0xfVVpkNnF3cEgtVU95SEh5dDdfTFp2dUFXZ3NMdlYzd3NaNHRCVXhkMWlkdzR6NjVaZVZxZktMLTRjLVBURlNyUEF4Z3lDcU9IY3RySzluRWhob0FMWjRkUXF6cWhwbmNmVXk1OWJuUGtEVmRkU3FCeDRWYmU4MDFKajhSdUdLaHJZVHduRnJvamNMa1c3Zl9kdUVPdElTN0ZCUA?oc=5",
+        "date": "Fri, 18 Dec 2026 00:00:00 GMT",
+        "summary": "Key facts: SoftBank reports quarterly loss; OpenAI weighs IPO; chip rebound lifts shares TradingView",
+        "score": 5,
+        "weight": 1
+      },
+      {
+        "id": "evidence:70ef8cc3026f870ca4ded9f5da8e4bd30171bc11f4e37159696f0ccc333c3860",
+        "label": "Is Microsoft Stock a Buy Before OpenAI's IPO? - Eastern Progress",
+        "kind": "evidence",
+        "category": "IPO / public markets",
+        "source": "Eastern Progress",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbVJjU0tKOXlOVlJ5QTMzejY3X0RzWjN2dnYyQVBrdkQwaFE2Znk4SkZlSGl6ZlJYQXlxZ2VGVFV2RlowaXVlTkM4WEl4N1BjR3RlOWxTT3VVUm1SZVVrS0ZfMl80c1E0NlN0SkpwZmV6aUMxZ2p3TVBTbG4yVlRPMERRbkhsU2lYT2laU0liT0UwQnpVSk1jVDhvT0J4TEl5UGNCV0VONW9wYUp1QzU5V2dFZFM5WmNBTUowOVRsMmh3YUE?oc=5",
+        "date": "Tue, 15 Dec 2026 17:36:01 GMT",
+        "summary": "Is Microsoft Stock a Buy Before OpenAI's IPO? Eastern Progress",
+        "score": 5,
+        "weight": 1
+      },
+      {
+        "id": "evidence:bafe27faec35255cba3755c25bc2e5f803ecc512c2346130569239f496decb96",
+        "label": "EXCLUSIVE: OpenAI Investors Target $2 Trillion IPO, Prediction Markets Disagree - Anthropic (NASDAQ:ANT) - Benzinga",
+        "kind": "evidence",
+        "category": "IPO / public markets",
+        "source": "Benzinga",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZkFrLVNtSVk2OV9wVFU2ZlBtNnRCWDhreExDUE12RmVLRlQ0b1pmeTBYSnZWdDM1OUh1Rkt6ZWJfdERqVUJPbTFVVERsRF9FTWxwbWZBLWZyT0NDaUxKZHZYUW9aTFIyZXB4Uk9LbndPTE51cHZMSmxzQWN2UmdWLUFhRTl5dzZTbG1TU3FJVUhfWGhKRG5UVy0xN1FYbGR4ZlE?oc=5",
+        "date": "Fri, 18 Dec 2026 17:15:00 GMT",
+        "summary": "EXCLUSIVE: OpenAI Investors Target $2 Trillion IPO, Prediction Markets Disagree - Anthropic (NASDAQ:ANT) Benzinga",
+        "score": 5,
+        "weight": 1
+      },
+      {
+        "id": "evidence:64368d0f5baaaad9e577c8f97049d4eab3c29fc4e9ab7c464d2b96461b4079f2",
+        "label": "Is Microsoft Stock a Buy Before OpenAI's IPO? - Webull",
+        "kind": "evidence",
+        "category": "IPO / public markets",
+        "source": "Webull",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1rMGIzeHFKNHNoLWZXUXhpWU00ank0TE5laE8wMXZxWllGcjBXRkRkdXo1YVhOUXhJckJjSmxLTzBoNGlVams3Mm9qNnFyc3RVeWdmdEF5M3I?oc=5",
+        "date": "Wed, 16 Dec 2026 17:10:10 GMT",
+        "summary": "Is Microsoft Stock a Buy Before OpenAI's IPO? Webull",
+        "score": 5,
+        "weight": 1
+      },
+      {
+        "id": "evidence:57692ef895de23ba6ef6137f5cecc813e5595a335b29579d3764508b3b021544",
+        "label": "If OpenAI Doesn\u2019t Have IPO, Anthropic Will Soar - 24/7 Wall St.",
+        "kind": "evidence",
+        "category": "IPO / public markets",
+        "source": "24/7 Wall St.",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZTlMOUVmd3J4TGlLcTUyaGFwSWZIMHlqejE4OFEtbUx1anZLZndIa0tYRzExV1VPQkpZbmhKdmhobGN6Mk5UUnhsMVAzTkNwRG82T3hoeldwYU5sdTBMUnZka3FpdTZkZjc2aFR6V0ZMMW92aGNzSjdXYTNOS2NReGZ6VEJJV3BONWt6YUpQcF9yT3M?oc=5",
+        "date": "Mon, 21 Dec 2026 15:01:00 GMT",
+        "summary": "If OpenAI Doesn\u2019t Have IPO, Anthropic Will Soar 24/7 Wall St.",
+        "score": 5,
+        "weight": 1
+      },
+      {
+        "id": "evidence:791ebc3a3c8b444c4706c2eb17c9f7ecde3c5541f9aa8b953cee63002afc0e9a",
+        "label": "If OpenAI Doesn\u2019t Have IPO, Anthropic Will Soar - Yahoo Finance",
+        "kind": "evidence",
+        "category": "IPO / public markets",
+        "source": "Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMUZLZUUxVWJUa1NPbzV3WjZjY3ZwNjZRa1JwTGFiMU1vbmRhY0tIeE03RTYwb0RJNUs3N3djckFKelBsenBkMzFGdGxKcThnX09aUGlseFVDbDdram00R3hXaUl5M0JmS0dHNEd0QVB1dmhUVmtsSDJKZHRkSERPeHNEZm1SSGpudWN3dFRzSTh1SC1Gem1aZw?oc=5",
+        "date": "Mon, 21 Dec 2026 15:01:53 GMT",
+        "summary": "If OpenAI Doesn\u2019t Have IPO, Anthropic Will Soar Yahoo Finance",
+        "score": 5,
+        "weight": 1
+      },
+      {
+        "id": "evidence:3377c1936cf8ff56875232534e80e74308d9de79dffcc76ca1af674fb157c221",
+        "label": "OpenAI delayed its IPO while Anthropic went public in a selloff. Now lenders are getting squeamish - Fortune",
+        "kind": "evidence",
+        "category": "IPO / public markets",
+        "source": "Fortune",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNk1EQ0RLSHZSNzZscnI1X1dlSzJvZnQxN2MtUTVwNHNzdERSQk5Yb2pKMXlPMG9pOVR4ZXFld2RDWEdIbFFGeDNzZGlaVjE2LUtVMU1Xd0N6XzNNTEVfaXBrSHZ5Q29rNTBKTjNBTWd5XzJqWmt4NEJDNnVkQmItem9Kc1hXM1lzWllURnF6aUVQUTVvc19xQnAwdVpadzBlZldqdWZGWQ?oc=5",
+        "date": "Sun, 20 Dec 2026 22:06:00 GMT",
+        "summary": "OpenAI delayed its IPO while Anthropic went public in a selloff. Now lenders are getting squeamish Fortune",
+        "score": 5,
         "weight": 1
       },
       {
@@ -13587,102 +13697,6 @@
         "summary": "Chart alert: SpaceX (SPCX) Nasdaq-100 inclusion flashes a historical \u201csell-the-news\u201d warning marketpulse.com",
         "score": 5,
         "weight": 1
-      },
-      {
-        "id": "evidence:578da15b9e7e14b0945d1b81471384a044b7941473c63b3010390cfccd54d72c",
-        "label": "SpaceX Cracked the Nasdaq-100 in Just 15 Days \u2014 the Fastest Ever. Is It Time to Buy? - Yahoo Finance",
-        "kind": "evidence",
-        "category": "Risk distribution",
-        "source": "Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMk9VbmpNUXdQeTIweENkSnhUSFJjUVM2MlJxUXVpV3lnVG9tQVRtTWJqdmhjQnJ5a2VwQVhwNXJhZmZXWEJ3Rm1Wa050bjMySm9ORi1sRmJCc09TWVlqcUx5eXFRMzB3WlB2eldGRE51TUR6QVBMR2xfSGowQkNvMVNRRU9SRkt1amNnS2x6QVJFN2wtNkxXX0Qtbw?oc=5",
-        "date": "Mon, 29 Jun 2026 07:00:00 GMT",
-        "summary": "SpaceX Cracked the Nasdaq-100 in Just 15 Days \u2014 the Fastest Ever. Is It Time to Buy? Yahoo Finance",
-        "score": 5,
-        "weight": 1
-      },
-      {
-        "id": "evidence:0d82ba5a9dba99a80592534f4f3b56282b85d7c5279e44d0f0041aaf648e381a",
-        "label": "SpaceX set to join Nasdaq-100 today. Will index entry fuel its next rally? - The Economic Times",
-        "kind": "evidence",
-        "category": "Risk distribution",
-        "source": "The Economic Times",
-        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQbGhnV0tvMk5SeEg5cG1pQTFvNkdEN04wVmk4ZDVXVGk4X1hhZk1SUkl1a1huV3hPX0otQUZHenVtbDY5YnpIa1Fpa3JWejd4MDhYM2o5eUxnUkdicnlta2twQnluRUhqTnV4bUFtX1ZaZXB6MElOcjJON1ZQNTN5ZDJnam4yZ1VlcHpmcHo3cjJxWGp0RjBoVUMxeGtvMnIxVDVJcWJVWVpDMEpWOHNMMHZ4QWIxd0wwWmszZjN6a2dBejBCcDJaS1dPQkZtOXVCbHpBazhFM0oyVlFD0gHiAUFVX3lxTE5pdk9QRzU5OFF1bVlkS3VJNEVxUVk5ajN2Sl9JdU9PWjlzbjFRcTVJRUxmcldmTW80bDhSME5kTXBLV2dMV0kxRlUxYkNHQkJhcUhHRlU0QWZpbExRSlRzbUhmejE2eDVtQkxRckFFMlk3WGNObjNkSi1taWdpSlY5YkVBeVJfS0tubVVJaTh2R21GRUJiaE5RcjgyQzN0bjFMTEo2V0ZsUUs4WlRRWkpEX3ZtQ2ZwNEkzNWlidFFOM1RvOWJybmVxWmZiNUJ6ZC1uZTJzTnNsSGphTUdIV3JQeGc?oc=5",
-        "date": "Thu, 20 Aug 2026 07:00:00 GMT",
-        "summary": "SpaceX set to join Nasdaq-100 today. Will index entry fuel its next rally? The Economic Times",
-        "score": 5,
-        "weight": 1
-      },
-      {
-        "id": "evidence:535c29a61f011ec12618f99c180b7add75af130e14218c7c9926e0f67639008e",
-        "label": "The Nasdaq gives a green light to SpaceX \u2019 s inclusion, but the S&P 500 keeps it out? \u2014 Unpacking the methodology behind index construction - odaily.news",
-        "kind": "evidence",
-        "category": "Risk distribution",
-        "source": "odaily.news",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9mTG9QVWpRUVFwVGNma0RCSWNvRzh5VS1HWkUzZ3N2dHBKSkVmSWF2UjRoUmY5N1poSkJxTmFLOEJPVmxKaFljUy1mOS1WWDdy?oc=5",
-        "date": "Mon, 31 Aug 2026 09:18:30 GMT",
-        "summary": "The Nasdaq gives a green light to SpaceX \u2019 s inclusion, but the S&P 500 keeps it out? \u2014 Unpacking the methodology behind index construction odaily.news",
-        "score": 5,
-        "weight": 1
-      },
-      {
-        "id": "evidence:f231ed25a4512bae604f9c42c176740d2c7b17ce525ac356723aba4312bcdfd2",
-        "label": "If I Could Tell Every QQQ Investor 1 Thing About SpaceX's Nasdaq-100 Entry, It's This - Yahoo Finance",
-        "kind": "evidence",
-        "category": "Risk distribution",
-        "source": "Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUzFjOXBlUlBHbDdEaWVidjNESk9JajFQeVV1THVjWDYtRG9paGpPVkRVRWZySmgzYjFlVndsaGkxQTJ4WVM4eW93eWt3QURsZlJKQzBFUlp3WDEzREpRdkZmaUkzTjNITWllVTF2LTllUk5SNkh3RTFOOE5sd3AyWTg4S015b19UVGRWZExVNWJzQVJhODdmTUV3?oc=5",
-        "date": "Sun, 12 Jul 2026 07:00:00 GMT",
-        "summary": "If I Could Tell Every QQQ Investor 1 Thing About SpaceX's Nasdaq-100 Entry, It's This Yahoo Finance",
-        "score": 5,
-        "weight": 1
-      },
-      {
-        "id": "evidence:da9042571fd703ba6e8aac52aa27f326123d9d7cebf2d975ccf8eb8441264660",
-        "label": "Is QQQ Worth Buying Now That SpaceX Has Joined the Nasdaq-100? Here's My Honest Take. - Yahoo Finance",
-        "kind": "evidence",
-        "category": "Risk distribution",
-        "source": "Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZ2R3NkkzQnl4alNUeFVFbTN3Y1BtcXNTQ3JEa29KdDY2V3ZpQldNTDFZaTJuSDREOVIwME1Qd3VYa2dIODNLak96WFpvVXRNUTEtYVVxa0lOZXgyYlc5UFIwX3NxTVgwNTUtQmtnQ2FUTXJtUmdhMnU0MVB0RnVpeXY2X1FKYUhaOUVmcnNodFU1eG9WZzRZ?oc=5",
-        "date": "Mon, 03 Aug 2026 07:00:00 GMT",
-        "summary": "Is QQQ Worth Buying Now That SpaceX Has Joined the Nasdaq-100? Here's My Honest Take. Yahoo Finance",
-        "score": 5,
-        "weight": 1
-      },
-      {
-        "id": "evidence:9a428ec6867bc86689f9fdb5000ad6552c67b8313c84bb8460f7a20f70fa339d",
-        "label": "Forget SpaceX's Nasdaq-100 Inclusion: This Is a Much Bigger Catalyst for Shares on July 7 - Yahoo Finance",
-        "kind": "evidence",
-        "category": "Risk distribution",
-        "source": "Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZVd6MG1aeEVuX2lnU05ROXdzcHZQc1l4dnlJWEpCd0pqMHhCUG42cGNnSm95eWRETFM2cklwTzJTUm9Pc3owMnZObmR6T3U0QWFIT1dQc0doeGE2bkhQWFZVZGE3b1FkU1Z3b1VPWGdyRUR6c21kR3NubjVXLWloQ3pLRTZsdlM5WG9RNkd2QUI3cEExcjFqd2FIRFFnbmJKOEE?oc=5",
-        "date": "Mon, 06 Jul 2026 07:00:00 GMT",
-        "summary": "Forget SpaceX's Nasdaq-100 Inclusion: This Is a Much Bigger Catalyst for Shares on July 7 Yahoo Finance",
-        "score": 5,
-        "weight": 1
-      },
-      {
-        "id": "evidence:33ebca4935c3f39b87d1b5590afe57f6dee1587bb8a18a60dfe6c186e143f32a",
-        "label": "Should You Buy SpaceX Before It Joins the Nasdaq-100 On July 7? - Yahoo Finance",
-        "kind": "evidence",
-        "category": "Risk distribution",
-        "source": "Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVWRrdXFwNlVGLWI4STZlUUhNdlRzaGk2NmNaTjFXWFhlZV83MnVZejJ6cHI1d3JLSjVpd0szd09RQnVMeWJUUDh4akRfWVRBWHVqajJ5WU92a2pkVUpXMS04OEMwenRfR2FHYzNJUVdDYTBEWnF4dWRhczNpY1FRTUkwYURWTW9YXzZJZ0k4TXdYcUZ6VlJr?oc=5",
-        "date": "Wed, 01 Jul 2026 07:00:00 GMT",
-        "summary": "Should You Buy SpaceX Before It Joins the Nasdaq-100 On July 7? Yahoo Finance",
-        "score": 5,
-        "weight": 1
-      },
-      {
-        "id": "evidence:6cc2b32b1c8996c5a18d5f47e23b0c91603c0c18f57a40c0b8988178db8c20c9",
-        "label": "SpaceX Added to Nasdaq-100 and Could Trigger $4.3B in Forced Passive Buying - Yahoo Finance",
-        "kind": "evidence",
-        "category": "Risk distribution",
-        "source": "Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTHIxV3ZPbUJJUk1aUUFaYkNKQkpFeU1PbDdqdm9EN184NnJzZ2g4cHRPVUFfZXpYSVdiVVAxSEdlcnF2aXR3TjNPdUJESFdfTlBQak9GWVR5UlVwSFRBcEpmMzlyRHRLTEk0T0tLdEliaXRYOXFrNGtsWTlXR01SUW80ZGJyOU0tOWJLRmpYczFIZDlqazA1cDlB?oc=5",
-        "date": "Thu, 09 Jul 2026 07:00:00 GMT",
-        "summary": "SpaceX Added to Nasdaq-100 and Could Trigger $4.3B in Forced Passive Buying Yahoo Finance",
-        "score": 5,
-        "weight": 1
       }
     ],
     "edges": [
@@ -15941,6 +15955,13 @@
         "mentions": 1
       },
       {
+        "source": "Anthropic",
+        "target": "evidence:c205129e777e0f4f38868cdd34037954da26c6f9c5d6d5bd05a81bffb5d1d723",
+        "type": "EVIDENCE",
+        "weight": 1,
+        "mentions": 1
+      },
+      {
         "source": "OpenAI",
         "target": "evidence:ee3809ca016a50c98486985dc88a19ec9c6e8824068e9ab4eb7315c3b4b9fdf2",
         "type": "EVIDENCE",
@@ -18050,6 +18071,104 @@
       {
         "source": "Nvidia",
         "target": "evidence:b51bb2cfaf218284903bded9ab0c27b690904ffe4a8d18b0e57bef59b94882e8",
+        "type": "EVIDENCE",
+        "weight": 1,
+        "mentions": 1
+      },
+      {
+        "source": "OpenAI",
+        "target": "evidence:67967597e047248bd5ba40e42fc4c795f1e169b02c81cc249f9fce803449f6ad",
+        "type": "EVIDENCE",
+        "weight": 1,
+        "mentions": 1
+      },
+      {
+        "source": "SoftBank",
+        "target": "evidence:67967597e047248bd5ba40e42fc4c795f1e169b02c81cc249f9fce803449f6ad",
+        "type": "EVIDENCE",
+        "weight": 1,
+        "mentions": 1
+      },
+      {
+        "source": "Microsoft",
+        "target": "evidence:70ef8cc3026f870ca4ded9f5da8e4bd30171bc11f4e37159696f0ccc333c3860",
+        "type": "EVIDENCE",
+        "weight": 1,
+        "mentions": 1
+      },
+      {
+        "source": "OpenAI",
+        "target": "evidence:70ef8cc3026f870ca4ded9f5da8e4bd30171bc11f4e37159696f0ccc333c3860",
+        "type": "EVIDENCE",
+        "weight": 1,
+        "mentions": 1
+      },
+      {
+        "source": "Anthropic",
+        "target": "evidence:bafe27faec35255cba3755c25bc2e5f803ecc512c2346130569239f496decb96",
+        "type": "EVIDENCE",
+        "weight": 1,
+        "mentions": 1
+      },
+      {
+        "source": "OpenAI",
+        "target": "evidence:bafe27faec35255cba3755c25bc2e5f803ecc512c2346130569239f496decb96",
+        "type": "EVIDENCE",
+        "weight": 1,
+        "mentions": 1
+      },
+      {
+        "source": "Microsoft",
+        "target": "evidence:64368d0f5baaaad9e577c8f97049d4eab3c29fc4e9ab7c464d2b96461b4079f2",
+        "type": "EVIDENCE",
+        "weight": 1,
+        "mentions": 1
+      },
+      {
+        "source": "OpenAI",
+        "target": "evidence:64368d0f5baaaad9e577c8f97049d4eab3c29fc4e9ab7c464d2b96461b4079f2",
+        "type": "EVIDENCE",
+        "weight": 1,
+        "mentions": 1
+      },
+      {
+        "source": "Anthropic",
+        "target": "evidence:57692ef895de23ba6ef6137f5cecc813e5595a335b29579d3764508b3b021544",
+        "type": "EVIDENCE",
+        "weight": 1,
+        "mentions": 1
+      },
+      {
+        "source": "OpenAI",
+        "target": "evidence:57692ef895de23ba6ef6137f5cecc813e5595a335b29579d3764508b3b021544",
+        "type": "EVIDENCE",
+        "weight": 1,
+        "mentions": 1
+      },
+      {
+        "source": "Anthropic",
+        "target": "evidence:791ebc3a3c8b444c4706c2eb17c9f7ecde3c5541f9aa8b953cee63002afc0e9a",
+        "type": "EVIDENCE",
+        "weight": 1,
+        "mentions": 1
+      },
+      {
+        "source": "OpenAI",
+        "target": "evidence:791ebc3a3c8b444c4706c2eb17c9f7ecde3c5541f9aa8b953cee63002afc0e9a",
+        "type": "EVIDENCE",
+        "weight": 1,
+        "mentions": 1
+      },
+      {
+        "source": "Anthropic",
+        "target": "evidence:3377c1936cf8ff56875232534e80e74308d9de79dffcc76ca1af674fb157c221",
+        "type": "EVIDENCE",
+        "weight": 1,
+        "mentions": 1
+      },
+      {
+        "source": "OpenAI",
+        "target": "evidence:3377c1936cf8ff56875232534e80e74308d9de79dffcc76ca1af674fb157c221",
         "type": "EVIDENCE",
         "weight": 1,
         "mentions": 1
@@ -23748,62 +23867,6 @@
       {
         "source": "SpaceX",
         "target": "evidence:b527d389ce83205bdb12eedc977d17ffbae0757a3f4ca3061198b4726960a49a",
-        "type": "EVIDENCE",
-        "weight": 1,
-        "mentions": 1
-      },
-      {
-        "source": "SpaceX",
-        "target": "evidence:578da15b9e7e14b0945d1b81471384a044b7941473c63b3010390cfccd54d72c",
-        "type": "EVIDENCE",
-        "weight": 1,
-        "mentions": 1
-      },
-      {
-        "source": "SpaceX",
-        "target": "evidence:0d82ba5a9dba99a80592534f4f3b56282b85d7c5279e44d0f0041aaf648e381a",
-        "type": "EVIDENCE",
-        "weight": 1,
-        "mentions": 1
-      },
-      {
-        "source": "SpaceX",
-        "target": "evidence:535c29a61f011ec12618f99c180b7add75af130e14218c7c9926e0f67639008e",
-        "type": "EVIDENCE",
-        "weight": 1,
-        "mentions": 1
-      },
-      {
-        "source": "SpaceX",
-        "target": "evidence:f231ed25a4512bae604f9c42c176740d2c7b17ce525ac356723aba4312bcdfd2",
-        "type": "EVIDENCE",
-        "weight": 1,
-        "mentions": 1
-      },
-      {
-        "source": "SpaceX",
-        "target": "evidence:da9042571fd703ba6e8aac52aa27f326123d9d7cebf2d975ccf8eb8441264660",
-        "type": "EVIDENCE",
-        "weight": 1,
-        "mentions": 1
-      },
-      {
-        "source": "SpaceX",
-        "target": "evidence:9a428ec6867bc86689f9fdb5000ad6552c67b8313c84bb8460f7a20f70fa339d",
-        "type": "EVIDENCE",
-        "weight": 1,
-        "mentions": 1
-      },
-      {
-        "source": "SpaceX",
-        "target": "evidence:33ebca4935c3f39b87d1b5590afe57f6dee1587bb8a18a60dfe6c186e143f32a",
-        "type": "EVIDENCE",
-        "weight": 1,
-        "mentions": 1
-      },
-      {
-        "source": "SpaceX",
-        "target": "evidence:6cc2b32b1c8996c5a18d5f47e23b0c91603c0c18f57a40c0b8988178db8c20c9",
         "type": "EVIDENCE",
         "weight": 1,
         "mentions": 1
@@ -42909,26 +42972,26 @@
   ],
   "collector_runs": [
     {
-      "id": 1095,
+      "id": 1099,
       "collector": "company-economic-news",
-      "started_at": "2026-12-19T15:28:57+00:00",
-      "completed_at": "2026-12-19T15:29:21+00:00",
+      "started_at": "2026-12-21T19:49:26+00:00",
+      "completed_at": "2026-12-21T19:49:48+00:00",
       "status": "ok",
       "items_seen": 36,
-      "items_new": 34,
+      "items_new": 33,
       "error": null,
       "repair_execution_id": null,
       "target_window_start": null,
       "target_window_end": null,
       "acquisition_start": null,
       "acquisition_end": null,
-      "collection_execution_id": "0c465495-f0d6-4182-b20d-6c5d5b6b23d4"
+      "collection_execution_id": "e1a9c15c-f33b-4c8a-998e-95ede99139e2"
     },
     {
-      "id": 1096,
+      "id": 1100,
       "collector": "external-competitive-pressure",
-      "started_at": "2026-12-19T15:29:21+00:00",
-      "completed_at": "2026-12-19T15:29:22+00:00",
+      "started_at": "2026-12-21T19:49:49+00:00",
+      "completed_at": "2026-12-21T19:49:50+00:00",
       "status": "ok",
       "items_seen": 40,
       "items_new": 1,
@@ -42938,7 +43001,7 @@
       "target_window_end": null,
       "acquisition_start": null,
       "acquisition_end": null,
-      "collection_execution_id": "0c465495-f0d6-4182-b20d-6c5d5b6b23d4"
+      "collection_execution_id": "e1a9c15c-f33b-4c8a-998e-95ede99139e2"
     },
     {
       "id": 56,
@@ -42957,36 +43020,36 @@
       "collection_execution_id": null
     },
     {
-      "id": 1094,
+      "id": 1098,
       "collector": "google-news-rss",
-      "started_at": "2026-12-19T15:28:46+00:00",
-      "completed_at": "2026-12-19T15:28:57+00:00",
+      "started_at": "2026-12-21T19:49:21+00:00",
+      "completed_at": "2026-12-21T19:49:26+00:00",
       "status": "ok",
       "items_seen": 62,
-      "items_new": 44,
+      "items_new": 19,
       "error": null,
       "repair_execution_id": null,
       "target_window_start": null,
       "target_window_end": null,
       "acquisition_start": null,
       "acquisition_end": null,
-      "collection_execution_id": "0c465495-f0d6-4182-b20d-6c5d5b6b23d4"
+      "collection_execution_id": "e1a9c15c-f33b-4c8a-998e-95ede99139e2"
     },
     {
-      "id": 1097,
+      "id": 1101,
       "collector": "sec-edgar",
-      "started_at": "2026-12-19T15:29:22+00:00",
-      "completed_at": "2026-12-19T15:29:26+00:00",
+      "started_at": "2026-12-21T19:49:50+00:00",
+      "completed_at": "2026-12-21T19:49:52+00:00",
       "status": "ok",
       "items_seen": 21,
-      "items_new": 1,
+      "items_new": 0,
       "error": null,
       "repair_execution_id": null,
       "target_window_start": null,
       "target_window_end": null,
       "acquisition_start": null,
       "acquisition_end": null,
-      "collection_execution_id": "0c465495-f0d6-4182-b20d-6c5d5b6b23d4"
+      "collection_execution_id": "e1a9c15c-f33b-4c8a-998e-95ede99139e2"
     },
     {
       "id": 57,
@@ -45773,8 +45836,8 @@
     "modeling_allowed": false
   },
   "acceptance_queue": {
-    "run_id": "49914228f718bffb20831341ed013399503988850d10a050cd7e0a8236ee3f54",
-    "created_at": "2026-12-19T15:29:28+00:00",
+    "run_id": "fe233dd7f8a365df128d5d25350a8a4b72531a5fae98ce2c6a81607b0b9c17ae",
+    "created_at": "2026-12-21T19:49:55+00:00",
     "item_count": 1,
     "pending_review": 0,
     "duplicate_fact": 1,
@@ -45844,6 +45907,6 @@
     "claimed_tier": "heuristic",
     "statement": "Historical benchmark evidence readiness passed; the revised reading has not been historically validated."
   },
-  "database_state_version": "v1-d5582ddc8198d5fb",
-  "database_sha256": "d5582ddc8198d5fb15fcff9062d453785269e6ed2017f82b1b342b44c5894a8b"
+  "database_state_version": "v1-5e5f994f1363ea90",
+  "database_sha256": "5e5f994f1363ea909856f1a5e58ace053e5c1a121fff21ee5fe09de654bcc81e"
 }
