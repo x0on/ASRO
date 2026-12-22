@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T19:51:50.138717+00:00",
+  "generated_at": "2026-12-22T17:35:59.880101+00:00",
   "thesis": "What if the AI boom isn\u2019t a bubble\u2014but the construction of a financial system that could make the next collapse everyone\u2019s problem?",
   "thesis_explanation": "ASRO is an open-source experiment built to test a hypothesis: that unprecedented AI spending, circular investment, debt, guarantees, infrastructure commitments and increasingly concentrated valuations could create a deeply interconnected financial system\u2014and that, as these companies enter public markets and major indexes, some of that risk could gradually migrate into funds, pensions and ordinary retirement savings. ASRO does not assume this collapse will happen. It continuously collects evidence to determine whether the conditions that could produce it are actually forming\u2014or whether the hypothesis is wrong.",
   "signal": {
@@ -15,7 +15,7 @@
     "benchmark_calibration_label": "HISTORICALLY CALIBRATED",
     "calibration_label": "NOT YET CALIBRATED",
     "basis": "reviewed_evidence_heuristic",
-    "reading_as_of": "2026-12-21T19:50:21.686188+00:00",
+    "reading_as_of": "2026-12-22T17:34:14.921934+00:00",
     "support_totals": {
       "risk": 11.2124,
       "safety": 2.2800000000000002
@@ -476,6 +476,20 @@
     }
   ],
   "history": [
+    {
+      "captured_at": "2026-12-22T17:34:14.921934+00:00",
+      "score": 74.2,
+      "label": "FRAGILE",
+      "dimensions": "{\"capital\": 78.2, \"monetization\": 41.1, \"circularity\": 71.3, \"fragility\": null, \"stress\": 55.2, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 40.3}",
+      "indicator_version": "reviewed-evidence-v3"
+    },
+    {
+      "captured_at": "2026-12-22T17:33:43+00:00",
+      "score": 74.2,
+      "label": "FRAGILE",
+      "dimensions": "{\"capital\": 78.2, \"monetization\": 41.1, \"circularity\": 71.3, \"fragility\": null, \"stress\": 55.2, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 40.3}",
+      "indicator_version": "reviewed-evidence-v3"
+    },
     {
       "captured_at": "2026-12-21T19:50:21.686188+00:00",
       "score": 74.2,
@@ -3016,23 +3030,23 @@
       "label": "INSUFFICIENT EVIDENCE",
       "dimensions": "{\"stress\": null, \"external_pressure\": null, \"capital\": 43.69843663790405, \"counter_evidence\": null, \"transmission\": 99.0, \"cannibalization\": null, \"monetization\": null, \"circularity\": null, \"fragility\": null}",
       "indicator_version": "legacy-v1"
-    },
-    {
-      "captured_at": "2026-08-21T19:44:50.358505+00:00",
-      "score": 40.1,
-      "label": "FORMING",
-      "dimensions": "{\"monetization\": 100.0, \"capital\": 46.85454041759518, \"circularity\": 1.232000101936137e-08, \"fragility\": 29.235098819297246, \"stress\": 100.0, \"external_pressure\": 43.75428571428572, \"counter_evidence\": 100.0, \"cannibalization\": 0.82, \"transmission\": 1.2000000992884452e-08}",
-      "indicator_version": "legacy-v1"
-    },
-    {
-      "captured_at": "2026-08-21T19:40:27.777783+00:00",
-      "score": 40.1,
-      "label": "FORMING",
-      "dimensions": "{\"monetization\": 100.0, \"circularity\": 1.232000101936137e-08, \"fragility\": 29.235098819297246, \"stress\": 100.0, \"transmission\": 1.2000000992884452e-08, \"external_pressure\": 43.75428571428572, \"counter_evidence\": 100.0, \"cannibalization\": 0.82, \"capital\": 46.85454041759518}",
-      "indicator_version": "legacy-v1"
     }
   ],
   "comparable_history": [
+    {
+      "captured_at": "2026-12-22T17:34:14.921934+00:00",
+      "score": 74.2,
+      "label": "FRAGILE",
+      "dimensions": "{\"capital\": 78.2, \"monetization\": 41.1, \"circularity\": 71.3, \"fragility\": null, \"stress\": 55.2, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 40.3}",
+      "indicator_version": "reviewed-evidence-v3"
+    },
+    {
+      "captured_at": "2026-12-22T17:33:43+00:00",
+      "score": 74.2,
+      "label": "FRAGILE",
+      "dimensions": "{\"capital\": 78.2, \"monetization\": 41.1, \"circularity\": 71.3, \"fragility\": null, \"stress\": 55.2, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 40.3}",
+      "indicator_version": "reviewed-evidence-v3"
+    },
     {
       "captured_at": "2026-12-21T19:50:21.686188+00:00",
       "score": 74.2,
@@ -3239,7 +3253,7 @@
   "news_alerts": {
     "rule_version": "news-alerts-v1",
     "window_days": 90,
-    "as_of": "2026-12-21T19:51:50.140304+00:00",
+    "as_of": "2026-12-22T17:35:59.882163+00:00",
     "counts": {
       "pressure": 29,
       "public_exposure": 0,
@@ -3958,7 +3972,7 @@
         "id": "Nvidia",
         "label": "Nvidia",
         "kind": "company",
-        "weight": 35
+        "weight": 36
       },
       {
         "id": "Oracle",
@@ -8548,6 +8562,30 @@
         "date": "Wed, 05 Nov 2025 08:00:00 GMT",
         "summary": "Nvidia Deals: Round Tripping Or Vendor Financing? - RIA Real Investment Advice",
         "score": 6,
+        "weight": 1
+      },
+      {
+        "id": "evidence:2db7828a61fc256ece695247a87dcc5f2731c24bcb1ce0c4476ceacb51a2c33d",
+        "label": "OpenAI\u2019s IPO Test: $1.35 Lost per $1 Sold; Anthropic, 3\u00a2 - FourWeekMBA",
+        "kind": "evidence",
+        "category": "IPO / public markets",
+        "source": "FourWeekMBA",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaFVhb3BXZGR2WlJJUlVvSWxiZjhidlJZWkhaVXNsa2dCcFREX2pGemxMT2IzN2NJeWUyN0RCeXdMSXhhQTVYb3ZiNUFSRVo0YkNEVnlrMHUwM3hWcDRIaEE4ZVNxX3dOdXc1ZG1zdVZ5SHJsZlhGV1ByaFVSNjcxWVRBTm1SaWxtRHUxUm51NA?oc=5",
+        "date": "Tue, 22 Dec 2026 14:57:40 GMT",
+        "summary": "OpenAI\u2019s IPO Test: $1.35 Lost per $1 Sold; Anthropic, 3\u00a2 FourWeekMBA",
+        "score": 5,
+        "weight": 1
+      },
+      {
+        "id": "evidence:b7861437dfa7ddb33b28b861fd358dee551b5ba69336bd97bfa669393e9c9e06",
+        "label": "Japan's Nikkei reverses gains as SoftBank falls on OpenAI IPO worries - TradingView",
+        "kind": "evidence",
+        "category": "IPO / public markets",
+        "source": "TradingView",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOeFZiT2Y4MDRCSG1aWEJBN2x5SlhJRFBYdzdUSXhpNGRfZW4zbElRX3o4bHV2RE81NFdCY0hFcnBXWm9vTUFaX2pXcDRMeUxsUW1nR0JwSXZhQmhUdUhORDFmNWtoWHdmUUJ6ZXotbXlFcGhIQjJxcU5DbkQtYW1BOV95UEpKVUNrNWxqdllUYTNqVlpfenl0eEt4akNGX0tlNlZldFNzWjE3VGFYX0hRcWl3eEFxRHRXczFoZjFvTFVraGdxUjg1VXNFWVVHeDlaNHdESE1R?oc=5",
+        "date": "Tue, 22 Dec 2026 07:29:00 GMT",
+        "summary": "Japan's Nikkei reverses gains as SoftBank falls on OpenAI IPO worries TradingView",
+        "score": 5,
         "weight": 1
       },
       {
@@ -13673,30 +13711,6 @@
         "summary": "SpaceX Just Joined the Nasdaq-100. Is It Time to Buy? fool.com",
         "score": 5,
         "weight": 1
-      },
-      {
-        "id": "evidence:8093f5eee22abc4f0eb33ffc0c3ed59375b4e3ba19aa2b97ddb71dff4159e5a0",
-        "label": "SpaceX Joins the Nasdaq-100. Has the Index Become Too Risky to Track? - Yahoo Finance",
-        "kind": "evidence",
-        "category": "Risk distribution",
-        "source": "Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWkFkMVhadktDbVpqVDJienBCR01vOHRQWEtQcjRoRlJiQTlGa2hPejM3QkNrZlR4VUdFVlVRR2RmakhNRi1YbnBJUUtRZk5NTnZ4V2lTLUladmdTdkR5bjQxdnVDdmtZY0tyM240aXJkdkNOSUpISWNOZ0VyM0w4TVBCTVJNWk8tdDlDVzI1ZDJnVG92cWpSU3VB?oc=5",
-        "date": "Tue, 14 Jul 2026 07:00:00 GMT",
-        "summary": "SpaceX Joins the Nasdaq-100. Has the Index Become Too Risky to Track? Yahoo Finance",
-        "score": 5,
-        "weight": 1
-      },
-      {
-        "id": "evidence:b527d389ce83205bdb12eedc977d17ffbae0757a3f4ca3061198b4726960a49a",
-        "label": "Chart alert: SpaceX (SPCX) Nasdaq-100 inclusion flashes a historical \u201csell-the-news\u201d warning - marketpulse.com",
-        "kind": "evidence",
-        "category": "Risk distribution",
-        "source": "marketpulse.com",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPT3Y3ZlItU19NRzNjOWxKRWVtenFzY2NySFJpM1RKVTVXaFBOTllud2pqQW80ZlM2TnVLcFhFMVQ5LV9HZUMtVk91ZUpFMlJicmdzU0pKbTBvZ1d4TVF6eDZidFZwakRGaXdDU3VUQURkeFNweEFHUW5ZeHl1amY2WTJBaDVVUkczSk9tRlFNOU9xcVJJR3JESUJIWGJRQUZ2cW5JYjZISHJPR0wzdVdlYV9IcjY1VTItZWNFazB5RG94QQ?oc=5",
-        "date": "Tue, 07 Jul 2026 07:00:00 GMT",
-        "summary": "Chart alert: SpaceX (SPCX) Nasdaq-100 inclusion flashes a historical \u201csell-the-news\u201d warning marketpulse.com",
-        "score": 5,
-        "weight": 1
       }
     ],
     "edges": [
@@ -18071,6 +18085,34 @@
       {
         "source": "Nvidia",
         "target": "evidence:b51bb2cfaf218284903bded9ab0c27b690904ffe4a8d18b0e57bef59b94882e8",
+        "type": "EVIDENCE",
+        "weight": 1,
+        "mentions": 1
+      },
+      {
+        "source": "Anthropic",
+        "target": "evidence:2db7828a61fc256ece695247a87dcc5f2731c24bcb1ce0c4476ceacb51a2c33d",
+        "type": "EVIDENCE",
+        "weight": 1,
+        "mentions": 1
+      },
+      {
+        "source": "OpenAI",
+        "target": "evidence:2db7828a61fc256ece695247a87dcc5f2731c24bcb1ce0c4476ceacb51a2c33d",
+        "type": "EVIDENCE",
+        "weight": 1,
+        "mentions": 1
+      },
+      {
+        "source": "OpenAI",
+        "target": "evidence:b7861437dfa7ddb33b28b861fd358dee551b5ba69336bd97bfa669393e9c9e06",
+        "type": "EVIDENCE",
+        "weight": 1,
+        "mentions": 1
+      },
+      {
+        "source": "SoftBank",
+        "target": "evidence:b7861437dfa7ddb33b28b861fd358dee551b5ba69336bd97bfa669393e9c9e06",
         "type": "EVIDENCE",
         "weight": 1,
         "mentions": 1
@@ -23853,20 +23895,6 @@
       {
         "source": "SpaceX",
         "target": "evidence:7bdc41176745ab11dd2c28056849dd0e3e8e52f05bc71cce89b85fa3133192a4",
-        "type": "EVIDENCE",
-        "weight": 1,
-        "mentions": 1
-      },
-      {
-        "source": "SpaceX",
-        "target": "evidence:8093f5eee22abc4f0eb33ffc0c3ed59375b4e3ba19aa2b97ddb71dff4159e5a0",
-        "type": "EVIDENCE",
-        "weight": 1,
-        "mentions": 1
-      },
-      {
-        "source": "SpaceX",
-        "target": "evidence:b527d389ce83205bdb12eedc977d17ffbae0757a3f4ca3061198b4726960a49a",
         "type": "EVIDENCE",
         "weight": 1,
         "mentions": 1
@@ -42235,6 +42263,21 @@
       "source": "VentureBeat"
     },
     {
+      "date": "Tue, 22 Dec 2026 16:05:01 GMT",
+      "event_type": "INVESTS_IN",
+      "source_entity": "Nvidia",
+      "target_entity": null,
+      "amount": 5.0,
+      "currency": "USD",
+      "confidence": 0.86,
+      "mentions": 2,
+      "review_status": "provisional",
+      "evidence_text": "Prediction: A $5,000 Investment in Nvidia Will Be Worth This Much By the End of 2027.",
+      "title": "Prediction: A $5,000 Investment in Nvidia Will Be Worth This Much By the End of 2027. (But There\u2019s 1 Caveat). - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOaldjVTV6eVZGVzhZRW9QSGtKNk1WaFJseWNQTkVUNkFyTlRnWGo4OVZCbEszbWU2S05XWVJ2WFNxSHIwdGlPZVM0T1lyQWFXal9ZSUxMOUpjcGNQVzl2ZXNGT2MxVXhlWWtWNDdvTWlPamRMTUd6Z3o2Rm5lWGRBMzlpV3lNZDRKLXl6M0VzS0hSMUxpeWRueVZocFdOU3hxWV8wN19KeU8zRFBnSzd4UF9JSGNLSV9zU2tpX3BUb0ROYW5oa2NIbE9DMUxid0lEdVJIaDhMdExZb0RheHVleFBoQQ?oc=5",
+      "source": "The Motley Fool"
+    },
+    {
       "date": "Tue, 22 Sep 2026 07:00:00 GMT",
       "event_type": "BENCHMARK_GAIN",
       "source_entity": "Anthropic",
@@ -42972,36 +43015,36 @@
   ],
   "collector_runs": [
     {
-      "id": 1099,
+      "id": 1103,
       "collector": "company-economic-news",
-      "started_at": "2026-12-21T19:49:26+00:00",
-      "completed_at": "2026-12-21T19:49:48+00:00",
+      "started_at": "2026-12-22T17:33:16+00:00",
+      "completed_at": "2026-12-22T17:33:38+00:00",
       "status": "ok",
       "items_seen": 36,
-      "items_new": 33,
+      "items_new": 30,
       "error": null,
       "repair_execution_id": null,
       "target_window_start": null,
       "target_window_end": null,
       "acquisition_start": null,
       "acquisition_end": null,
-      "collection_execution_id": "e1a9c15c-f33b-4c8a-998e-95ede99139e2"
+      "collection_execution_id": "44e72d43-6a8d-4211-ad32-7eb4ee02186e"
     },
     {
-      "id": 1100,
+      "id": 1104,
       "collector": "external-competitive-pressure",
-      "started_at": "2026-12-21T19:49:49+00:00",
-      "completed_at": "2026-12-21T19:49:50+00:00",
+      "started_at": "2026-12-22T17:33:39+00:00",
+      "completed_at": "2026-12-22T17:33:39+00:00",
       "status": "ok",
       "items_seen": 40,
-      "items_new": 1,
+      "items_new": 0,
       "error": null,
       "repair_execution_id": null,
       "target_window_start": null,
       "target_window_end": null,
       "acquisition_start": null,
       "acquisition_end": null,
-      "collection_execution_id": "e1a9c15c-f33b-4c8a-998e-95ede99139e2"
+      "collection_execution_id": "44e72d43-6a8d-4211-ad32-7eb4ee02186e"
     },
     {
       "id": 56,
@@ -43020,26 +43063,26 @@
       "collection_execution_id": null
     },
     {
-      "id": 1098,
+      "id": 1102,
       "collector": "google-news-rss",
-      "started_at": "2026-12-21T19:49:21+00:00",
-      "completed_at": "2026-12-21T19:49:26+00:00",
+      "started_at": "2026-12-22T17:33:13+00:00",
+      "completed_at": "2026-12-22T17:33:16+00:00",
       "status": "ok",
       "items_seen": 62,
-      "items_new": 19,
+      "items_new": 11,
       "error": null,
       "repair_execution_id": null,
       "target_window_start": null,
       "target_window_end": null,
       "acquisition_start": null,
       "acquisition_end": null,
-      "collection_execution_id": "e1a9c15c-f33b-4c8a-998e-95ede99139e2"
+      "collection_execution_id": "44e72d43-6a8d-4211-ad32-7eb4ee02186e"
     },
     {
-      "id": 1101,
+      "id": 1105,
       "collector": "sec-edgar",
-      "started_at": "2026-12-21T19:49:50+00:00",
-      "completed_at": "2026-12-21T19:49:52+00:00",
+      "started_at": "2026-12-22T17:33:40+00:00",
+      "completed_at": "2026-12-22T17:33:42+00:00",
       "status": "ok",
       "items_seen": 21,
       "items_new": 0,
@@ -43049,7 +43092,7 @@
       "target_window_end": null,
       "acquisition_start": null,
       "acquisition_end": null,
-      "collection_execution_id": "e1a9c15c-f33b-4c8a-998e-95ede99139e2"
+      "collection_execution_id": "44e72d43-6a8d-4211-ad32-7eb4ee02186e"
     },
     {
       "id": 57,
@@ -43069,10 +43112,10 @@
     }
   ],
   "document_count": 1500,
-  "event_count": 1273,
-  "mention_count": 8917,
+  "event_count": 1274,
+  "mention_count": 8919,
   "review_counts": {
-    "provisional": 104,
+    "provisional": 105,
     "confirmed": 347,
     "flagged": 822,
     "flagged_retry_pending": 12
@@ -45836,8 +45879,8 @@
     "modeling_allowed": false
   },
   "acceptance_queue": {
-    "run_id": "fe233dd7f8a365df128d5d25350a8a4b72531a5fae98ce2c6a81607b0b9c17ae",
-    "created_at": "2026-12-21T19:49:55+00:00",
+    "run_id": "4aff1123e926e0a1cbbec806d8a3e9aa3f25b1f1f2fc2e945945b5bb979ef673",
+    "created_at": "2026-12-22T17:33:45+00:00",
     "item_count": 1,
     "pending_review": 0,
     "duplicate_fact": 1,
@@ -45907,6 +45950,6 @@
     "claimed_tier": "heuristic",
     "statement": "Historical benchmark evidence readiness passed; the revised reading has not been historically validated."
   },
-  "database_state_version": "v1-5e5f994f1363ea90",
-  "database_sha256": "5e5f994f1363ea909856f1a5e58ace053e5c1a121fff21ee5fe09de654bcc81e"
+  "database_state_version": "v1-8dfb9d552479f25a",
+  "database_sha256": "8dfb9d552479f25ad6f17f6396226da22a6380722f91ab74da73697380c36905"
 }
