@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T17:35:59.880101+00:00",
+  "generated_at": "2026-12-23T17:17:59.146911+00:00",
   "thesis": "What if the AI boom isn\u2019t a bubble\u2014but the construction of a financial system that could make the next collapse everyone\u2019s problem?",
   "thesis_explanation": "ASRO is an open-source experiment built to test a hypothesis: that unprecedented AI spending, circular investment, debt, guarantees, infrastructure commitments and increasingly concentrated valuations could create a deeply interconnected financial system\u2014and that, as these companies enter public markets and major indexes, some of that risk could gradually migrate into funds, pensions and ordinary retirement savings. ASRO does not assume this collapse will happen. It continuously collects evidence to determine whether the conditions that could produce it are actually forming\u2014or whether the hypothesis is wrong.",
   "signal": {
@@ -15,7 +15,7 @@
     "benchmark_calibration_label": "HISTORICALLY CALIBRATED",
     "calibration_label": "NOT YET CALIBRATED",
     "basis": "reviewed_evidence_heuristic",
-    "reading_as_of": "2026-12-22T17:34:14.921934+00:00",
+    "reading_as_of": "2026-12-23T17:16:13.711622+00:00",
     "support_totals": {
       "risk": 11.2124,
       "safety": 2.2800000000000002
@@ -476,6 +476,20 @@
     }
   ],
   "history": [
+    {
+      "captured_at": "2026-12-23T17:16:13.711622+00:00",
+      "score": 74.2,
+      "label": "FRAGILE",
+      "dimensions": "{\"capital\": 78.2, \"monetization\": 41.1, \"circularity\": 71.3, \"fragility\": null, \"stress\": 55.2, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 40.3}",
+      "indicator_version": "reviewed-evidence-v3"
+    },
+    {
+      "captured_at": "2026-12-23T17:15:41+00:00",
+      "score": 74.2,
+      "label": "FRAGILE",
+      "dimensions": "{\"capital\": 78.2, \"monetization\": 41.1, \"circularity\": 71.3, \"fragility\": null, \"stress\": 55.2, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 40.3}",
+      "indicator_version": "reviewed-evidence-v3"
+    },
     {
       "captured_at": "2026-12-22T17:34:14.921934+00:00",
       "score": 74.2,
@@ -3016,23 +3030,23 @@
       "label": "BUILDING PRESSURE",
       "dimensions": "{\"cannibalization\": 54.2, \"stress\": 57.1, \"external_pressure\": 59.4, \"capital\": 52.15125962813687, \"circularity\": 57.1, \"counter_evidence\": 45.8, \"fragility\": 61.1, \"monetization\": 42.9, \"transmission\": 99.0}",
       "indicator_version": "legacy-v1"
-    },
-    {
-      "captured_at": "2026-08-21T20:26:00.620943+00:00",
-      "score": null,
-      "label": "INSUFFICIENT EVIDENCE",
-      "dimensions": "{\"capital\": 52.15125962813687, \"stress\": null, \"fragility\": null, \"counter_evidence\": null, \"circularity\": null, \"transmission\": 99.0, \"monetization\": null, \"external_pressure\": null, \"cannibalization\": null}",
-      "indicator_version": "legacy-v1"
-    },
-    {
-      "captured_at": "2026-08-21T20:13:16.403997+00:00",
-      "score": null,
-      "label": "INSUFFICIENT EVIDENCE",
-      "dimensions": "{\"stress\": null, \"external_pressure\": null, \"capital\": 43.69843663790405, \"counter_evidence\": null, \"transmission\": 99.0, \"cannibalization\": null, \"monetization\": null, \"circularity\": null, \"fragility\": null}",
-      "indicator_version": "legacy-v1"
     }
   ],
   "comparable_history": [
+    {
+      "captured_at": "2026-12-23T17:16:13.711622+00:00",
+      "score": 74.2,
+      "label": "FRAGILE",
+      "dimensions": "{\"capital\": 78.2, \"monetization\": 41.1, \"circularity\": 71.3, \"fragility\": null, \"stress\": 55.2, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 40.3}",
+      "indicator_version": "reviewed-evidence-v3"
+    },
+    {
+      "captured_at": "2026-12-23T17:15:41+00:00",
+      "score": 74.2,
+      "label": "FRAGILE",
+      "dimensions": "{\"capital\": 78.2, \"monetization\": 41.1, \"circularity\": 71.3, \"fragility\": null, \"stress\": 55.2, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 40.3}",
+      "indicator_version": "reviewed-evidence-v3"
+    },
     {
       "captured_at": "2026-12-22T17:34:14.921934+00:00",
       "score": 74.2,
@@ -3253,7 +3267,7 @@
   "news_alerts": {
     "rule_version": "news-alerts-v1",
     "window_days": 90,
-    "as_of": "2026-12-22T17:35:59.882163+00:00",
+    "as_of": "2026-12-23T17:17:59.148899+00:00",
     "counts": {
       "pressure": 29,
       "public_exposure": 0,
@@ -3948,7 +3962,7 @@
         "id": "Amazon",
         "label": "Amazon",
         "kind": "company",
-        "weight": 90
+        "weight": 93
       },
       {
         "id": "Alphabet",
@@ -3972,7 +3986,7 @@
         "id": "Nvidia",
         "label": "Nvidia",
         "kind": "company",
-        "weight": 36
+        "weight": 37
       },
       {
         "id": "Oracle",
@@ -4059,6 +4073,12 @@
         "weight": 5
       },
       {
+        "id": "MiniMax",
+        "label": "MiniMax",
+        "kind": "company",
+        "weight": 4
+      },
+      {
         "id": "xAI",
         "label": "xAI",
         "kind": "company",
@@ -4067,12 +4087,6 @@
       {
         "id": "Blackstone",
         "label": "Blackstone",
-        "kind": "company",
-        "weight": 3
-      },
-      {
-        "id": "MiniMax",
-        "label": "MiniMax",
         "kind": "company",
         "weight": 3
       },
@@ -7389,6 +7403,18 @@
         "weight": 1
       },
       {
+        "id": "evidence:7c8f259c053029b5bace47f877b6ae7570730ff5510683c20e90e7c189c4efd2",
+        "label": "Will Heavy AI Capex Squeeze Amazon's Free Cash Flow in 2027? - The Globe and Mail",
+        "kind": "evidence",
+        "category": "General AI capital",
+        "source": "The Globe and Mail",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUzFQbU04SzVKOXlSNndZQVFfX3pYckw2U3dTaW5oSEc5TDNrTlo2czAzUXQ3ZDBmaC05Q0d6N0kxTFhrTHJkVjVITm13TlpBaWtYd0hFcmJ4Q25sYWw1c3ZvZTVCS3NNQ2MyM0hvTnFDWUNaRnlGNDNURnBSODg1YVBvYlN6c3htRUJTVVYxbzQxaWw4ZkFtZVViLUl4cUE2ZEVmeVFYLXhDSmxxMDc4enpkZnFlY0V4aXExT0VhM3ZDdGR5b0dkaEpibmNHal9nX18zbWJhd1NiLVk?oc=5",
+        "date": "Wed, 23 Dec 2026 15:43:38 GMT",
+        "summary": "Will Heavy AI Capex Squeeze Amazon's Free Cash Flow in 2027? The Globe and Mail",
+        "score": 6,
+        "weight": 1
+      },
+      {
         "id": "evidence:10eb6fdc0b3912f51f4e7dfb2ae4538240836827ae157095708cf7af5b557d5e",
         "label": "OpenAI Could Be the Biggest IPO of 2027. Here's What the Anthropic and SpaceX IPOs Taught Me. - AOL.com",
         "kind": "evidence",
@@ -8562,6 +8588,30 @@
         "date": "Wed, 05 Nov 2025 08:00:00 GMT",
         "summary": "Nvidia Deals: Round Tripping Or Vendor Financing? - RIA Real Investment Advice",
         "score": 6,
+        "weight": 1
+      },
+      {
+        "id": "evidence:ec11b8534e205e5473d947dddd5fc8f43cbfc2004d229095304627a2c9727f2f",
+        "label": "Forget OpenAI's IPO Date: Microsoft Investors Have a Bigger Catalyst to Watch - TradingView",
+        "kind": "evidence",
+        "category": "IPO / public markets",
+        "source": "TradingView",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQV0dIZnZVT0FVRnZKRHREZ01HRUkxTVlzdXlQalhISmdvYUlsbHBnTFEwV2plby1McE52RXptVXFPR1ozdndNTmVOZE1KWU1BT3BUOXlLcjFaNUw2NExqWEt6YV9UU183eWs2ajBOYVVaQzJ6QkJaelJONzQ3bjJscGEzQzlhT0x1NjRnU1NqczUxaHlBZ2VNdnJJMjQtTnVTUHZ0cS1TcFlkRWV1SnlGQmFSQURWWVJ3RzRCTEVMSTY1Sm1pMS12QnFJWUJxVVhVb3c?oc=5",
+        "date": "Thu, 17 Dec 2026 13:55:00 GMT",
+        "summary": "Forget OpenAI's IPO Date: Microsoft Investors Have a Bigger Catalyst to Watch TradingView",
+        "score": 5,
+        "weight": 1
+      },
+      {
+        "id": "evidence:bfda76036c4666102fe533e2a8a26f91a4168efb6f837c85e884343cd3ce174e",
+        "label": "OpenAI Secondary-Market Demand Craters as Sellers Outnumber Buyers 30-to-1 After Anthropic's IPO - BigGo Finance",
+        "kind": "evidence",
+        "category": "IPO / public markets",
+        "source": "BigGo Finance",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9UMTY1OG9nbDVFeFBqdllCQlFocmxvR1BDRWUwY0VoLU9RNjhNbVJSU1lKODA2M2FYUTVnd2hVSnc5Uzlyd3I3ekdnSlRxT1drdXVfVTBUbmdjVHdpVzRjejJtNVZtaVpGX1U2ZzduanM4N1FYRVE?oc=5",
+        "date": "Wed, 23 Dec 2026 08:35:00 GMT",
+        "summary": "OpenAI Secondary-Market Demand Craters as Sellers Outnumber Buyers 30-to-1 After Anthropic's IPO BigGo Finance",
+        "score": 5,
         "weight": 1
       },
       {
@@ -13675,42 +13725,6 @@
         "summary": "SpaceX Stock and the Nasdaq-100: What History Tells Us About Potential Returns After July 7 Yahoo Finance",
         "score": 5,
         "weight": 1
-      },
-      {
-        "id": "evidence:e9dc55dd6392dd8aedc449f61ea2872aa7e19d2962b3f4459532342b5b87aa06",
-        "label": "How to Invest in SpaceX Stock After Its Nasdaq-100 Debut - theglobeandmail.com",
-        "kind": "evidence",
-        "category": "Risk distribution",
-        "source": "theglobeandmail.com",
-        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQWU9tektTZV9ndnFUX1lmS3RYZktBYTdpaU4wV0tuT0VTZ05sTGJZSzFuR082SGh0ZGUxdDN2RlFWYk93TGlBd1JWYmJMbzRPaF9jU2k0TDJnSlY3azFabnM5aGlqYWRlZTBISF9CUUpDN0dIZ2Y2cVNzajR1WEljdU1JN2l6R0w1SW0zelJ1cDh1WmQtUnVPZmVqTFgwOFNjdWZJdGdUUFBSR256cEdVU3RPeDViTl9QQm9JbW1HTkZISXlBOWxkSEZ4V3JjU21m?oc=5",
-        "date": "Sun, 19 Jul 2026 07:00:00 GMT",
-        "summary": "How to Invest in SpaceX Stock After Its Nasdaq-100 Debut theglobeandmail.com",
-        "score": 5,
-        "weight": 1
-      },
-      {
-        "id": "evidence:48939e69aac8b32bc0595daf6befca873e88bf99ad0cacc60a09d1af25cef36e",
-        "label": "SpaceX Officially Joined the Nasdaq-100 and Received a $300 Price Target From Wall Street. Here's Why the Stock Is Falling Anyway. - fool.com",
-        "kind": "evidence",
-        "category": "Risk distribution",
-        "source": "fool.com",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVHd0QWNpcmVyZERVanRYeElQR1MyOXVyT3JORDJfV2dMLWItZ0hOSGJDN0toN3J3VkYxZUd3NWxlNnJIN2NOekdFcC1MdThtSGEyMlVBY0FGNFdMS0NsZFRjU19hUFlQcEpEazBrdm54UVoydXdiT1VBbDlZUmVVX0UzSWdjU29iclZNd19KU1pOVDc4dGJaeg?oc=5",
-        "date": "Wed, 08 Jul 2026 07:00:00 GMT",
-        "summary": "SpaceX Officially Joined the Nasdaq-100 and Received a $300 Price Target From Wall Street. Here's Why the Stock Is Falling Anyway. fool.com",
-        "score": 5,
-        "weight": 1
-      },
-      {
-        "id": "evidence:7bdc41176745ab11dd2c28056849dd0e3e8e52f05bc71cce89b85fa3133192a4",
-        "label": "SpaceX Just Joined the Nasdaq-100. Is It Time to Buy? - fool.com",
-        "kind": "evidence",
-        "category": "Risk distribution",
-        "source": "fool.com",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONm9TVmNodHZrdmxnWHljZVpDbUNLcjUzR1Nma3VtS1ZlSy1qaWNzWDNMQUExVHdmOUh0blBtcGxzbVJJaTdOTkQ3LXZiMHBOSG1UZEIya3dNd25pTzhLelBGdXd2b2hSd1RUYmJvai1mVEpxaGktV1R0X091ejJYYmR6X2xuQVBlNkljY0FGMEVMTFlMYnlITQ?oc=5",
-        "date": "Sun, 12 Jul 2026 07:00:00 GMT",
-        "summary": "SpaceX Just Joined the Nasdaq-100. Is It Time to Buy? fool.com",
-        "score": 5,
-        "weight": 1
       }
     ],
     "edges": [
@@ -16291,6 +16305,13 @@
         "mentions": 1
       },
       {
+        "source": "Amazon",
+        "target": "evidence:7c8f259c053029b5bace47f877b6ae7570730ff5510683c20e90e7c189c4efd2",
+        "type": "EVIDENCE",
+        "weight": 1,
+        "mentions": 1
+      },
+      {
         "source": "Anthropic",
         "target": "evidence:10eb6fdc0b3912f51f4e7dfb2ae4538240836827ae157095708cf7af5b557d5e",
         "type": "EVIDENCE",
@@ -18085,6 +18106,34 @@
       {
         "source": "Nvidia",
         "target": "evidence:b51bb2cfaf218284903bded9ab0c27b690904ffe4a8d18b0e57bef59b94882e8",
+        "type": "EVIDENCE",
+        "weight": 1,
+        "mentions": 1
+      },
+      {
+        "source": "Microsoft",
+        "target": "evidence:ec11b8534e205e5473d947dddd5fc8f43cbfc2004d229095304627a2c9727f2f",
+        "type": "EVIDENCE",
+        "weight": 1,
+        "mentions": 1
+      },
+      {
+        "source": "OpenAI",
+        "target": "evidence:ec11b8534e205e5473d947dddd5fc8f43cbfc2004d229095304627a2c9727f2f",
+        "type": "EVIDENCE",
+        "weight": 1,
+        "mentions": 1
+      },
+      {
+        "source": "Anthropic",
+        "target": "evidence:bfda76036c4666102fe533e2a8a26f91a4168efb6f837c85e884343cd3ce174e",
+        "type": "EVIDENCE",
+        "weight": 1,
+        "mentions": 1
+      },
+      {
+        "source": "OpenAI",
+        "target": "evidence:bfda76036c4666102fe533e2a8a26f91a4168efb6f837c85e884343cd3ce174e",
         "type": "EVIDENCE",
         "weight": 1,
         "mentions": 1
@@ -23874,27 +23923,6 @@
       {
         "source": "SpaceX",
         "target": "evidence:9569a94b31dda532a6c11aa7e856b1d60cc26b85898f75ec836b3da8d081d9bf",
-        "type": "EVIDENCE",
-        "weight": 1,
-        "mentions": 1
-      },
-      {
-        "source": "SpaceX",
-        "target": "evidence:e9dc55dd6392dd8aedc449f61ea2872aa7e19d2962b3f4459532342b5b87aa06",
-        "type": "EVIDENCE",
-        "weight": 1,
-        "mentions": 1
-      },
-      {
-        "source": "SpaceX",
-        "target": "evidence:48939e69aac8b32bc0595daf6befca873e88bf99ad0cacc60a09d1af25cef36e",
-        "type": "EVIDENCE",
-        "weight": 1,
-        "mentions": 1
-      },
-      {
-        "source": "SpaceX",
-        "target": "evidence:7bdc41176745ab11dd2c28056849dd0e3e8e52f05bc71cce89b85fa3133192a4",
         "type": "EVIDENCE",
         "weight": 1,
         "mentions": 1
@@ -42263,6 +42291,21 @@
       "source": "VentureBeat"
     },
     {
+      "date": "Tue, 22 Dec 2026 13:15:00 GMT",
+      "event_type": "INVESTS_IN",
+      "source_entity": "Amazon",
+      "target_entity": null,
+      "amount": 1000000000.0,
+      "currency": "USD",
+      "confidence": 0.86,
+      "mentions": 1,
+      "review_status": "provisional",
+      "evidence_text": "Customer Paradigm Shares Insights on AWS' $1B AI Investment in DesignRush Feature - Yahoo Finance Customer Paradigm Shares Insights on AWS' $1B AI Investment in DesignRush Feature Yahoo Finance Google News",
+      "title": "Customer Paradigm Shares Insights on AWS' $1B AI Investment in DesignRush Feature - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdTFBQmlEeG5vOUFZcG93SE5TejRRVmZ0aFJNZGVwU3BpQmJFdE9UVXlhS3RwVzFXRGpnY01MN0NUbGVPaHFPeURCbDVnc1FBUjZwOW9tOUZtRVMxX3JjNVBYQS1zeGh5N3l0N19GLU5NczJDMTNwSThzUkdqTjVrX1ZrSzRESXV4N244QUxueHJhdXp3Nkx5OG5CeE1CN3pqOW00?oc=5",
+      "source": "Yahoo Finance"
+    },
+    {
       "date": "Tue, 22 Dec 2026 16:05:01 GMT",
       "event_type": "INVESTS_IN",
       "source_entity": "Nvidia",
@@ -42893,6 +42936,81 @@
       "source": "Reuters"
     },
     {
+      "date": "Wed, 23 Dec 2026 03:50:44 GMT",
+      "event_type": "INVESTS_IN",
+      "source_entity": null,
+      "target_entity": null,
+      "amount": null,
+      "currency": null,
+      "confidence": 0.86,
+      "mentions": 1,
+      "review_status": "provisional",
+      "evidence_text": "BYHEALTH Completes Additional Strategic Investment in Yang Zhilin - 36Kr BYHEALTH Completes Additional Strategic Investment in Yang Zhilin 36Kr Google News",
+      "title": "BYHEALTH Completes Additional Strategic Investment in Yang Zhilin - 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBvSWZhVzBQMnNvUmlpSFBydmd6SXFQNVJpOWY5WDliWm1fc2oySXR0X3hiaEVOaHR0Rm5POEwybzA4eVh3QV8yckhGaFBodzN6VkJN?oc=5",
+      "source": "36Kr"
+    },
+    {
+      "date": "Wed, 23 Dec 2026 10:56:01 GMT",
+      "event_type": "INVESTS_IN",
+      "source_entity": "MiniMax",
+      "target_entity": null,
+      "amount": null,
+      "currency": null,
+      "confidence": 0.86,
+      "mentions": 2,
+      "review_status": "provisional",
+      "evidence_text": "MMXGY Purchase info | investment information for MiniMax Group Inc.",
+      "title": "MMXGY Purchase info | investment information for MiniMax Group Inc. stock - Yahoo Finance Australia",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HMnZPWE41OTVjcVRyYWRlQjZxd1kzbUdRNTlQcUJhUF9rNFBkb1dScHllSk4yM1V3STJlcnJNMXh6ZXozRVlKelBwOWFEeVliTjFsVXlrdWNHbnF3ZTdkM0preEM2UQ?oc=5",
+      "source": "Yahoo Finance Australia"
+    },
+    {
+      "date": "Wed, 23 Dec 2026 11:30:02 GMT",
+      "event_type": "INVESTS_IN",
+      "source_entity": "Nvidia",
+      "target_entity": null,
+      "amount": 10.0,
+      "currency": "USD",
+      "confidence": 0.86,
+      "mentions": 1,
+      "review_status": "provisional",
+      "evidence_text": "Prediction: A $10,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2027 in a Worst-Case Scenario - The Motley Fool Prediction: A $10,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2027 in a Worst-Case Scenario The Motley Fool Google News",
+      "title": "Prediction: A $10,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2027 in a Worst-Case Scenario - The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVVRvWXpnWGd4cURvSzZfYW5YT09ibkMyVG9rakpSM0psRFJoZlBRaGUxRFVfRWgtYUtMUlhTZkFoOHlNXzNPN000cHVqOUdhVTJiQ2tfR2d0c1A5MTFLRXZDaS1mS2RJVlRYQzZ5cXphTjZmZWNGWE5RQkpLbnEtel9qRmoweUFPdk1OUS1GcThZUXlDcTZoVHo5YUZVQlh4WmctN3ZRblFuRHd4U3NycW5LVnlsX25xYzBoZ0k4X0xXR2h3WjNyd1lwU3F0Z3ZrMXA3eFd4RE5vcm1hUEE?oc=5",
+      "source": "The Motley Fool"
+    },
+    {
+      "date": "Wed, 23 Dec 2026 15:43:38 GMT",
+      "event_type": "CAPEX_COMMITMENT",
+      "source_entity": "Amazon",
+      "target_entity": null,
+      "amount": null,
+      "currency": null,
+      "confidence": 0.76,
+      "mentions": 2,
+      "review_status": "provisional",
+      "evidence_text": "Will Heavy AI Capex Squeeze Amazon's Free Cash Flow in 2027?",
+      "title": "Will Heavy AI Capex Squeeze Amazon's Free Cash Flow in 2027? - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUzFQbU04SzVKOXlSNndZQVFfX3pYckw2U3dTaW5oSEc5TDNrTlo2czAzUXQ3ZDBmaC05Q0d6N0kxTFhrTHJkVjVITm13TlpBaWtYd0hFcmJ4Q25sYWw1c3ZvZTVCS3NNQ2MyM0hvTnFDWUNaRnlGNDNURnBSODg1YVBvYlN6c3htRUJTVVYxbzQxaWw4ZkFtZVViLUl4cUE2ZEVmeVFYLXhDSmxxMDc4enpkZnFlY0V4aXExT0VhM3ZDdGR5b0dkaEpibmNHal9nX18zbWJhd1NiLVk?oc=5",
+      "source": "The Globe and Mail"
+    },
+    {
+      "date": "Wed, 23 Dec 2026 15:43:38 GMT",
+      "event_type": "FREE_CASH_FLOW",
+      "source_entity": "Amazon",
+      "target_entity": null,
+      "amount": null,
+      "currency": null,
+      "confidence": 0.8,
+      "mentions": 2,
+      "review_status": "provisional",
+      "evidence_text": "Will Heavy AI Capex Squeeze Amazon's Free Cash Flow in 2027?",
+      "title": "Will Heavy AI Capex Squeeze Amazon's Free Cash Flow in 2027? - The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUzFQbU04SzVKOXlSNndZQVFfX3pYckw2U3dTaW5oSEc5TDNrTlo2czAzUXQ3ZDBmaC05Q0d6N0kxTFhrTHJkVjVITm13TlpBaWtYd0hFcmJ4Q25sYWw1c3ZvZTVCS3NNQ2MyM0hvTnFDWUNaRnlGNDNURnBSODg1YVBvYlN6c3htRUJTVVYxbzQxaWw4ZkFtZVViLUl4cUE2ZEVmeVFYLXhDSmxxMDc4enpkZnFlY0V4aXExT0VhM3ZDdGR5b0dkaEpibmNHal9nX18zbWJhd1NiLVk?oc=5",
+      "source": "The Globe and Mail"
+    },
+    {
       "date": "Wed, 25 Mar 2026 07:00:00 GMT",
       "event_type": "CAPEX_COMMITMENT",
       "source_entity": "Alphabet",
@@ -43015,36 +43133,36 @@
   ],
   "collector_runs": [
     {
-      "id": 1103,
+      "id": 1107,
       "collector": "company-economic-news",
-      "started_at": "2026-12-22T17:33:16+00:00",
-      "completed_at": "2026-12-22T17:33:38+00:00",
+      "started_at": "2026-12-23T17:15:19+00:00",
+      "completed_at": "2026-12-23T17:15:38+00:00",
       "status": "ok",
       "items_seen": 36,
-      "items_new": 30,
+      "items_new": 24,
       "error": null,
       "repair_execution_id": null,
       "target_window_start": null,
       "target_window_end": null,
       "acquisition_start": null,
       "acquisition_end": null,
-      "collection_execution_id": "44e72d43-6a8d-4211-ad32-7eb4ee02186e"
+      "collection_execution_id": "c8e75d41-9592-422c-ae1d-cac789b717a7"
     },
     {
-      "id": 1104,
+      "id": 1108,
       "collector": "external-competitive-pressure",
-      "started_at": "2026-12-22T17:33:39+00:00",
-      "completed_at": "2026-12-22T17:33:39+00:00",
+      "started_at": "2026-12-23T17:15:38+00:00",
+      "completed_at": "2026-12-23T17:15:39+00:00",
       "status": "ok",
       "items_seen": 40,
-      "items_new": 0,
+      "items_new": 1,
       "error": null,
       "repair_execution_id": null,
       "target_window_start": null,
       "target_window_end": null,
       "acquisition_start": null,
       "acquisition_end": null,
-      "collection_execution_id": "44e72d43-6a8d-4211-ad32-7eb4ee02186e"
+      "collection_execution_id": "c8e75d41-9592-422c-ae1d-cac789b717a7"
     },
     {
       "id": 56,
@@ -43063,26 +43181,26 @@
       "collection_execution_id": null
     },
     {
-      "id": 1102,
+      "id": 1106,
       "collector": "google-news-rss",
-      "started_at": "2026-12-22T17:33:13+00:00",
-      "completed_at": "2026-12-22T17:33:16+00:00",
+      "started_at": "2026-12-23T17:15:17+00:00",
+      "completed_at": "2026-12-23T17:15:19+00:00",
       "status": "ok",
       "items_seen": 62,
-      "items_new": 11,
+      "items_new": 8,
       "error": null,
       "repair_execution_id": null,
       "target_window_start": null,
       "target_window_end": null,
       "acquisition_start": null,
       "acquisition_end": null,
-      "collection_execution_id": "44e72d43-6a8d-4211-ad32-7eb4ee02186e"
+      "collection_execution_id": "c8e75d41-9592-422c-ae1d-cac789b717a7"
     },
     {
-      "id": 1105,
+      "id": 1109,
       "collector": "sec-edgar",
-      "started_at": "2026-12-22T17:33:40+00:00",
-      "completed_at": "2026-12-22T17:33:42+00:00",
+      "started_at": "2026-12-23T17:15:39+00:00",
+      "completed_at": "2026-12-23T17:15:41+00:00",
       "status": "ok",
       "items_seen": 21,
       "items_new": 0,
@@ -43092,7 +43210,7 @@
       "target_window_end": null,
       "acquisition_start": null,
       "acquisition_end": null,
-      "collection_execution_id": "44e72d43-6a8d-4211-ad32-7eb4ee02186e"
+      "collection_execution_id": "c8e75d41-9592-422c-ae1d-cac789b717a7"
     },
     {
       "id": 57,
@@ -43112,10 +43230,10 @@
     }
   ],
   "document_count": 1500,
-  "event_count": 1274,
-  "mention_count": 8919,
+  "event_count": 1280,
+  "mention_count": 8928,
   "review_counts": {
-    "provisional": 105,
+    "provisional": 111,
     "confirmed": 347,
     "flagged": 822,
     "flagged_retry_pending": 12
@@ -45879,8 +45997,8 @@
     "modeling_allowed": false
   },
   "acceptance_queue": {
-    "run_id": "4aff1123e926e0a1cbbec806d8a3e9aa3f25b1f1f2fc2e945945b5bb979ef673",
-    "created_at": "2026-12-22T17:33:45+00:00",
+    "run_id": "b564a023f712763cf2f97137800ba5d09091e30dfefe009a474e4e252010015e",
+    "created_at": "2026-12-23T17:15:44+00:00",
     "item_count": 1,
     "pending_review": 0,
     "duplicate_fact": 1,
@@ -45950,6 +46068,6 @@
     "claimed_tier": "heuristic",
     "statement": "Historical benchmark evidence readiness passed; the revised reading has not been historically validated."
   },
-  "database_state_version": "v1-8dfb9d552479f25a",
-  "database_sha256": "8dfb9d552479f25ad6f17f6396226da22a6380722f91ab74da73697380c36905"
+  "database_state_version": "v1-2a1e7afe7dcdea1f",
+  "database_sha256": "2a1e7afe7dcdea1fab0d0f01fe98489b0b7566cc019e28fe26beea6b3ea89d9b"
 }
