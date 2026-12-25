@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T17:17:59.146911+00:00",
+  "generated_at": "2026-12-25T17:17:15.768933+00:00",
   "thesis": "What if the AI boom isn\u2019t a bubble\u2014but the construction of a financial system that could make the next collapse everyone\u2019s problem?",
   "thesis_explanation": "ASRO is an open-source experiment built to test a hypothesis: that unprecedented AI spending, circular investment, debt, guarantees, infrastructure commitments and increasingly concentrated valuations could create a deeply interconnected financial system\u2014and that, as these companies enter public markets and major indexes, some of that risk could gradually migrate into funds, pensions and ordinary retirement savings. ASRO does not assume this collapse will happen. It continuously collects evidence to determine whether the conditions that could produce it are actually forming\u2014or whether the hypothesis is wrong.",
   "signal": {
@@ -15,7 +15,7 @@
     "benchmark_calibration_label": "HISTORICALLY CALIBRATED",
     "calibration_label": "NOT YET CALIBRATED",
     "basis": "reviewed_evidence_heuristic",
-    "reading_as_of": "2026-12-23T17:16:13.711622+00:00",
+    "reading_as_of": "2026-12-25T17:15:55.382741+00:00",
     "support_totals": {
       "risk": 11.2124,
       "safety": 2.2800000000000002
@@ -476,6 +476,20 @@
     }
   ],
   "history": [
+    {
+      "captured_at": "2026-12-25T17:15:55.382741+00:00",
+      "score": 74.2,
+      "label": "FRAGILE",
+      "dimensions": "{\"capital\": 78.2, \"monetization\": 41.1, \"circularity\": 71.3, \"fragility\": null, \"stress\": 55.2, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 40.3}",
+      "indicator_version": "reviewed-evidence-v3"
+    },
+    {
+      "captured_at": "2026-12-25T17:15:35+00:00",
+      "score": 74.2,
+      "label": "FRAGILE",
+      "dimensions": "{\"capital\": 78.2, \"monetization\": 41.1, \"circularity\": 71.3, \"fragility\": null, \"stress\": 55.2, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 40.3}",
+      "indicator_version": "reviewed-evidence-v3"
+    },
     {
       "captured_at": "2026-12-23T17:16:13.711622+00:00",
       "score": 74.2,
@@ -3016,23 +3030,23 @@
       "label": "BUILDING PRESSURE",
       "dimensions": "{\"monetization\": 42.9, \"cannibalization\": 54.2, \"fragility\": 61.1, \"stress\": 57.1, \"counter_evidence\": 45.8, \"external_pressure\": 61.1, \"capital\": 52.15125962813687, \"transmission\": 39.6, \"circularity\": 57.1}",
       "indicator_version": "legacy-v1"
-    },
-    {
-      "captured_at": "2026-08-21T20:54:28.102734+00:00",
-      "score": 59.3,
-      "label": "BUILDING PRESSURE",
-      "dimensions": "{\"circularity\": 57.1, \"fragility\": 61.1, \"external_pressure\": 59.4, \"stress\": 57.1, \"monetization\": 42.9, \"counter_evidence\": 45.8, \"capital\": 52.15125962813687, \"transmission\": 99.0, \"cannibalization\": 54.2}",
-      "indicator_version": "legacy-v1"
-    },
-    {
-      "captured_at": "2026-08-21T20:40:52.111687+00:00",
-      "score": 59.3,
-      "label": "BUILDING PRESSURE",
-      "dimensions": "{\"cannibalization\": 54.2, \"stress\": 57.1, \"external_pressure\": 59.4, \"capital\": 52.15125962813687, \"circularity\": 57.1, \"counter_evidence\": 45.8, \"fragility\": 61.1, \"monetization\": 42.9, \"transmission\": 99.0}",
-      "indicator_version": "legacy-v1"
     }
   ],
   "comparable_history": [
+    {
+      "captured_at": "2026-12-25T17:15:55.382741+00:00",
+      "score": 74.2,
+      "label": "FRAGILE",
+      "dimensions": "{\"capital\": 78.2, \"monetization\": 41.1, \"circularity\": 71.3, \"fragility\": null, \"stress\": 55.2, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 40.3}",
+      "indicator_version": "reviewed-evidence-v3"
+    },
+    {
+      "captured_at": "2026-12-25T17:15:35+00:00",
+      "score": 74.2,
+      "label": "FRAGILE",
+      "dimensions": "{\"capital\": 78.2, \"monetization\": 41.1, \"circularity\": 71.3, \"fragility\": null, \"stress\": 55.2, \"transmission\": null, \"cannibalization\": null, \"external_pressure\": 54.4, \"counter_evidence\": 40.3}",
+      "indicator_version": "reviewed-evidence-v3"
+    },
     {
       "captured_at": "2026-12-23T17:16:13.711622+00:00",
       "score": 74.2,
@@ -3267,7 +3281,7 @@
   "news_alerts": {
     "rule_version": "news-alerts-v1",
     "window_days": 90,
-    "as_of": "2026-12-23T17:17:59.148899+00:00",
+    "as_of": "2026-12-25T17:17:15.770344+00:00",
     "counts": {
       "pressure": 29,
       "public_exposure": 0,
@@ -4004,7 +4018,7 @@
         "id": "Microsoft",
         "label": "Microsoft",
         "kind": "company",
-        "weight": 18
+        "weight": 19
       },
       {
         "id": "SpaceX",
@@ -8588,6 +8602,18 @@
         "date": "Wed, 05 Nov 2025 08:00:00 GMT",
         "summary": "Nvidia Deals: Round Tripping Or Vendor Financing? - RIA Real Investment Advice",
         "score": 6,
+        "weight": 1
+      },
+      {
+        "id": "evidence:2eb950bbf6ab8f26b38a8fdefb651962d17e5f8d9f51db06ded75b82b3e306d5",
+        "label": "Forget OpenAI's IPO Date: Microsoft Investors Have a Bigger Catalyst to Watch - NewsBreak: Local News & Alerts",
+        "kind": "evidence",
+        "category": "IPO / public markets",
+        "source": "NewsBreak: Local News & Alerts",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPUkpJbnVlejlVaWJmWHNxeTRxa0d0MzVkeUlQQmNYREV5YzFBVFhIXzNMaDQ1ZFBpMWJnWHBmeWs2RkRFb18yaThscXVoVzVnQmtOMUdlNWdpS25qYVpoYmt5TXRKTXU0dHVUVWlJNEwwTkRBUTUyeEctclpvR1lMZ3BUVF9fNXBzdk13V1NoUkZqTUZqNkR1TkJBQl82RFplYjVjZDVLTDhDUGV1Mm50Wm9SQmFXcW1hY2lvUEtnTG4xQ24xTFhTZjBfdmJzRDhuX29J?oc=5",
+        "date": "Fri, 18 Dec 2026 01:21:04 GMT",
+        "summary": "Forget OpenAI's IPO Date: Microsoft Investors Have a Bigger Catalyst to Watch NewsBreak: Local News & Alerts",
+        "score": 5,
         "weight": 1
       },
       {
@@ -13713,18 +13739,6 @@
         "summary": "SpaceX Sinks 35% Despite Nasdaq-100 Entry As Sellers Take Control Yellow.com",
         "score": 5,
         "weight": 1
-      },
-      {
-        "id": "evidence:9569a94b31dda532a6c11aa7e856b1d60cc26b85898f75ec836b3da8d081d9bf",
-        "label": "SpaceX Stock and the Nasdaq-100: What History Tells Us About Potential Returns After July 7 - Yahoo Finance",
-        "kind": "evidence",
-        "category": "Risk distribution",
-        "source": "Yahoo Finance",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNN1hhN0JXY1FQZWxuNnNOZWZMaVpubExncnNhNE5IRWpvOUVuRlZvZzJQbGFVY3FIaXlhODRhOUFsNzZLd1J5dTFMZmtvWnNiQWNQbm5GR1ZyLXhBenUzTldaZ3Z6VXNKVXlURFJyeHg0bzJueXM4Q0drQnhKalRlbFY5cFV5M0VEWnIwalJtWHV0Qkg4SVdzc1BCdjE?oc=5",
-        "date": "Tue, 07 Jul 2026 07:00:00 GMT",
-        "summary": "SpaceX Stock and the Nasdaq-100: What History Tells Us About Potential Returns After July 7 Yahoo Finance",
-        "score": 5,
-        "weight": 1
       }
     ],
     "edges": [
@@ -18106,6 +18120,20 @@
       {
         "source": "Nvidia",
         "target": "evidence:b51bb2cfaf218284903bded9ab0c27b690904ffe4a8d18b0e57bef59b94882e8",
+        "type": "EVIDENCE",
+        "weight": 1,
+        "mentions": 1
+      },
+      {
+        "source": "Microsoft",
+        "target": "evidence:2eb950bbf6ab8f26b38a8fdefb651962d17e5f8d9f51db06ded75b82b3e306d5",
+        "type": "EVIDENCE",
+        "weight": 1,
+        "mentions": 1
+      },
+      {
+        "source": "OpenAI",
+        "target": "evidence:2eb950bbf6ab8f26b38a8fdefb651962d17e5f8d9f51db06ded75b82b3e306d5",
         "type": "EVIDENCE",
         "weight": 1,
         "mentions": 1
@@ -23916,13 +23944,6 @@
       {
         "source": "SpaceX",
         "target": "evidence:9c7c81e855ac8d4113d1cc7af856c812c8cc57e8460bf649e8394aea23c08014",
-        "type": "EVIDENCE",
-        "weight": 1,
-        "mentions": 1
-      },
-      {
-        "source": "SpaceX",
-        "target": "evidence:9569a94b31dda532a6c11aa7e856b1d60cc26b85898f75ec836b3da8d081d9bf",
         "type": "EVIDENCE",
         "weight": 1,
         "mentions": 1
@@ -39741,6 +39762,21 @@
       "source": "Yahoo Finance"
     },
     {
+      "date": "Fri, 25 Dec 2026 08:53:45 GMT",
+      "event_type": "INVESTS_IN",
+      "source_entity": null,
+      "target_entity": null,
+      "amount": 634600000000.0,
+      "currency": null,
+      "confidence": 0.86,
+      "mentions": 2,
+      "review_status": "provisional",
+      "evidence_text": "634.6 Billion Yuan Invested in AI & Embodied Robots: Where Will China's 2026 Capital Flow?",
+      "title": "634.6 Billion Yuan Invested in AI & Embodied Robots: Where Will China's 2026 Capital Flow? - 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBxZTZ4RWRZaXFVRk5yQmdwWEY2N1d4cThxME5KUTk1UXhUaHlYWTZ1LWhkZzMteVk3WXhPSVVMMXZxTjB1eC1lUkVha3NHcmQ2UGEw?oc=5",
+      "source": "36Kr"
+    },
+    {
       "date": "Fri, 25 Sep 2026 03:52:00 GMT",
       "event_type": "CAPEX_COMMITMENT",
       "source_entity": "Amazon",
@@ -41571,6 +41607,36 @@
       "source": "Yahoo Finance"
     },
     {
+      "date": "Thu, 24 Dec 2026 16:08:10 GMT",
+      "event_type": "BENCHMARK_GAIN",
+      "source_entity": "Microsoft",
+      "target_entity": null,
+      "amount": null,
+      "currency": null,
+      "confidence": 0.62,
+      "mentions": 1,
+      "review_status": "provisional",
+      "evidence_text": "(MSFT) Outperforms as AI Investments Translate into Accelerating Revenue Growth - Yahoo Finance Microsoft Corp.",
+      "title": "Microsoft Corp. (MSFT) Outperforms as AI Investments Translate into Accelerating Revenue Growth - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxON08wT2ZsMGdIOFRHMGVhcXFsVTY1ZUFUc09LZG5WSktzNE5ybmwtcThud3FndHl3aXVfSG9qZE0wZmlBZGV6NXBVdTJWY1FwYUp0b2cxNHgtX2hnLUMzal9kTzFsSEJyM1YzY1BaRHhadURNTHl5WjNkRU5xWG1ZS200UzFCNWxsQTQ5eXF5bW9oazVWQmkxcTYwU1NBOGs?oc=5",
+      "source": "Yahoo Finance"
+    },
+    {
+      "date": "Thu, 24 Dec 2026 16:08:10 GMT",
+      "event_type": "BENCHMARK_GAIN",
+      "source_entity": null,
+      "target_entity": null,
+      "amount": null,
+      "currency": null,
+      "confidence": 0.62,
+      "mentions": 1,
+      "review_status": "provisional",
+      "evidence_text": "(MSFT) Outperforms as AI Investments Translate into Accelerating Revenue Growth Yahoo Finance Google News",
+      "title": "Microsoft Corp. (MSFT) Outperforms as AI Investments Translate into Accelerating Revenue Growth - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxON08wT2ZsMGdIOFRHMGVhcXFsVTY1ZUFUc09LZG5WSktzNE5ybmwtcThud3FndHl3aXVfSG9qZE0wZmlBZGV6NXBVdTJWY1FwYUp0b2cxNHgtX2hnLUMzal9kTzFsSEJyM1YzY1BaRHhadURNTHl5WjNkRU5xWG1ZS200UzFCNWxsQTQ5eXF5bW9oazVWQmkxcTYwU1NBOGs?oc=5",
+      "source": "Yahoo Finance"
+    },
+    {
       "date": "Thu, 24 Sep 2026 20:17:00 GMT",
       "event_type": "INVESTS_IN",
       "source_entity": "Baidu",
@@ -43133,36 +43199,36 @@
   ],
   "collector_runs": [
     {
-      "id": 1107,
+      "id": 1111,
       "collector": "company-economic-news",
-      "started_at": "2026-12-23T17:15:19+00:00",
-      "completed_at": "2026-12-23T17:15:38+00:00",
+      "started_at": "2026-12-25T17:15:14+00:00",
+      "completed_at": "2026-12-25T17:15:31+00:00",
       "status": "ok",
       "items_seen": 36,
-      "items_new": 24,
+      "items_new": 30,
       "error": null,
       "repair_execution_id": null,
       "target_window_start": null,
       "target_window_end": null,
       "acquisition_start": null,
       "acquisition_end": null,
-      "collection_execution_id": "c8e75d41-9592-422c-ae1d-cac789b717a7"
+      "collection_execution_id": "08f69808-fa2e-4720-836d-e1e6a418b5ed"
     },
     {
-      "id": 1108,
+      "id": 1112,
       "collector": "external-competitive-pressure",
-      "started_at": "2026-12-23T17:15:38+00:00",
-      "completed_at": "2026-12-23T17:15:39+00:00",
+      "started_at": "2026-12-25T17:15:32+00:00",
+      "completed_at": "2026-12-25T17:15:32+00:00",
       "status": "ok",
       "items_seen": 40,
-      "items_new": 1,
+      "items_new": 0,
       "error": null,
       "repair_execution_id": null,
       "target_window_start": null,
       "target_window_end": null,
       "acquisition_start": null,
       "acquisition_end": null,
-      "collection_execution_id": "c8e75d41-9592-422c-ae1d-cac789b717a7"
+      "collection_execution_id": "08f69808-fa2e-4720-836d-e1e6a418b5ed"
     },
     {
       "id": 56,
@@ -43181,26 +43247,26 @@
       "collection_execution_id": null
     },
     {
-      "id": 1106,
+      "id": 1110,
       "collector": "google-news-rss",
-      "started_at": "2026-12-23T17:15:17+00:00",
-      "completed_at": "2026-12-23T17:15:19+00:00",
+      "started_at": "2026-12-25T17:15:11+00:00",
+      "completed_at": "2026-12-25T17:15:14+00:00",
       "status": "ok",
       "items_seen": 62,
-      "items_new": 8,
+      "items_new": 14,
       "error": null,
       "repair_execution_id": null,
       "target_window_start": null,
       "target_window_end": null,
       "acquisition_start": null,
       "acquisition_end": null,
-      "collection_execution_id": "c8e75d41-9592-422c-ae1d-cac789b717a7"
+      "collection_execution_id": "08f69808-fa2e-4720-836d-e1e6a418b5ed"
     },
     {
-      "id": 1109,
+      "id": 1113,
       "collector": "sec-edgar",
-      "started_at": "2026-12-23T17:15:39+00:00",
-      "completed_at": "2026-12-23T17:15:41+00:00",
+      "started_at": "2026-12-25T17:15:32+00:00",
+      "completed_at": "2026-12-25T17:15:34+00:00",
       "status": "ok",
       "items_seen": 21,
       "items_new": 0,
@@ -43210,7 +43276,7 @@
       "target_window_end": null,
       "acquisition_start": null,
       "acquisition_end": null,
-      "collection_execution_id": "c8e75d41-9592-422c-ae1d-cac789b717a7"
+      "collection_execution_id": "08f69808-fa2e-4720-836d-e1e6a418b5ed"
     },
     {
       "id": 57,
@@ -43230,10 +43296,10 @@
     }
   ],
   "document_count": 1500,
-  "event_count": 1280,
-  "mention_count": 8928,
+  "event_count": 1283,
+  "mention_count": 8932,
   "review_counts": {
-    "provisional": 111,
+    "provisional": 114,
     "confirmed": 347,
     "flagged": 822,
     "flagged_retry_pending": 12
@@ -45997,8 +46063,8 @@
     "modeling_allowed": false
   },
   "acceptance_queue": {
-    "run_id": "b564a023f712763cf2f97137800ba5d09091e30dfefe009a474e4e252010015e",
-    "created_at": "2026-12-23T17:15:44+00:00",
+    "run_id": "b2a90598b1b17f3d47168bc9be6af938f9064c90cb7985de5803b5287964518c",
+    "created_at": "2026-12-25T17:15:37+00:00",
     "item_count": 1,
     "pending_review": 0,
     "duplicate_fact": 1,
@@ -46068,6 +46134,6 @@
     "claimed_tier": "heuristic",
     "statement": "Historical benchmark evidence readiness passed; the revised reading has not been historically validated."
   },
-  "database_state_version": "v1-2a1e7afe7dcdea1f",
-  "database_sha256": "2a1e7afe7dcdea1fab0d0f01fe98489b0b7566cc019e28fe26beea6b3ea89d9b"
+  "database_state_version": "v1-85887f5c6f5fde42",
+  "database_sha256": "85887f5c6f5fde42f5a0b26f95847396ee55420af20f8e62e98a8c30d29eb098"
 }
